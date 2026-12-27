@@ -1,0 +1,9 @@
+module	metric	Leu	Ser	FDR
+acceptor	substitution	0.2043	0.3077	0.0078
+D	substitution	0.2922	0.2111	0.0094
+D	structural	0.0060	0.0952	0.0078
+anticodon	substitution	0.4291	0.3833	0.1496
+V	substitution	0.7973	0.5683	0.0156
+V	structural	0.4224	0.5265	0.0078
+T	substitution	0.2059	0.1980	0.7070
+discriminator	substitution	0.0000	1.0000	0.0078

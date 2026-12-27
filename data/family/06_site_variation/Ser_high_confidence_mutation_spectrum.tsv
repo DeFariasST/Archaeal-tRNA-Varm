@@ -1,0 +1,13 @@
+dataset	ancestral_state	descendant_state	direction	mutation_class	count
+Ser	G	C	G>C	transversion	45
+Ser	C	T	C>T	transition	42
+Ser	C	G	C>G	transversion	38
+Ser	G	A	G>A	transition	34
+Ser	A	G	A>G	transition	31
+Ser	T	C	T>C	transition	29
+Ser	G	T	G>T	transversion	16
+Ser	T	A	T>A	transversion	12
+Ser	A	T	A>T	transversion	7
+Ser	C	A	C>A	transversion	6
+Ser	T	G	T>G	transversion	6
+Ser	A	C	A>C	transversion	5

@@ -1,0 +1,15 @@
+structural_region	Leu_substitutions_per_effective_column	Ser_substitutions_per_effective_column	Ser_to_Leu_rate_ratio	higher_dataset
+anticodon	8.333333	3.666667	0.440000	Leu
+variable_loop	2.661290	7.543689	2.834599	Ser
+variable_stem	5.185873	5.935154	1.144485	Ser
+anticodon_stem	4.800000	4.500000	0.937500	Leu
+anticodon_loop	4.250000	2.000000	0.470588	Leu
+variable_region	3.000000	4.200000	1.400000	Ser
+acceptor_D_connector	3.000000	3.500000	1.166667	Ser
+T_stem	2.200000	3.300000	1.500000	Ser
+D_stem	2.666667	0.833333	0.312500	Leu
+D_loop	1.865285	2.520681	1.351365	Ser
+acceptor_stem	1.714286	2.500000	1.458333	Ser
+T_loop	0.857143	1.285714	1.499999	Ser
+discriminator_base	0.000000	1.000000	inf	Ser
+D_anticodon_connector	0.000000	0.000000	.	equal

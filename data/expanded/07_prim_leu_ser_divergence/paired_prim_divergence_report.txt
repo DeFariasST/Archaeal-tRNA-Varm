@@ -1,0 +1,36 @@
+=== PAIRED PRIM-LIKE DIVERGENCE TESTS ===
+
+Difference definition: Ser - Leu
+Positive values = Ser is more divergent from Prim-like
+Negative values = Leu is more divergent from Prim-like
+
+Primary test: exact paired sign-flip permutation
+Statistic: absolute mean paired difference
+Number of species: 16
+Maximum permutations per test: 2^16 = 65536
+Multiple-testing correction: Benjamini-Hochberg FDR
+
+=== acceptor_stem ===
+substitution Leu=0.1812 Ser=0.2995 delta=+0.1182 [Ser>Leu 15, Leu>Ser 1, ties 0] Pperm=6.10352e-05 FDR=0.000183105 Psign=0.000518799
+structural   Leu=0.0000 Ser=0.0000 delta=+0.0000 [Ser>Leu 0, Leu>Ser 0, ties 16] Pperm=NA FDR=NA Psign=NA
+
+=== D_arm ===
+substitution Leu=0.3197 Ser=0.2306 delta=-0.0891 [Ser>Leu 1, Leu>Ser 15, ties 0] Pperm=9.15527e-05 FDR=0.000205994 Psign=0.000518799
+structural   Leu=0.0042 Ser=0.0870 delta=+0.0828 [Ser>Leu 15, Leu>Ser 0, ties 1] Pperm=6.10352e-05 FDR=0.000183105 Psign=6.10352e-05
+
+=== anticodon_arm ===
+substitution Leu=0.3632 Ser=0.3554 delta=-0.0078 [Ser>Leu 9, Leu>Ser 7, ties 0] Pperm=0.702118 FDR=0.823975 Psign=0.803619
+structural   Leu=0.0000 Ser=0.0009 delta=+0.0009 [Ser>Leu 1, Leu>Ser 0, ties 15] Pperm=1 FDR=1 Psign=1
+
+=== V_arm ===
+substitution Leu=0.5453 Ser=0.6188 delta=+0.0734 [Ser>Leu 9, Leu>Ser 5, ties 2] Pperm=0.092041 FDR=0.138062 Psign=0.42395
+structural   Leu=0.1538 Ser=0.1611 delta=+0.0072 [Ser>Leu 5, Leu>Ser 6, ties 5] Pperm=0.732422 FDR=0.823975 Psign=1
+
+=== T_arm ===
+substitution Leu=0.2140 Ser=0.1651 delta=-0.0488 [Ser>Leu 4, Leu>Ser 11, ties 1] Pperm=0.0603638 FDR=0.108655 Psign=0.118469
+structural   Leu=0.0000 Ser=0.0000 delta=+0.0000 [Ser>Leu 0, Leu>Ser 0, ties 16] Pperm=NA FDR=NA Psign=NA
+
+=== discriminator_base ===
+substitution Leu=0.0000 Ser=0.9219 delta=+0.9219 [Ser>Leu 15, Leu>Ser 0, ties 1] Pperm=6.10352e-05 FDR=0.000183105 Psign=6.10352e-05
+structural   Leu=0.0000 Ser=0.0000 delta=+0.0000 [Ser>Leu 0, Leu>Ser 0, ties 16] Pperm=NA FDR=NA Psign=NA
+

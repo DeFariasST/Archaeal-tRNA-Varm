@@ -1,0 +1,3 @@
+file                                                                                                                                                   format  type  num_seqs  sum_len  min_len  avg_len  max_len
+PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/01_alignment/Leu_QINSI_aligned_DNA.fasta  FASTA   DNA         47    4,089       87       87       87
+PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/01_alignment/Ser_QINSI_aligned_DNA.fasta  FASTA   DNA         39    3,471       89       89       89

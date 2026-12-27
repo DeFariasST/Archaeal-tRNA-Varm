@@ -1,0 +1,12 @@
+Structural projection validation
+===============================
+
+Combined alignment length: 97
+Modern Leu+Ser sequences: 82
+Projected residues: 6962
+
+Unmatched headers: 0
+
+Missing sequence positions: 0
+
+Base mismatches: 0

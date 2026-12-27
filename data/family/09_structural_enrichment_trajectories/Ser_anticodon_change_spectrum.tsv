@@ -1,0 +1,6 @@
+dataset	parent_anticodon_5to3	child_anticodon_5to3	child_type	high_confidence_branches
+Ser	GGA	TGA	tip	2
+Ser	CGA	TGA	tip	1
+Ser	GGA	GCT	tip	1
+Ser	GGA	GCT	internal	1
+Ser	TGA	CGA	tip	1

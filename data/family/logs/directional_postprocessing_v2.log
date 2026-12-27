@@ -1,0 +1,4 @@
+[2026-07-29 11:33:30] Generating directional substitutions without rerunning IQ-TREE
+[2026-07-29 11:33:31] Directional post-processing completed successfully
+[2026-07-29 11:33:31] Summary: PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/pipeline_summary.tsv
+[2026-07-29 11:33:31] Directional summary: PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/05_directional_mutations/directional_postprocessing_summary.tsv

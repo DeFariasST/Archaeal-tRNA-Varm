@@ -1,0 +1,13 @@
+dataset	ancestral_state	descendant_state	direction	mutation_class	count
+Leu	C	T	C>T	transition	42
+Leu	G	A	G>A	transition	38
+Leu	T	C	T>C	transition	36
+Leu	A	G	A>G	transition	27
+Leu	C	G	C>G	transversion	24
+Leu	G	C	G>C	transversion	22
+Leu	T	A	T>A	transversion	12
+Leu	G	T	G>T	transversion	10
+Leu	T	G	T>G	transversion	10
+Leu	A	C	A>C	transversion	9
+Leu	C	A	C>A	transversion	9
+Leu	A	T	A>T	transversion	3

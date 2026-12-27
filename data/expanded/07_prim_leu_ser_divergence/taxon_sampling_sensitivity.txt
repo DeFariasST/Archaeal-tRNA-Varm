@@ -1,0 +1,89 @@
+Species in table: 16
+
+
+================================================================================
+ALL16
+N species = 16
+================================================================================
+
+### acceptor_stem
+substitution n=16 Leu=0.181250 Ser=0.299479 delta=+0.118229 [S>L 15, L>S 1, ties 0] Pperm=6.1035156e-05
+structural   n=16 Leu=0.000000 Ser=0.000000 delta=+0.000000 [S>L 0, L>S 0, ties 16] Pperm=1
+
+### D_arm
+substitution n=16 Leu=0.319743 Ser=0.230604 delta=-0.089139 [S>L 1, L>S 15, ties 0] Pperm=9.1552734e-05
+structural   n=16 Leu=0.004167 Ser=0.086979 delta=+0.082812 [S>L 15, L>S 0, ties 1] Pperm=6.1035156e-05
+
+### anticodon_arm
+substitution n=16 Leu=0.363244 Ser=0.355426 delta=-0.007818 [S>L 9, L>S 7, ties 0] Pperm=0.70211792
+structural   n=16 Leu=0.000000 Ser=0.000919 delta=+0.000919 [S>L 1, L>S 0, ties 15] Pperm=1
+
+### V_arm
+substitution n=16 Leu=0.545313 Ser=0.618750 delta=+0.073438 [S>L 9, L>S 5, ties 2] Pperm=0.092041016
+structural   n=16 Leu=0.153846 Ser=0.161058 delta=+0.007212 [S>L 5, L>S 6, ties 5] Pperm=0.73242188
+
+### T_arm
+substitution n=16 Leu=0.213971 Ser=0.165135 delta=-0.048836 [S>L 4, L>S 11, ties 1] Pperm=0.06036377
+structural   n=16 Leu=0.000000 Ser=0.000000 delta=+0.000000 [S>L 0, L>S 0, ties 16] Pperm=1
+
+### discriminator_base
+substitution n=16 Leu=0.000000 Ser=0.921875 delta=+0.921875 [S>L 15, L>S 0, ties 1] Pperm=6.1035156e-05
+structural   n=16 Leu=0.000000 Ser=0.000000 delta=+0.000000 [S>L 0, L>S 0, ties 16] Pperm=1
+
+================================================================================
+ORIGINAL10_ON_NEW_94SITE_PIPELINE
+N species = 10
+================================================================================
+
+### acceptor_stem
+substitution n=10 Leu=0.204286 Ser=0.307738 delta=+0.103452 [S>L 9, L>S 1, ties 0] Pperm=0.00390625
+structural   n=10 Leu=0.000000 Ser=0.000000 delta=+0.000000 [S>L 0, L>S 0, ties 10] Pperm=1
+
+### D_arm
+substitution n=10 Leu=0.292232 Ser=0.218331 delta=-0.073901 [S>L 1, L>S 9, ties 0] Pperm=0.005859375
+structural   n=10 Leu=0.005667 Ser=0.090417 delta=+0.084750 [S>L 9, L>S 0, ties 1] Pperm=0.00390625
+
+### anticodon_arm
+substitution n=10 Leu=0.388333 Ser=0.358928 delta=-0.029405 [S>L 4, L>S 6, ties 0] Pperm=0.32617188
+structural   n=10 Leu=0.000000 Ser=0.000000 delta=+0.000000 [S>L 0, L>S 0, ties 10] Pperm=1
+
+### V_arm
+substitution n=10 Leu=0.572500 Ser=0.680000 delta=+0.107500 [S>L 7, L>S 1, ties 2] Pperm=0.0546875
+structural   n=10 Leu=0.153846 Ser=0.176923 delta=+0.023077 [S>L 4, L>S 4, ties 2] Pperm=0.5078125
+
+### T_arm
+substitution n=10 Leu=0.205882 Ser=0.198039 delta=-0.007843 [S>L 3, L>S 6, ties 1] Pperm=0.70703125
+structural   n=10 Leu=0.000000 Ser=0.000000 delta=+0.000000 [S>L 0, L>S 0, ties 10] Pperm=1
+
+### discriminator_base
+substitution n=10 Leu=0.000000 Ser=1.000000 delta=+1.000000 [S>L 10, L>S 0, ties 0] Pperm=0.001953125
+structural   n=10 Leu=0.000000 Ser=0.000000 delta=+0.000000 [S>L 0, L>S 0, ties 10] Pperm=1
+
+================================================================================
+ADDED6_ONLY
+N species = 6
+================================================================================
+
+### acceptor_stem
+substitution n= 6 Leu=0.142857 Ser=0.285714 delta=+0.142857 [S>L 6, L>S 0, ties 0] Pperm=0.03125
+structural   n= 6 Leu=0.000000 Ser=0.000000 delta=+0.000000 [S>L 0, L>S 0, ties 6] Pperm=1
+
+### D_arm
+substitution n= 6 Leu=0.365594 Ser=0.251061 delta=-0.114534 [S>L 0, L>S 6, ties 0] Pperm=0.03125
+structural   n= 6 Leu=0.001667 Ser=0.081250 delta=+0.079583 [S>L 6, L>S 0, ties 0] Pperm=0.03125
+
+### anticodon_arm
+substitution n= 6 Leu=0.321429 Ser=0.349588 delta=+0.028160 [S>L 5, L>S 1, ties 0] Pperm=0.21875
+structural   n= 6 Leu=0.000000 Ser=0.002451 delta=+0.002451 [S>L 1, L>S 0, ties 5] Pperm=1
+
+### V_arm
+substitution n= 6 Leu=0.500000 Ser=0.516667 delta=+0.016667 [S>L 2, L>S 4, ties 0] Pperm=0.8125
+structural   n= 6 Leu=0.153846 Ser=0.134615 delta=-0.019231 [S>L 1, L>S 2, ties 3] Pperm=0.5
+
+### T_arm
+substitution n= 6 Leu=0.227451 Ser=0.110294 delta=-0.117157 [S>L 1, L>S 5, ties 0] Pperm=0.0625
+structural   n= 6 Leu=0.000000 Ser=0.000000 delta=+0.000000 [S>L 0, L>S 0, ties 6] Pperm=1
+
+### discriminator_base
+substitution n= 6 Leu=0.000000 Ser=0.791667 delta=+0.791667 [S>L 5, L>S 0, ties 1] Pperm=0.0625
+structural   n= 6 Leu=0.000000 Ser=0.000000 delta=+0.000000 [S>L 0, L>S 0, ties 6] Pperm=1

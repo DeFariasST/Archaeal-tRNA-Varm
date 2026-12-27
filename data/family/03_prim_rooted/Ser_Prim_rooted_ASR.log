@@ -1,0 +1,291 @@
+IQ-TREE version 3.1.3 for Linux x86 64-bit built Jul 26 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    HOST (AVX, 15 GB RAM)
+Command: iqtree3 -s PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/01_alignment/Ser_QINSI_aligned_DNA.fasta -st DNA -te PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/03_prim_rooted/Ser_Prim_rooted_input.treefile -m MFP -asr -T AUTO --prefix PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/03_prim_rooted/Ser_Prim_rooted_ASR
+Seed:    254215 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Jul 29 11:10:23 2026
+Kernel:  AVX - auto-detect threads (8 CPU cores detected)
+
+Reading alignment file PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/01_alignment/Ser_QINSI_aligned_DNA.fasta ... Fasta format detected
+Reading fasta file: done in 0.000317097 secs using 33.11% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.000262022 secs using 45.42% CPU
+Alignment has 39 sequences with 89 columns, 70 distinct patterns
+59 parsimony-informative, 5 singleton sites, 25 constant sites
+WARNING: Some sequence names are changed as follows:
+Methanopyrus_kandleri|strain=AV19|Ser|anticodon=TGA|feature=1|seqid=NC_003551.1|location=[566034:566125](+)|strand=+|assembly=GCF_000007185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanopyrus_kandleri|strain_AV19|Ser|anticodon_TGA|feature_1|seqid_NC_003551.1|location__566034_566125____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanopyrus_kandleri|strain=AV19|Ser|anticodon=GGA|feature=2|seqid=NC_003551.1|location=[1552829:1552920](-)|strand=-|assembly=GCF_000007185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GGA|feature_2|seqid_NC_003551.1|location__1552829_1552920__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanopyrus_kandleri|strain=AV19|Ser|anticodon=GCT|feature=3|seqid=NC_003551.1|location=[1670464:1670555](+)|strand=+|assembly=GCF_000007185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GCT|feature_3|seqid_NC_003551.1|location__1670464_1670555____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanocaldococcus_jannaschii|strain=DSM_2661|Ser|anticodon=GGA|feature=1|seqid=NC_000909.1|location=[186977:187066](+)|strand=+|assembly=GCF_000091665.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GGA|feature_1|seqid_NC_000909.1|location__186977_187066____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanocaldococcus_jannaschii|strain=DSM_2661|Ser|anticodon=TGA|feature=2|seqid=NC_000909.1|location=[303991:304081](+)|strand=+|assembly=GCF_000091665.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_TGA|feature_2|seqid_NC_000909.1|location__303991_304081____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanocaldococcus_jannaschii|strain=DSM_2661|Ser|anticodon=GCT|feature=3|seqid=NC_000909.1|location=[1313164:1313249](+)|strand=+|assembly=GCF_000091665.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GCT|feature_3|seqid_NC_000909.1|location__1313164_1313249____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanococcus_aeolicus|strain=Nankai-3|Ser|anticodon=GCT|feature=1|seqid=NC_009635.1|location=[281816:281901](+)|strand=+|assembly=GCF_000017185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GCT|feature_1|seqid_NC_009635.1|location__281816_281901____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanococcus_aeolicus|strain=Nankai-3|Ser|anticodon=GGA|feature=2|seqid=NC_009635.1|location=[1145956:1146041](-)|strand=-|assembly=GCF_000017185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GGA|feature_2|seqid_NC_009635.1|location__1145956_1146041__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanococcus_aeolicus|strain=Nankai-3|Ser|anticodon=TGA|feature=3|seqid=NC_009635.1|location=[1173041:1173128](-)|strand=-|assembly=GCF_000017185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_TGA|feature_3|seqid_NC_009635.1|location__1173041_1173128__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Ser|anticodon=GCT|feature=1|seqid=NC_003901.1|location=[1111247:1111332](-)|strand=-|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Ser|anticodon_GCT|feature_1|seqid_NC_003901.1|location__1111247_1111332__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Ser|anticodon=CGA|feature=2|seqid=NC_003901.1|location=[2154730:2154810](-)|strand=-|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Ser|anticodon_CGA|feature_2|seqid_NC_003901.1|location__2154730_2154810__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Ser|anticodon=GGA|feature=3|seqid=NC_003901.1|location=[2557488:2557571](+)|strand=+|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Ser|anticodon_GGA|feature_3|seqid_NC_003901.1|location__2557488_2557571____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Ser|anticodon=TGA|feature=4|seqid=NC_003901.1|location=[3174092:3174177](-)|strand=-|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Ser|anticodon_TGA|feature_4|seqid_NC_003901.1|location__3174092_3174177__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Ser|anticodon=TGA|feature=1|seqid=NC_007796.1|location=[960737:960821](+)|strand=+|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_TGA|feature_1|seqid_NC_007796.1|location__960737_960821____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Ser|anticodon=CGA|feature=2|seqid=NC_007796.1|location=[1088812:1088896](-)|strand=-|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_CGA|feature_2|seqid_NC_007796.1|location__1088812_1088896__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Ser|anticodon=GGA|feature=3|seqid=NC_007796.1|location=[2532856:2532940](+)|strand=+|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GGA|feature_3|seqid_NC_007796.1|location__2532856_2532940____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Ser|anticodon=GCT|feature=4|seqid=NC_007796.1|location=[3180435:3180519](-)|strand=-|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GCT|feature_4|seqid_NC_007796.1|location__3180435_3180519__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Ser|anticodon=CGA|feature=1|seqid=NC_003364.1|location=[380199:380284](-)|strand=-|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_CGA|feature_1|seqid_NC_003364.1|location__380199_380284__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Ser|anticodon=TGA|feature=2|seqid=NC_003364.1|location=[1025346:1025434](-)|strand=-|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_TGA|feature_2|seqid_NC_003364.1|location__1025346_1025434__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Ser|anticodon=GGA|feature=3|seqid=NC_003364.1|location=[2007524:2007609](+)|strand=+|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GGA|feature_3|seqid_NC_003364.1|location__2007524_2007609____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Ser|anticodon=GCT|feature=4|seqid=NC_003364.1|location=[2007729:2007814](+)|strand=+|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GCT|feature_4|seqid_NC_003364.1|location__2007729_2007814____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Ser|anticodon=TGA|feature=1|seqid=NC_000868.1|location=[503939:504026](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Ser|anticodon_TGA|feature_1|seqid_NC_000868.1|location__503939_504026____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Ser|anticodon=GGA|feature=2|seqid=NC_000868.1|location=[638588:638675](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GGA|feature_2|seqid_NC_000868.1|location__638588_638675____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Ser|anticodon=GCT|feature=3|seqid=NC_000868.1|location=[894808:894895](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GCT|feature_3|seqid_NC_000868.1|location__894808_894895____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Ser|anticodon=CGA|feature=4|seqid=NC_000868.1|location=[1376124:1376211](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Ser|anticodon_CGA|feature_4|seqid_NC_000868.1|location__1376124_1376211____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Ser|anticodon=CGA|feature=1|seqid=NC_009033.1|location=join{[563620:563658](+),[563718:563770](+)}|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Ser|anticodon_CGA|feature_1|seqid_NC_009033.1|location_join__563620_563658______563718_563770_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Ser|anticodon=GGA|feature=2|seqid=NC_009033.1|location=[810961:811050](+)|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Ser|anticodon_GGA|feature_2|seqid_NC_009033.1|location__810961_811050____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Ser|anticodon=GCT|feature=3|seqid=NC_009033.1|location=[864113:864198](+)|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Ser|anticodon_GCT|feature_3|seqid_NC_009033.1|location__864113_864198____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Ser|anticodon=TGA|feature=4|seqid=NC_009033.1|location=[1017185:1017274](+)|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Ser|anticodon_TGA|feature_4|seqid_NC_009033.1|location__1017185_1017274____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Ser|anticodon=GCT|feature=1|seqid=NC_007181.1|location=[72569:72657](-)|strand=-|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GCT|feature_1|seqid_NC_007181.1|location__72569_72657__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Ser|anticodon=CGA|feature=2|seqid=NC_007181.1|location=join{[512630:512668](+),[512693:512740](+)}|strand=+|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_CGA|feature_2|seqid_NC_007181.1|location_join__512630_512668______512693_512740_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Ser|anticodon=GGA|feature=3|seqid=NC_007181.1|location=[542558:542643](-)|strand=-|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GGA|feature_3|seqid_NC_007181.1|location__542558_542643__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Ser|anticodon=TGA|feature=4|seqid=NC_007181.1|location=[648768:648852](-)|strand=-|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_TGA|feature_4|seqid_NC_007181.1|location__648768_648852__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Ser|anticodon=GCT|feature=1|seqid=NC_002578.1|location=[996289:996371](-)|strand=-|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GCT|feature_1|seqid_NC_002578.1|location__996289_996371__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Ser|anticodon=GGA|feature=2|seqid=NC_002578.1|location=[1185298:1185383](+)|strand=+|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GGA|feature_2|seqid_NC_002578.1|location__1185298_1185383____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Ser|anticodon=TGA|feature=3|seqid=NC_002578.1|location=[1340142:1340223](+)|strand=+|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_TGA|feature_3|seqid_NC_002578.1|location__1340142_1340223____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Ser|anticodon=CGA|feature=4|seqid=NC_002578.1|location=[1477252:1477335](-)|strand=-|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_CGA|feature_4|seqid_NC_002578.1|location__1477252_1477335__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+
+                                                                                                                                                                                                                      Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 3.8147e-05 secs using 327.7% CPU
+   1  Methanopyrus_kandleri|strain_AV19|Ser|anticodon_TGA|feature_1|seqid_NC_003551.1|location__566034_566125____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA                                    1.12%    passed     47.27%
+   2  Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GGA|feature_2|seqid_NC_003551.1|location__1552829_1552920__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA                                  1.12%    passed     47.34%
+   3  Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GCT|feature_3|seqid_NC_003551.1|location__1670464_1670555____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA                                  1.12%    passed     44.90%
+   4  Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GGA|feature_1|seqid_NC_000909.1|location__186977_187066____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA                        3.37%    passed     98.85%
+   5  Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_TGA|feature_2|seqid_NC_000909.1|location__303991_304081____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA                        2.25%    passed     85.00%
+   6  Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GCT|feature_3|seqid_NC_000909.1|location__1313164_1313249____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA                      4.49%    passed     89.96%
+   7  Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GCT|feature_1|seqid_NC_009635.1|location__281816_281901____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA                               4.49%    passed     56.30%
+   8  Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GGA|feature_2|seqid_NC_009635.1|location__1145956_1146041__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA                             4.49%    passed     25.88%
+   9  Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_TGA|feature_3|seqid_NC_009635.1|location__1173041_1173128__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA                             2.25%    passed     12.47%
+  10  Methanosarcina_mazei|strain_Go1|Ser|anticodon_GCT|feature_1|seqid_NC_003901.1|location__1111247_1111332__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                    4.49%    passed     70.31%
+  11  Methanosarcina_mazei|strain_Go1|Ser|anticodon_CGA|feature_2|seqid_NC_003901.1|location__2154730_2154810__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                   10.11%    passed     60.45%
+  12  Methanosarcina_mazei|strain_Go1|Ser|anticodon_GGA|feature_3|seqid_NC_003901.1|location__2557488_2557571____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                    6.74%    passed     59.06%
+  13  Methanosarcina_mazei|strain_Go1|Ser|anticodon_TGA|feature_4|seqid_NC_003901.1|location__3174092_3174177__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                    4.49%    passed     50.24%
+  14  Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_TGA|feature_1|seqid_NC_007796.1|location__960737_960821____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                                5.62%    passed      5.66%
+  15  Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_CGA|feature_2|seqid_NC_007796.1|location__1088812_1088896__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                              5.62%    passed     24.36%
+  16  Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GGA|feature_3|seqid_NC_007796.1|location__2532856_2532940____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                              5.62%    failed      1.39%
+  17  Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GCT|feature_4|seqid_NC_007796.1|location__3180435_3180519__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                              5.62%    passed     23.75%
+  18  Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_CGA|feature_1|seqid_NC_003364.1|location__380199_380284__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                    4.49%    passed     51.05%
+  19  Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_TGA|feature_2|seqid_NC_003364.1|location__1025346_1025434__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                  4.49%    passed     68.65%
+  20  Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GGA|feature_3|seqid_NC_003364.1|location__2007524_2007609____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                  4.49%    passed     42.77%
+  21  Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GCT|feature_4|seqid_NC_003364.1|location__2007729_2007814____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                  4.49%    passed     92.65%
+  22  Pyrococcus_abyssi|strain_GE5|Ser|anticodon_TGA|feature_1|seqid_NC_000868.1|location__503939_504026____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                         5.62%    passed     78.97%
+  23  Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GGA|feature_2|seqid_NC_000868.1|location__638588_638675____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                         5.62%    passed     55.17%
+  24  Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GCT|feature_3|seqid_NC_000868.1|location__894808_894895____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                         5.62%    passed     54.84%
+  25  Pyrococcus_abyssi|strain_GE5|Ser|anticodon_CGA|feature_4|seqid_NC_000868.1|location__1376124_1376211____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                       5.62%    passed     77.98%
+  26  Staphylothermus_marinus|strain_F1|Ser|anticodon_CGA|feature_1|seqid_NC_009033.1|location_join__563620_563658______563718_563770_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA           2.25%    passed     41.26%
+  27  Staphylothermus_marinus|strain_F1|Ser|anticodon_GGA|feature_2|seqid_NC_009033.1|location__810961_811050____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA                                    3.37%    passed     46.16%
+  28  Staphylothermus_marinus|strain_F1|Ser|anticodon_GCT|feature_3|seqid_NC_009033.1|location__864113_864198____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA                                    4.49%    passed     40.89%
+  29  Staphylothermus_marinus|strain_F1|Ser|anticodon_TGA|feature_4|seqid_NC_009033.1|location__1017185_1017274____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA                                  3.37%    passed     46.71%
+  30  Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GCT|feature_1|seqid_NC_007181.1|location__72569_72657__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA                               4.49%    passed     60.03%
+  31  Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_CGA|feature_2|seqid_NC_007181.1|location_join__512630_512668______512693_512740_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA    4.49%    passed     74.33%
+  32  Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GGA|feature_3|seqid_NC_007181.1|location__542558_542643__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA                             4.49%    passed     97.31%
+  33  Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_TGA|feature_4|seqid_NC_007181.1|location__648768_648852__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA                             5.62%    passed     99.56%
+  34  Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GCT|feature_1|seqid_NC_002578.1|location__996289_996371__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                             7.87%    passed     50.65%
+  35  Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GGA|feature_2|seqid_NC_002578.1|location__1185298_1185383____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                           4.49%    passed     17.72%
+  36  Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_TGA|feature_3|seqid_NC_002578.1|location__1340142_1340223____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                           8.99%    passed     80.59%
+  37  Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_CGA|feature_4|seqid_NC_002578.1|location__1477252_1477335__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                           6.74%    passed     42.51%
+  38  Prim_tRNA_I|ancestral_reference|noCCA                                                                                                                                                                                  17.98%    passed     43.30%
+  39  Prim_tRNA_II|ancestral_reference|noCCA                                                                                                                                                                                  7.87%    passed     25.71%
+****  TOTAL                                                                                                                                                                                                                   5.13%  1 sequences failed composition chi2 test (p-value<5%; df=3)
+
+Reading input tree file PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/03_prim_rooted/Ser_Prim_rooted_input.treefile ...
+Measuring multi-threading efficiency up to 8 CPU cores
+Increase to 10 rounds for branch lengths
+742 trees examined
+Threads: 1 / Time: 8.009 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -2210
+Threads: 2 / Time: 7.292 sec / Speedup: 1.098 / Efficiency: 55% / LogL: -2210
+Threads: 3 / Time: 7.041 sec / Speedup: 1.138 / Efficiency: 38% / LogL: -2210
+Determining AUTO threadcount: done in 22.3429 secs using 201.1% CPU
+BEST NUMBER OF THREADS: 2
+
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Time for fast ML tree search: 0.021 seconds
+
+NOTE: ModelFinder requires 0 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 89 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Akaike Information Criterion:           TVM+F+R3
+Corrected Akaike Information Criterion: F81+G4
+Bayesian Information Criterion:         TVM+F+G4
+Best-fit model: TVM+F+G4 chosen according to BIC
+
+All model information printed to PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/03_prim_rooted/Ser_Prim_rooted_ASR.model.gz
+CPU time for ModelFinder: 49.564 seconds (0h:0m:49s)
+Wall-clock time for ModelFinder: 24.565 seconds (0h:0m:24s)
+
+NOTE: 0 MB RAM (0 GB) is required!
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -1662.488
+2. Current log-likelihood: -1660.591
+3. Current log-likelihood: -1660.514
+Optimal log-likelihood: -1660.513
+Rate parameters:  A-C: 0.71180  A-G: 5.48565  A-T: 4.91017  C-G: 2.05177  C-T: 5.48565  G-T: 1.00000
+Base frequencies:  A: 0.145  C: 0.332  G: 0.364  T: 0.159
+Gamma shape alpha: 0.511
+Parameters optimization took 3 rounds (0.014 sec)
+Wrote distance file to... 
+BEST SCORE FOUND : -1660.513
+Ancestral state probabilities printed to PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/03_prim_rooted/Ser_Prim_rooted_ASR.state
+Total tree length: 6.208
+
+Total number of iterations: 0
+CPU time used for tree search: 0.000 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.000 sec (0h:0m:0s)
+Total CPU time used: 49.627 sec (0h:0m:49s)
+Total wall-clock time used: 24.600 sec (0h:0m:24s)
+
+Analysis results written to: 
+  IQ-TREE report:                PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/03_prim_rooted/Ser_Prim_rooted_ASR.iqtree
+  Maximum-likelihood tree:       PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/03_prim_rooted/Ser_Prim_rooted_ASR.treefile
+  Ancestral state:               PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/03_prim_rooted/Ser_Prim_rooted_ASR.state
+  Screen log file:               PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation/pipeline_phylogeny_asr/03_prim_rooted/Ser_Prim_rooted_ASR.log
+
+Date and Time: Wed Jul 29 11:10:47 2026

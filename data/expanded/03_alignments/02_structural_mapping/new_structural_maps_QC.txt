@@ -1,0 +1,18 @@
+
+============================================================
+Leu
+============================================================
+SS records: 30
+Mapped sequences: 30
+Mapped positions: 2549
+Unclassified positions: 0
+Output: PROJECT_ROOT/Varmnew_expanded/03_alignments/02_structural_mapping/Leu_new_per_sequence_structural_map.tsv
+
+============================================================
+Ser
+============================================================
+SS records: 24
+Mapped sequences: 24
+Mapped positions: 2045
+Unclassified positions: 0
+Output: PROJECT_ROOT/Varmnew_expanded/03_alignments/02_structural_mapping/Ser_new_per_sequence_structural_map.tsv

@@ -1,0 +1,2 @@
+dataset	alignment_site	parent	child	child_type	ancestral_state	descendant_state	direction	minimum_posterior_probability	confidence_ge_0.80
+Ser	89	ROOT	Ser_N001	internal	A	G	A>G	1.000000	yes

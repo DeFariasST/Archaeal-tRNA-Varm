@@ -1,0 +1,15 @@
+dataset	parent_anticodon_5to3	child_anticodon_5to3	child_type	high_confidence_branches
+Leu	TAA	TAG	internal	4
+Leu	TAG	CAG	internal	3
+Leu	CAG	GAG	tip	2
+Leu	CAG	TAG	tip	2
+Leu	GAG	CAG	tip	2
+Leu	TAA	CAA	tip	2
+Leu	TAG	GAG	tip	2
+Leu	CAA	TAA	internal	1
+Leu	CAG	CAA	tip	1
+Leu	CAG	GAG	internal	1
+Leu	GAG	CAA	tip	1
+Leu	GAG	CAG	internal	1
+Leu	GAG	TAG	tip	1
+Leu	TAA	CAA	internal	1

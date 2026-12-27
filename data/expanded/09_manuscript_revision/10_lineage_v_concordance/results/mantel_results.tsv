@@ -1,0 +1,5 @@
+family	comparison	mantel_r	permutation_p
+Leu	V_arm_vs_core_without_V	0.7320479193694105	0.0001
+Leu	V_arm_vs_full_tRNA	0.8596528825881692	0.0001
+Ser	V_arm_vs_core_without_V	0.3508842830704295	0.0001
+Ser	V_arm_vs_full_tRNA	0.6749635439833879	0.0001

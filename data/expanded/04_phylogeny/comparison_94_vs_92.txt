@@ -1,0 +1,135 @@
+
+======================================================================
+94 SITES
+======================================================================
+Total tips: 138
+Leu: 75
+Ser: 61
+Prim: 2
+
+Prim MRCA descendants: 2
+Prim expected: 2
+Prim intruders: 0
+Prim missing: 0
+Prim monophyletic: True
+Prim MRCA node label: Node105/100/100
+
+Leu MRCA descendants: 138
+Leu expected: 75
+Leu intruders: 63
+Leu missing: 0
+Leu monophyletic: False
+Leu MRCA node label: .
+First intruders:
+    Caldivirga_maquilingensis|Ser|CGA|tRNA29
+    Caldivirga_maquilingensis|Ser|GCT|tRNA6
+    Caldivirga_maquilingensis|Ser|GGA|tRNA13
+    Caldivirga_maquilingensis|Ser|TGA|tRNA15
+    Ignisphaera_aggregans|Ser|CGA|tRNA14
+    Ignisphaera_aggregans|Ser|GCT|tRNA31
+    Ignisphaera_aggregans|Ser|GGA|tRNA36
+    Ignisphaera_aggregans|Ser|TGA|tRNA8
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GCT|feature_3|seqid_NC_000909.1|location__1313164_1313249____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GGA|feature_1|seqid_NC_000909.1|location__186977_187066____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_TGA|feature_2|seqid_NC_000909.1|location__303991_304081____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GCT|feature_1|seqid_NC_009635.1|location__281816_281901____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GGA|feature_2|seqid_NC_009635.1|location__1145956_1146041__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_TGA|feature_3|seqid_NC_009635.1|location__1173041_1173128__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GCT|feature_3|seqid_NC_003551.1|location__1670464_1670555____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+
+Ser MRCA descendants: 138
+Ser expected: 61
+Ser intruders: 77
+Ser missing: 0
+Ser monophyletic: False
+Ser MRCA node label: .
+First intruders:
+    Caldivirga_maquilingensis|Leu|CAA|tRNA41
+    Caldivirga_maquilingensis|Leu|CAG|tRNA16
+    Caldivirga_maquilingensis|Leu|GAG|tRNA31
+    Caldivirga_maquilingensis|Leu|TAA|tRNA37
+    Caldivirga_maquilingensis|Leu|TAG|tRNA30
+    Ignisphaera_aggregans|Leu|CAA|tRNA10
+    Ignisphaera_aggregans|Leu|CAG|tRNA42
+    Ignisphaera_aggregans|Leu|GAG|tRNA5
+    Ignisphaera_aggregans|Leu|TAA|tRNA33
+    Ignisphaera_aggregans|Leu|TAG|tRNA41
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_GAG|feature_1|seqid_NC_000909.1|location__97628_97716____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAA|feature_2|seqid_NC_000909.1|location__215209_215297____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAG|feature_3|seqid_NC_000909.1|location__637981_638069____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_GAG|feature_3|seqid_NC_009635.1|location__1325633_1325718__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAA|feature_1|seqid_NC_009635.1|location__971237_971322____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+
+======================================================================
+92 SITES
+======================================================================
+Total tips: 138
+Leu: 75
+Ser: 61
+Prim: 2
+
+Prim MRCA descendants: 2
+Prim expected: 2
+Prim intruders: 0
+Prim missing: 0
+Prim monophyletic: True
+Prim MRCA node label: Node91/99.8/100
+
+Leu MRCA descendants: 138
+Leu expected: 75
+Leu intruders: 63
+Leu missing: 0
+Leu monophyletic: False
+Leu MRCA node label: .
+First intruders:
+    Caldivirga_maquilingensis|Ser|CGA|tRNA29
+    Caldivirga_maquilingensis|Ser|GCT|tRNA6
+    Caldivirga_maquilingensis|Ser|GGA|tRNA13
+    Caldivirga_maquilingensis|Ser|TGA|tRNA15
+    Ignisphaera_aggregans|Ser|CGA|tRNA14
+    Ignisphaera_aggregans|Ser|GCT|tRNA31
+    Ignisphaera_aggregans|Ser|GGA|tRNA36
+    Ignisphaera_aggregans|Ser|TGA|tRNA8
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GCT|feature_3|seqid_NC_000909.1|location__1313164_1313249____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GGA|feature_1|seqid_NC_000909.1|location__186977_187066____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_TGA|feature_2|seqid_NC_000909.1|location__303991_304081____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GCT|feature_1|seqid_NC_009635.1|location__281816_281901____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GGA|feature_2|seqid_NC_009635.1|location__1145956_1146041__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_TGA|feature_3|seqid_NC_009635.1|location__1173041_1173128__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GCT|feature_3|seqid_NC_003551.1|location__1670464_1670555____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+
+Ser MRCA descendants: 88
+Ser expected: 61
+Ser intruders: 27
+Ser missing: 0
+Ser monophyletic: False
+Ser MRCA node label: Node5/0/17
+First intruders:
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_GAG|feature_1|seqid_NC_000909.1|location__97628_97716____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAA|feature_2|seqid_NC_000909.1|location__215209_215297____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAG|feature_3|seqid_NC_000909.1|location__637981_638069____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_GAG|feature_3|seqid_NC_009635.1|location__1325633_1325718__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAA|feature_1|seqid_NC_009635.1|location__971237_971322____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAG|feature_2|seqid_NC_009635.1|location__1293937_1294022____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAA|feature_6|seqid_NC_003901.1|location__3637590_3637673____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAG|feature_1|seqid_NC_003901.1|location__181283_181368____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_3|seqid_NC_003901.1|location__2560526_2560614____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_4|seqid_NC_003901.1|location__2560705_2560790____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAA|feature_5|seqid_NC_003901.1|location__3542955_3543040__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAG|feature_2|seqid_NC_003901.1|location__945436_945521____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAA|feature_4|seqid_NC_007796.1|location__2694654_2694737__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAG|feature_2|seqid_NC_007796.1|location__677253_677338__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+    Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_GAG|feature_5|seqid_NC_007796.1|location__3068247_3068332__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+
+======================================================================
+TOPOLOGY COMPARISON
+======================================================================
+Identical taxon sets: True
+94-site internal splits: 135
+92-site internal splits: 135
+Shared splits: 51
+Only in 94-site tree: 84
+Only in 92-site tree: 84
+Robinson-Foulds distance: 168
+Maximum RF for binary trees: 270
+Normalized RF: 0.622222

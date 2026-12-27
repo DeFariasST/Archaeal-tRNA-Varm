@@ -1,0 +1,14 @@
+dataset	pair_effect	child_type	structural_region	high_confidence_unique_pair_events
+Leu	double_pair_preserving	tip	anticodon_stem	13
+Leu	double_pair_preserving	internal	anticodon_stem	10
+Leu	double_pair_preserving	tip	D_stem	7
+Leu	double_pair_preserving	tip	variable_stem	7
+Leu	double_pair_preserving	internal	acceptor_stem	6
+Leu	double_pair_preserving	tip	acceptor_stem	6
+Leu	double_pair_preserving	tip	T_stem	4
+Leu	double_pair_preserving	internal	variable_stem	4
+Leu	double_pair_preserving	internal	T_stem	3
+Leu	single_pair_preserving	internal	variable_stem	2
+Leu	double_pair_preserving	internal	D_stem	1
+Leu	pair_disrupting	tip	variable_stem	1
+Leu	pair_restoring	internal	variable_stem	1

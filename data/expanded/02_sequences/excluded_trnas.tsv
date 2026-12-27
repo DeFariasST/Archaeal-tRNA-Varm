@@ -1,0 +1,6 @@
+species	seqid	trna_number	type	anticodon	start	end	score	reason
+Caldivirga_maquilingensis	CP000852.1	4	Leu	CAA	597450	597509	43.5	possible_truncation
+Caldivirga_maquilingensis	CP000852.1	43	Leu	CAA	394254	394190	21.2	pseudogene
+Ignisphaera_aggregans	CP002098.1	22	Leu	CAA	1868619	1868699	33.5	pseudogene
+Saccharolobus_islandicus	CP002425.1	9	Leu	CAA	1247223	1247293	30.1	possible_truncation
+Vulcanisaeta_moutnovskia	CP002529.1	15	Leu	CAA	935358	935438	50.4	possible_truncation

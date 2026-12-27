@@ -1,0 +1,18 @@
+Expanded structural projection validation
+=========================================
+
+Alignment length: 94
+Alignment sequences: 138
+Modern Leu+Ser sequences: 136
+Leu structural headers: 75
+Ser structural headers: 61
+Structural map entries: 11556
+Projected residues: 11556
+
+Unmatched headers: 0
+
+Missing sequence positions: 0
+
+Base mismatches: 0
+
+Map entries not projected: 0

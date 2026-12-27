@@ -1,0 +1,15 @@
+dataset	pair_effect	child_type	structural_region	high_confidence_unique_pair_events
+Ser	double_pair_preserving	internal	anticodon_stem	12
+Ser	double_pair_preserving	internal	T_stem	10
+Ser	double_pair_preserving	tip	anticodon_stem	10
+Ser	double_pair_preserving	tip	acceptor_stem	9
+Ser	double_pair_preserving	tip	variable_stem	9
+Ser	double_pair_preserving	internal	acceptor_stem	7
+Ser	double_pair_preserving	internal	variable_stem	7
+Ser	double_pair_preserving	tip	T_stem	6
+Ser	single_pair_preserving	internal	D_stem	2
+Ser	double_pair_preserving	internal	D_stem	1
+Ser	noncanonical_to_noncanonical	tip	variable_stem	1
+Ser	pair_disrupting	tip	variable_stem	1
+Ser	single_pair_preserving	tip	D_stem	1
+Ser	single_pair_preserving	tip	variable_stem	1

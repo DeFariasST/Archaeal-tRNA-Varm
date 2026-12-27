@@ -1,0 +1,796 @@
+IQ-TREE 3.1.3 built Jul 26 2026
+
+Input file name: 08_fixed_backbone_sensitivity/Archaea_tRNA_Leu_Ser_Prim_expanded_fixed97.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (2000 replicates)
+Random seed number: 101234
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 138 sequences with 97 nucleotide sites
+Number of constant sites: 23 (= 23.7113% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 23 (= 23.7113% of all sites)
+Number of parsimony informative sites: 68
+Number of distinct site patterns: 82
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: GTR+F+I+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+GTR+F+I+G4        -3679.203    7924.405 +    0.942  168668.405 -        0    8653.049 +    0.626
+TVM+F+I+G4        -3683.013    7930.025 +   0.0567  167542.025 -        0    8656.094 +    0.137
+TIM+I+G4          -3692.798    7941.596 - 0.000174  163065.596 -        0    8657.365 +   0.0723
+TIMe+I+G4         -3692.813    7941.627 - 0.000172  163065.627 -        0    8657.396 +   0.0712
+TIMe+I+G4         -3692.813    7941.627 - 0.000172  163065.627 -        0    8657.396 +   0.0712
+K3Pu+I+G4         -3697.917    7949.833 - 2.84e-06  161961.833 -        0    8663.028 -  0.00426
+K3P+I+G4          -3697.918    7949.837 - 2.83e-06  161961.837 -        0    8663.032 -  0.00426
+K3P+I+G4          -3697.918    7949.837 - 2.83e-06  161961.837 -        0    8663.032 -  0.00426
+GTR+I+G4          -3691.388    7942.776 - 9.66e-05  165302.776 -        0    8663.695 -  0.00305
+SYM+I+G4          -3691.393    7942.787 - 9.61e-05  165302.787 -        0    8663.706 -  0.00304
+SYM+I+G4          -3691.393    7942.787 - 9.61e-05  165302.787 -        0    8663.706 -  0.00304
+TVM+I+G4          -3696.542    7951.084 - 1.52e-06  164191.084 -        0    8669.428 - 0.000174
+TVMe+I+G4         -3696.542    7951.085 - 1.52e-06  164191.085 -        0    8669.429 - 0.000174
+TVMe+I+G4         -3696.542    7951.085 - 1.52e-06  164191.085 -        0    8669.429 - 0.000174
+TIM3+F+I+G4       -3693.107    7948.214 - 6.37e-06  166432.214 -        0    8671.708 - 5.56e-05
+TPM3u+F+I+G4      -3697.791    7955.582 -  1.6e-07  165315.582 -        0    8676.501 - 5.06e-06
+TIM2+I+G4         -3703.519    7963.038 - 3.85e-09  163087.038 -        0    8678.807 -  1.6e-06
+TIM2e+I+G4        -3703.536    7963.072 - 3.78e-09  163087.072 -        0    8678.842 - 1.57e-06
+TIM2e+I+G4        -3703.536    7963.072 - 3.78e-09  163087.072 -        0    8678.842 - 1.57e-06
+TN+I+G4           -3705.918    7965.837 -  9.5e-10  161977.837 -        0    8679.032 - 1.43e-06
+TNe+I+G4          -3705.920    7965.839 - 9.48e-10  161977.839 -        0    8679.034 - 1.43e-06
+TNe+I+G4          -3705.920    7965.839 - 9.48e-10  161977.839 -        0    8679.034 - 1.43e-06
+TIM3+I+G4         -3705.946    7967.892 -  3.4e-10  163091.892 -        0    8683.661 - 1.41e-07
+TIM3e+I+G4        -3705.958    7967.917 - 3.36e-10  163091.917 -        0    8683.686 - 1.39e-07
+TIM3e+I+G4        -3705.958    7967.917 - 3.36e-10  163091.917 -        0    8683.686 - 1.39e-07
+TPM2u+I+G4        -3708.397    7970.795 - 7.96e-11  161982.795 -        0    8683.990 -  1.2e-07
+TPM2+I+G4         -3708.399    7970.798 - 7.95e-11  161982.798 -        0    8683.993 - 1.19e-07
+TPM2+I+G4         -3708.399    7970.798 - 7.95e-11  161982.798 -        0    8683.993 - 1.19e-07
+TIM2+F+I+G4       -3699.756    7961.512 - 8.25e-09  166445.512 -        0    8685.006 -  7.2e-08
+HKY+I+G4          -3711.338    7974.675 - 1.14e-11  160878.675 -        0    8685.295 - 6.23e-08
+K2P+I+G4          -3711.374    7974.747 -  1.1e-11  160878.747 -        0    8685.367 - 6.01e-08
+K2P+I+G4          -3711.374    7974.747 -  1.1e-11  160878.747 -        0    8685.367 - 6.01e-08
+TPM3u+I+G4        -3710.938    7975.876 - 6.27e-12  161987.876 -        0    8689.071 - 9.43e-09
+TPM3+I+G4         -3710.944    7975.888 - 6.24e-12  161987.888 -        0    8689.083 - 9.38e-09
+TPM3+I+G4         -3710.944    7975.888 - 6.24e-12  161987.888 -        0    8689.083 - 9.38e-09
+TPM2u+F+I+G4      -3704.188    7968.375 - 2.67e-10  165328.375 -        0    8689.294 - 8.43e-09
+TN+F+I+G4         -3707.399    7974.799 - 1.08e-11  165334.799 -        0    8695.718 -  3.4e-10
+TIM+F+I+G4        -3706.555    7975.109 - 9.21e-12  166459.109 -        0    8698.603 - 8.03e-11
+HKY+F+I+G4        -3712.545    7983.090 -  1.7e-13  164223.090 -        0    8701.434 - 1.95e-11
+K3Pu+F+I+G4       -3711.881    7983.762 - 1.22e-13  165343.762 -        0    8704.681 - 3.84e-12
+JC+I+G4           -3795.980    8141.959 - 5.41e-48  159941.959 -        0    8850.005 - 1.07e-43
+JC+I+G4           -3795.980    8141.959 - 5.41e-48  159941.959 -        0    8850.005 - 1.07e-43
+F81+I+G4          -3795.984    8141.968 - 5.38e-48  159941.968 -        0    8850.014 - 1.06e-43
+JC+G4             -3804.582    8157.164 -  2.7e-51  158857.164 - 1.47e-101    8862.635 - 1.93e-46
+JC+I+R3           -3795.589    8147.178 - 3.98e-49  163271.178 -        0    8862.948 - 1.65e-46
+JC+I+R4           -3794.455    8148.910 - 1.67e-49  165508.910 -        0    8869.829 - 5.29e-48
+JC+R4             -3800.661    8159.322 - 9.18e-52  164399.322 -        0    8877.666 - 1.05e-49
+JC+R3             -3807.782    8169.564 - 5.48e-54  162181.564 -        0    8882.759 - 8.23e-51
+JC+R5             -3800.544    8163.088 -  1.4e-52  166647.088 -        0    8886.582 - 1.22e-51
+JC+I+R2           -3833.805    8219.609 - 7.44e-65  161123.609 -        0    8930.229 - 4.05e-61
+F81+F+I+G4        -3831.482    8218.963 - 1.03e-64  163342.963 -        0    8934.733 - 4.26e-62
+JC+R2             -3859.934    8269.869 - 9.07e-76  160069.869 -        0    8977.914 - 1.79e-71
+JC+I              -3976.039    8500.077 - 9.3e-126  159200.077 - 5.06e-176    9205.548 - 6.65e-121
+JC                -4121.405    8788.810 - 1.87e-188  158392.810 +        1    9491.706 - 4.84e-183
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: GTR+F+I+G4
+
+Rate parameter R:
+
+  A-C: 0.7665
+  A-G: 3.6575
+  A-T: 4.0822
+  C-G: 1.0632
+  C-T: 5.0839
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.1565
+  pi(C) = 0.3227
+  pi(G) = 0.3676
+  pi(T) = 0.1531
+
+Rate matrix Q:
+
+  A     -1.42    0.1584    0.8612    0.4003
+  C   0.07683   -0.8258    0.2503    0.4986
+  G    0.3666    0.2198   -0.6845   0.09807
+  T    0.4092     1.051    0.2355    -1.696
+
+Model of rate heterogeneity: Invar+Gamma with 4 categories
+Proportion of invariable sites: 0.1517
+Gamma shape alpha: 0.8089
+
+ Category  Relative_rate  Proportion
+  0         0              0.1517
+  1         0.1149         0.2121
+  2         0.4841         0.2121
+  3         1.131          0.2121
+  4         2.985          0.2121
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -3595.8534 (s.e. 327.9118)
+Unconstrained log-likelihood (without tree): -416.3788
+Number of free parameters (#branches + #model parameters): 283
+Akaike information criterion (AIC) score: 7757.7067
+Corrected Akaike information criterion (AICc) score: 168501.7067
+Bayesian information criterion (BIC) score: 8486.3500
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 283
+Sample size (n, alignment length): 97
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 24.0894
+Sum of internal branch lengths: 11.1699 (46.3687% of tree length)
+
+WARNING: 28 near-zero internal branches (<0.0103) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAA|feature_1|seqid_NC_003551.1|location__563670_563760____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAA|feature_1|seqid_NC_003551.1|location__563670_563760____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|
+|  +--Methanopyrus_kandleri|strain_AV19|Leu|anticodon_GAG|feature_2|seqid_NC_003551.1|location__589640_589730____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
++--| (Node2/77.6/100)
+|  +**Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAG|feature_3|seqid_NC_003551.1|location__674555_674645__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|
+|                          +--Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_GAG|feature_1|seqid_NC_000909.1|location__97628_97716____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       +**| (Node11/0/45)
+|                       |  |  +--Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_GAG|feature_3|seqid_NC_009635.1|location__1325633_1325718__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |  +--| (Node12/68/53)
+|                       |     |           +--Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAG|feature_1|seqid_NC_003901.1|location__181283_181368____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |        +--| (Node16/70/79)
+|                       |     |        |  +**Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_3|seqid_NC_003901.1|location__2560526_2560614____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |     +--| (Node15/88.2/61)
+|                       |     |     |  |  +**Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_4|seqid_NC_003901.1|location__2560705_2560790____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |     |  +--| (Node17/85.9/61)
+|                       |     |     |     |  +--Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAG|feature_2|seqid_NC_003901.1|location__945436_945521____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |     |     +--| (Node18/94.3/63)
+|                       |     |     |        +--Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAA|feature_5|seqid_NC_003901.1|location__3542955_3543040__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |  +**| (Node14/0/33)
+|                       |     |  |  |  +--Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAG|feature_2|seqid_NC_007796.1|location__677253_677338__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |  |  +--| (Node19/83.4/62)
+|                       |     |  |     +---Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAG|feature_3|seqid_NC_007796.1|location__2548308_2548393____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     +--| (Node13/87.8/49)
+|                       |        +--Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_GAG|feature_5|seqid_NC_007796.1|location__3068247_3068332__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                    +--| (Node10/98/59)
+|                    |  |     +--Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_GAG|feature_1|seqid_NC_002578.1|location__15027_15112__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                    |  |  +--| (Node21/34.4/48)
+|                    |  |  |  +----Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAA|feature_5|seqid_NC_002578.1|location__1008252_1008337____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                    |  +--| (Node20/92.8/58)
+|                    |     |  +**Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAG|feature_2|seqid_NC_002578.1|location__656333_656418__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                    |     +--| (Node22/94.7/99)
+|                    |        +--Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAG|feature_3|seqid_NC_002578.1|location__669963_670048____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                 +--| (Node9/87.5/55)
+|                 |  +**Pyrococcus_abyssi|strain_GE5|Leu|anticodon_GAG|feature_4|seqid_NC_000868.1|location__955111_955199__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|              +**| (Node8/0/49)
+|              |  +--Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAG|feature_1|seqid_NC_000868.1|location__506289_506377____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|           +--| (Node7/95/56)
+|           |  +**Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAG|feature_3|seqid_NC_000868.1|location__823196_823284____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|        +**| (Node6/0/40)
+|        |  +--Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAA|feature_5|seqid_NC_000868.1|location__1413208_1413296__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|     +--| (Node5/86.2/69)
+|     |  |     +--Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAA|feature_2|seqid_NC_000909.1|location__215209_215297____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  |  +--| (Node24/82.3/56)
+|     |  |  |  |  +--Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAA|feature_1|seqid_NC_009635.1|location__971237_971322____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  |  |  +--| (Node25/74.2/58)
+|     |  |  |     |     +--Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAA|feature_4|seqid_NC_002578.1|location__986243_986328__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  |  |     |  +--| (Node27/90.5/95)
+|     |  |  |     |  |  +--Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAA|feature_1|seqid_NC_007796.1|location__412577_412662____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  |  |     +--| (Node26/82.2/58)
+|     |  |  |        |  +----Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAA|feature_6|seqid_NC_003901.1|location__3637590_3637673____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  |  |        +--| (Node28/55.2/73)
+|     |  |  |           +---Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAA|feature_4|seqid_NC_007796.1|location__2694654_2694737__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  +--| (Node23/97.2/56)
+|     |     |  +--Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAG|feature_3|seqid_NC_000909.1|location__637981_638069____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |     +--| (Node29/35.4/77)
+|     |        +--Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAG|feature_2|seqid_NC_009635.1|location__1293937_1294022____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  +--| (Node4/91.7/69)
+|  |  |                 +**Methanopyrus_kandleri|strain_AV19|Ser|anticodon_TGA|feature_1|seqid_NC_003551.1|location__566034_566125____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |              +--| (Node35/85.8/58)
+|  |  |              |  |  +--Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GGA|feature_2|seqid_NC_003551.1|location__1552829_1552920__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |              |  +--| (Node36/78.5/56)
+|  |  |              |     |  +**Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GCT|feature_3|seqid_NC_003551.1|location__1670464_1670555____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |              |     +--| (Node37/94.7/58)
+|  |  |              |        |      +--Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GCT|feature_3|seqid_NC_000909.1|location__1313164_1313249____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |              |        |   +--| (Node39/78.5/100)
+|  |  |              |        |   |  +--Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GCT|feature_1|seqid_NC_009635.1|location__281816_281901____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |              |        +---| (Node38/92.5/66)
+|  |  |              |            |     +**Prim_tRNA_I|ancestral_reference|noCCA
+|  |  |              |            +-----| (Node40/96.2/100)
+|  |  |              |                  +**Prim_tRNA_II|ancestral_reference|noCCA
+|  |  |           +--| (Node34/50.7/30)
+|  |  |           |  +----Ignisphaera_aggregans|Ser|CGA|tRNA14
+|  |  |        +**| (Node33/0/37)
+|  |  |        |  |                 +**Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_CGA|feature_1|seqid_NC_003364.1|location__380199_380284__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              +--| (Node46/53.4/53)
+|  |  |        |  |              |  |          +--Staphylothermus_marinus|strain_F1|Ser|anticodon_CGA|feature_1|seqid_NC_009033.1|location_join__563620_563658______563718_563770_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       +--| (Node49/92.3/52)
+|  |  |        |  |              |  |       |  |  +**Staphylothermus_marinus|strain_F1|Ser|anticodon_GGA|feature_2|seqid_NC_009033.1|location__810961_811050____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |  +--| (Node50/98/60)
+|  |  |        |  |              |  |       |     |  +--Staphylothermus_marinus|strain_F1|Ser|anticodon_TGA|feature_4|seqid_NC_009033.1|location__1017185_1017274____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |     +--| (Node51/92.8/60)
+|  |  |        |  |              |  |       |        |        +--Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GGA|feature_3|seqid_NC_007181.1|location__542558_542643__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |     +--| (Node54/75.5/58)
+|  |  |        |  |              |  |       |        |     |  |     +**Ignisphaera_aggregans|Ser|TGA|tRNA8
+|  |  |        |  |              |  |       |        |     |  |  +--| (Node56/73.5/51)
+|  |  |        |  |              |  |       |        |     |  |  |  |  +--Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_TGA|feature_4|seqid_NC_007181.1|location__648768_648852__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |     |  |  |  +--| (Node57/97.2/99)
+|  |  |        |  |              |  |       |        |     |  |  |     +--Saccharolobus_islandicus|Ser|TGA|tRNA14
+|  |  |        |  |              |  |       |        |     |  +--| (Node55/93.7/59)
+|  |  |        |  |              |  |       |        |     |     +**Ignisphaera_aggregans|Ser|GGA|tRNA36
+|  |  |        |  |              |  |       |        |  +**| (Node53/0/16)
+|  |  |        |  |              |  |       |        |  |  |                    +--Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GGA|feature_1|seqid_NC_000909.1|location__186977_187066____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 +--| (Node64/90.3/54)
+|  |  |        |  |              |  |       |        |  |  |                 |  |        +**Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GGA|feature_2|seqid_NC_009635.1|location__1145956_1146041__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |  |     +--| (Node67/68.2/16)
+|  |  |        |  |              |  |       |        |  |  |                 |  |     |  |     +--Methanosarcina_mazei|strain_Go1|Ser|anticodon_GCT|feature_1|seqid_NC_003901.1|location__1111247_1111332__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |  |     |  +-----| (Node68/99.3/92)
+|  |  |        |  |              |  |       |        |  |  |                 |  |     |        +---Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GCT|feature_4|seqid_NC_007796.1|location__3180435_3180519__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |  |  +**| (Node66/0/20)
+|  |  |        |  |              |  |       |        |  |  |                 |  |  |  +--Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_TGA|feature_3|seqid_NC_009635.1|location__1173041_1173128__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |  +--| (Node65/78.1/52)
+|  |  |        |  |              |  |       |        |  |  |                 |     |  +--Methanosarcina_mazei|strain_Go1|Ser|anticodon_GGA|feature_3|seqid_NC_003901.1|location__2557488_2557571____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |     +--| (Node69/95.9/55)
+|  |  |        |  |              |  |       |        |  |  |                 |        |        +--Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_TGA|feature_1|seqid_NC_007796.1|location__960737_960821____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |        |     +--| (Node72/88.6/99)
+|  |  |        |  |              |  |       |        |  |  |                 |        |     |  +**Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_CGA|feature_2|seqid_NC_007796.1|location__1088812_1088896__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |        |  +--| (Node71/72.9/48)
+|  |  |        |  |              |  |       |        |  |  |                 |        |  |  |        +----Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_CGA|feature_4|seqid_NC_002578.1|location__1477252_1477335__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |        |  |  |     +--| (Node75/72.2/68)
+|  |  |        |  |              |  |       |        |  |  |                 |        |  |  |     |  +--Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GGA|feature_2|seqid_NC_002578.1|location__1185298_1185383____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |        |  |  |  +--| (Node74/77.5/55)
+|  |  |        |  |              |  |       |        |  |  |                 |        |  |  |  |  +----------Methanosarcina_mazei|strain_Go1|Ser|anticodon_CGA|feature_2|seqid_NC_003901.1|location__2154730_2154810__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |        |  |  +**| (Node73/0/26)
+|  |  |        |  |              |  |       |        |  |  |                 |        |  |     +-------Methanosarcina_mazei|strain_Go1|Ser|anticodon_TGA|feature_4|seqid_NC_003901.1|location__3174092_3174177__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |                 |        +--| (Node70/13.7/46)
+|  |  |        |  |              |  |       |        |  |  |                 |           +--Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GGA|feature_3|seqid_NC_007796.1|location__2532856_2532940____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |              +--| (Node63/97.1/59)
+|  |  |        |  |              |  |       |        |  |  |              |  +--Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_TGA|feature_2|seqid_NC_000909.1|location__303991_304081____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |           +--| (Node62/62.7/39)
+|  |  |        |  |              |  |       |        |  |  |           |  +**Pyrococcus_abyssi|strain_GE5|Ser|anticodon_CGA|feature_4|seqid_NC_000868.1|location__1376124_1376211____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |        +--| (Node61/91.8/40)
+|  |  |        |  |              |  |       |        |  |  |        |  +**Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GGA|feature_2|seqid_NC_000868.1|location__638588_638675____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |     +--| (Node60/90.7/39)
+|  |  |        |  |              |  |       |        |  |  |     |  +--Pyrococcus_abyssi|strain_GE5|Ser|anticodon_TGA|feature_1|seqid_NC_000868.1|location__503939_504026____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  |  +--| (Node59/84.5/49)
+|  |  |        |  |              |  |       |        |  |  |  |  +--Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GCT|feature_3|seqid_NC_000868.1|location__894808_894895____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |  +--| (Node58/97.8/60)
+|  |  |        |  |              |  |       |        |  |     |  +--Staphylothermus_marinus|strain_F1|Ser|anticodon_GCT|feature_3|seqid_NC_009033.1|location__864113_864198____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |     +**| (Node76/0/87)
+|  |  |        |  |              |  |       |        |  |        |  +**Ignisphaera_aggregans|Ser|GCT|tRNA31
+|  |  |        |  |              |  |       |        |  |        +--| (Node77/54.4/76)
+|  |  |        |  |              |  |       |        |  |           |  +--Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GCT|feature_1|seqid_NC_007181.1|location__72569_72657__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |       |        |  |           +--| (Node78/47.4/94)
+|  |  |        |  |              |  |       |        |  |              +--Saccharolobus_islandicus|Ser|GCT|tRNA27
+|  |  |        |  |              |  |       |        +--| (Node52/97.4/58)
+|  |  |        |  |              |  |       |           +--Saccharolobus_islandicus|Ser|GGA|tRNA19
+|  |  |        |  |              |  |    +--| (Node48/38.8/51)
+|  |  |        |  |              |  |    |  +--Saccharolobus_islandicus|Ser|CGA|tRNA7
+|  |  |        |  |              |  +----| (Node47/100/60)
+|  |  |        |  |              |       +**Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_CGA|feature_2|seqid_NC_007181.1|location_join__512630_512668______512693_512740_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |           +**| (Node45/0/51)
+|  |  |        |  |           |  +**Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_TGA|feature_2|seqid_NC_003364.1|location__1025346_1025434__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |        +--| (Node44/73.6/54)
+|  |  |        |  |        |  |  +**Thermoproteus_tenax|Ser|TGA|tRNA8
+|  |  |        |  |        |  +--| (Node79/83.5/80)
+|  |  |        |  |        |     +--Thermoproteus_tenax|Ser|CGA|tRNA14
+|  |  |        |  |     +**| (Node43/0/43)
+|  |  |        |  |     |  +**Pyrobaculum_islandicum|Ser|TGA|tRNA27
+|  |  |        |  |  +--| (Node42/94.5/53)
+|  |  |        |  |  |  +--Pyrobaculum_islandicum|Ser|CGA|tRNA9
+|  |  |        |  +--| (Node41/91.2/33)
+|  |  |        |     |  +**Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GGA|feature_3|seqid_NC_003364.1|location__2007524_2007609____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |     +**| (Node80/0/88)
+|  |  |        |        +**Pyrobaculum_islandicum|Ser|GGA|tRNA5
+|  |  |     +**| (Node32/0/41)
+|  |  |     |  |  +--Caldivirga_maquilingensis|Ser|GCT|tRNA6
+|  |  |     |  +--| (Node81/95.1/82)
+|  |  |     |     +**Caldivirga_maquilingensis|Ser|TGA|tRNA15
+|  |  |  +--| (Node31/77/53)
+|  |  |  |  +**Caldivirga_maquilingensis|Ser|CGA|tRNA29
+|  |  +--| (Node30/96.9/67)
+|  |     |  +--Caldivirga_maquilingensis|Ser|GGA|tRNA13
+|  |     +--| (Node82/64/54)
+|  |        |     +--Vulcanisaeta_moutnovskia|Ser|TGA|tRNA4
+|  |        |  +**| (Node84/0/27)
+|  |        |  |  |  +**Vulcanisaeta_moutnovskia|Ser|GGA|tRNA29
+|  |        |  |  +--| (Node85/97.1/61)
+|  |        |  |     |  +--Vulcanisaeta_moutnovskia|Ser|GCT|tRNA36
+|  |        |  |     +**| (Node86/0/51)
+|  |        |  |        |           +--Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GCT|feature_4|seqid_NC_003364.1|location__2007729_2007814____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |        |  |        |        +--| (Node90/24.9/90)
+|  |        |  |        |        |  +--Pyrobaculum_islandicum|Ser|GCT|tRNA6
+|  |        |  |        |     +--| (Node89/77.3/56)
+|  |        |  |        |     |  |      +-----------Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_TGA|feature_3|seqid_NC_002578.1|location__1340142_1340223____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |        |  |        |     |  +------| (Node91/78.7/63)
+|  |        |  |        |     |         +--Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GCT|feature_1|seqid_NC_002578.1|location__996289_996371__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |        |  |        |  +--| (Node88/91.5/54)
+|  |        |  |        |  |  +**Thermoproteus_tenax|Ser|GCT|tRNA3
+|  |        |  |        +--| (Node87/82.6/50)
+|  |        |  |           +--Thermoproteus_tenax|Ser|GGA|tRNA13
+|  |        +--| (Node83/78.8/35)
+|  |           +**Vulcanisaeta_moutnovskia|Ser|CGA|tRNA6
++--| (Node3/57/74)
+   |                             +**Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAA|feature_1|seqid_NC_003364.1|location__883334_883422__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                          +--| (Node101/95.3/100)
+   |                          |  +**Pyrobaculum_islandicum|Leu|CAA|tRNA28
+   |                       +--| (Node100/87.1/85)
+   |                       |  |     +**Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAA|feature_4|seqid_NC_003364.1|location__1959974_1960062____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                       |  |  +**| (Node103/0/84)
+   |                       |  |  |  +**Pyrobaculum_islandicum|Leu|TAA|tRNA4
+   |                       |  +**| (Node102/0/64)
+   |                       |     |  +**Thermoproteus_tenax|Leu|TAA|tRNA42
+   |                       |     +--| (Node104/85.2/90)
+   |                       |        +--Thermoproteus_tenax|Leu|CAA|tRNA30
+   |                    +--| (Node99/80.2/74)
+   |                    |  |                       +**Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAG|feature_2|seqid_NC_003364.1|location__1217577_1217665____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |  |                    +**| (Node112/0/41)
+   |                    |  |                    |  +**Thermoproteus_tenax|Leu|CAG|tRNA28
+   |                    |  |                 +**| (Node111/0/96)
+   |                    |  |                 |  +**Pyrobaculum_islandicum|Leu|CAG|tRNA17
+   |                    |  |              +--| (Node110/79.3/47)
+   |                    |  |              |  |     +**Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAG|feature_5|seqid_NC_003364.1|location__2020793_2020881____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |  |              |  |  +**| (Node114/0/55)
+   |                    |  |              |  |  |  +**Thermoproteus_tenax|Leu|TAG|tRNA17
+   |                    |  |              |  +--| (Node113/74.7/83)
+   |                    |  |              |     +**Pyrobaculum_islandicum|Leu|TAG|tRNA23
+   |                    |  |           +--| (Node109/86/75)
+   |                    |  |           |  |     +**Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_GAG|feature_3|seqid_NC_003364.1|location__1420271_1420359____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |  |           |  |  +**| (Node116/0/35)
+   |                    |  |           |  |  |  +**Thermoproteus_tenax|Leu|GAG|tRNA29
+   |                    |  |           |  +**| (Node115/0/90)
+   |                    |  |           |     +**Pyrobaculum_islandicum|Leu|GAG|tRNA7
+   |                    |  |        +--| (Node108/78.3/65)
+   |                    |  |        |  |        +**Caldivirga_maquilingensis|Leu|CAG|tRNA16
+   |                    |  |        |  |     +--| (Node119/93.8/93)
+   |                    |  |        |  |     |  +--Caldivirga_maquilingensis|Leu|TAG|tRNA30
+   |                    |  |        |  |  +--| (Node118/77.1/95)
+   |                    |  |        |  |  |  +**Caldivirga_maquilingensis|Leu|GAG|tRNA31
+   |                    |  |        |  +--| (Node117/46.6/74)
+   |                    |  |        |     |     +**Vulcanisaeta_moutnovskia|Leu|TAG|tRNA32
+   |                    |  |        |     |  +--| (Node121/83.4/68)
+   |                    |  |        |     |  |  +--Vulcanisaeta_moutnovskia|Leu|CAG|tRNA47
+   |                    |  |        |     +--| (Node120/80.7/87)
+   |                    |  |        |        +**Vulcanisaeta_moutnovskia|Leu|GAG|tRNA43
+   |                    |  |     +--| (Node107/88.6/59)
+   |                    |  |     |  +**Staphylothermus_marinus|strain_F1|Leu|anticodon_GAG|feature_4|seqid_NC_009033.1|location__767377_767465____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |  |  +--| (Node106/82.8/28)
+   |                    |  |  |  +**Staphylothermus_marinus|strain_F1|Leu|anticodon_TAG|feature_2|seqid_NC_009033.1|location__633250_633338__-_|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |  +--| (Node105/77.9/63)
+   |                    |     |           +--Staphylothermus_marinus|strain_F1|Leu|anticodon_CAG|feature_1|seqid_NC_009033.1|location__558426_558514____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |     |        +--| (Node125/78.5/71)
+   |                    |     |        |  |  +**Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAG|feature_2|seqid_NC_007181.1|location_join__512778_512818______512833_512878_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |     |        |  +--| (Node126/89/78)
+   |                    |     |        |     |  +**Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAG|feature_3|seqid_NC_007181.1|location_join__716510_716550__-___716447_716492__-__|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |     |        |     +--| (Node127/24/72)
+   |                    |     |        |        +--Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_GAG|feature_4|seqid_NC_007181.1|location__799284_799369____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |     |     +**| (Node124/0/68)
+   |                    |     |     |  +**Ignisphaera_aggregans|Leu|CAG|tRNA42
+   |                    |     |  +--| (Node123/0/45)
+   |                    |     |  |  +--Ignisphaera_aggregans|Leu|GAG|tRNA5
+   |                    |     +**| (Node122/0/17)
+   |                    |        +**Ignisphaera_aggregans|Leu|TAG|tRNA41
+   |                 +--| (Node98/85.5/74)
+   |                 |  |  +--Ignisphaera_aggregans|Leu|CAA|tRNA10
+   |                 |  +--| (Node128/83.9/98)
+   |                 |     +**Ignisphaera_aggregans|Leu|TAA|tRNA33
+   |              +**| (Node97/0/52)
+   |              |  +--Staphylothermus_marinus|strain_F1|Leu|anticodon_CAA|feature_3|seqid_NC_009033.1|location_join__643024_643064__-___642941_642989__-__|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |           +--| (Node96/91.6/70)
+   |           |  +**Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAA|feature_1|seqid_NC_007181.1|location__499437_499521____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |        +**| (Node95/0/52)
+   |        |  +**Staphylothermus_marinus|strain_F1|Leu|anticodon_TAA|feature_5|seqid_NC_009033.1|location_join__841468_841508______841542_841590_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |     +--| (Node94/27.2/61)
+   |     |  |     +--Vulcanisaeta_moutnovskia|Leu|CAA|tRNA8
+   |     |  |  +**| (Node130/0/79)
+   |     |  |  |  +**Vulcanisaeta_moutnovskia|Leu|TAA|tRNA17
+   |     |  +--| (Node129/88.2/70)
+   |     |     |  +--Saccharolobus_islandicus|Leu|TAA|tRNA39
+   |     |     +--| (Node131/74.1/82)
+   |     |        |        +--Saccharolobus_islandicus|Leu|CAG|tRNA40
+   |     |        |     +--| (Node134/90.9/100)
+   |     |        |     |  +--Saccharolobus_islandicus|Leu|TAG|tRNA44
+   |     |        |  +--| (Node133/86.1/97)
+   |     |        |  |  +--Saccharolobus_islandicus|Leu|GAG|tRNA48
+   |     |        +--| (Node132/80.5/94)
+   |     |           |  +**Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAA|feature_5|seqid_NC_007181.1|location__1111006_1111090____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |     |           +--| (Node135/76.3/98)
+   |     |              +--Saccharolobus_islandicus|Leu|CAA|tRNA46
+   |  +--| (Node93/94.9/79)
+   |  |  |  +**Caldivirga_maquilingensis|Leu|TAA|tRNA37
+   |  |  +**| (Node136/0/90)
+   |  |     +--Caldivirga_maquilingensis|Leu|CAA|tRNA41
+   +--| (Node92/88.8/77)
+      +--Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAA|feature_2|seqid_NC_000868.1|location__601869_601956____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+
+Tree in newick format:
+
+(Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAA|feature_1|seqid_NC_003551.1|location__563670_563760____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1002566711,(Methanopyrus_kandleri|strain_AV19|Leu|anticodon_GAG|feature_2|seqid_NC_003551.1|location__589640_589730____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0457122291,Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAG|feature_3|seqid_NC_003551.1|location__674555_674645__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000010002)Node2/77.6/100:0.0359291443,(((((((((Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_GAG|feature_1|seqid_NC_000909.1|location__97628_97716____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1280456180,(Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_GAG|feature_3|seqid_NC_009635.1|location__1325633_1325718__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0869486723,((((Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAG|feature_1|seqid_NC_003901.1|location__181283_181368____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1893701495,Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_3|seqid_NC_003901.1|location__2560526_2560614____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000010002)Node16/70/79:0.0153936923,(Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_4|seqid_NC_003901.1|location__2560705_2560790____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000010002,(Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAG|feature_2|seqid_NC_003901.1|location__945436_945521____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0684384463,Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAA|feature_5|seqid_NC_003901.1|location__3542955_3543040__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2061596922)Node18/94.3/63:0.1605603359)Node17/85.9/61:0.0385288346)Node15/88.2/61:0.0840379992,(Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAG|feature_2|seqid_NC_007796.1|location__677253_677338__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1478764591,Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAG|feature_3|seqid_NC_007796.1|location__2548308_2548393____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.3549101128)Node19/83.4/62:0.1589704500)Node14/0/33:0.0000024539,Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_GAG|feature_5|seqid_NC_007796.1|location__3068247_3068332__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2523558147)Node13/87.8/49:0.0710998796)Node12/68/53:0.1009000407)Node11/0/45:0.0000026180,((Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_GAG|feature_1|seqid_NC_002578.1|location__15027_15112__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0290944519,Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAA|feature_5|seqid_NC_002578.1|location__1008252_1008337____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.4864893774)Node21/34.4/48:0.0423889213,(Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAG|feature_2|seqid_NC_002578.1|location__656333_656418__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000027541,Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAG|feature_3|seqid_NC_002578.1|location__669963_670048____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0164125267)Node22/94.7/99:0.2038014789)Node20/92.8/58:0.1421943187)Node10/98/59:0.2079299268,Pyrococcus_abyssi|strain_GE5|Leu|anticodon_GAG|feature_4|seqid_NC_000868.1|location__955111_955199__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0000023658)Node9/87.5/55:0.0214043613,Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAG|feature_1|seqid_NC_000868.1|location__506289_506377____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0417911696)Node8/0/49:0.0000027507,Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAG|feature_3|seqid_NC_000868.1|location__823196_823284____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0000029488)Node7/95/56:0.0691847607,Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAA|feature_5|seqid_NC_000868.1|location__1413208_1413296__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0457957934)Node6/0/40:0.0000023824,((Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAA|feature_2|seqid_NC_000909.1|location__215209_215297____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0704794641,(Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAA|feature_1|seqid_NC_009635.1|location__971237_971322____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0417379142,((Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAA|feature_4|seqid_NC_002578.1|location__986243_986328__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2883692221,Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAA|feature_1|seqid_NC_007796.1|location__412577_412662____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2125848375)Node27/90.5/95:0.1706710980,(Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAA|feature_6|seqid_NC_003901.1|location__3637590_3637673____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.4682376665,Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAA|feature_4|seqid_NC_007796.1|location__2694654_2694737__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.4035304903)Node28/55.2/73:0.0554633095)Node26/82.2/58:0.0912045452)Node25/74.2/58:0.0399507193)Node24/82.3/56:0.0541198953,(Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAG|feature_3|seqid_NC_000909.1|location__637981_638069____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0925779986,Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAG|feature_2|seqid_NC_009635.1|location__1293937_1294022____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1829568363)Node29/35.4/77:0.0383314938)Node23/97.2/56:0.1901350599)Node5/86.2/69:0.0854449322,((((((Methanopyrus_kandleri|strain_AV19|Ser|anticodon_TGA|feature_1|seqid_NC_003551.1|location__566034_566125____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000025246,(Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GGA|feature_2|seqid_NC_003551.1|location__1552829_1552920__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0219091060,(Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GCT|feature_3|seqid_NC_003551.1|location__1670464_1670555____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000021737,((Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GCT|feature_3|seqid_NC_000909.1|location__1313164_1313249____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0714487418,Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GCT|feature_1|seqid_NC_009635.1|location__281816_281901____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2814930707)Node39/78.5/100:0.1505101000,(Prim_tRNA_I|ancestral_reference|noCCA:0.0000010002,Prim_tRNA_II|ancestral_reference|noCCA:0.0000010002)Node40/96.2/100:0.5197075324)Node38/92.5/66:0.4082012149)Node37/94.7/58:0.0681020779)Node36/78.5/56:0.0217561086)Node35/85.8/58:0.1239097533,Ignisphaera_aggregans|Ser|CGA|tRNA14:0.5117465355)Node34/50.7/30:0.0760713083,((((((Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_CGA|feature_1|seqid_NC_003364.1|location__380199_380284__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000027543,(((Staphylothermus_marinus|strain_F1|Ser|anticodon_CGA|feature_1|seqid_NC_009033.1|location_join__563620_563658______563718_563770_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0394407610,(Staphylothermus_marinus|strain_F1|Ser|anticodon_GGA|feature_2|seqid_NC_009033.1|location__810961_811050____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000021786,(Staphylothermus_marinus|strain_F1|Ser|anticodon_TGA|feature_4|seqid_NC_009033.1|location__1017185_1017274____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1064023780,(((Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GGA|feature_3|seqid_NC_007181.1|location__542558_542643__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0946790794,((Ignisphaera_aggregans|Ser|TGA|tRNA8:0.0000023267,(Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_TGA|feature_4|seqid_NC_007181.1|location__648768_648852__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0858347058,Saccharolobus_islandicus|Ser|TGA|tRNA14:0.0642542707)Node57/97.2/99:0.1805353534)Node56/73.5/51:0.0217938461,Ignisphaera_aggregans|Ser|GGA|tRNA36:0.0000025277)Node55/93.7/59:0.1124842165)Node54/75.5/58:0.0198521749,(((((((Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GGA|feature_1|seqid_NC_000909.1|location__186977_187066____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0656592858,(((Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GGA|feature_2|seqid_NC_009635.1|location__1145956_1146041__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000029140,(Methanosarcina_mazei|strain_Go1|Ser|anticodon_GCT|feature_1|seqid_NC_003901.1|location__1111247_1111332__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2308817703,Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GCT|feature_4|seqid_NC_007796.1|location__3180435_3180519__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.4226977634)Node68/99.3/92:0.5687078557)Node67/68.2/16:0.0497323290,Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_TGA|feature_3|seqid_NC_009635.1|location__1173041_1173128__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.3224874233)Node66/0/20:0.0086845490,(Methanosarcina_mazei|strain_Go1|Ser|anticodon_GGA|feature_3|seqid_NC_003901.1|location__2557488_2557571____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2034957304,(((Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_TGA|feature_1|seqid_NC_007796.1|location__960737_960821____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0545464673,Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_CGA|feature_2|seqid_NC_007796.1|location__1088812_1088896__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000020559)Node72/88.6/99:0.1503967916,(((Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_CGA|feature_4|seqid_NC_002578.1|location__1477252_1477335__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.4349710079,Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GGA|feature_2|seqid_NC_002578.1|location__1185298_1185383____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1070974722)Node75/72.2/68:0.0996206392,Methanosarcina_mazei|strain_Go1|Ser|anticodon_CGA|feature_2|seqid_NC_003901.1|location__2154730_2154810__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.9604034789)Node74/77.5/55:0.1204587559,Methanosarcina_mazei|strain_Go1|Ser|anticodon_TGA|feature_4|seqid_NC_003901.1|location__3174092_3174177__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.7057581135)Node73/0/26:0.0000027277)Node71/72.9/48:0.1833577980,Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GGA|feature_3|seqid_NC_007796.1|location__2532856_2532940____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2230025101)Node70/13.7/46:0.0723311973)Node69/95.9/55:0.3251105386)Node65/78.1/52:0.0766965873)Node64/90.3/54:0.2204128559,Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_TGA|feature_2|seqid_NC_000909.1|location__303991_304081____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1916014688)Node63/97.1/59:0.3128204921,Pyrococcus_abyssi|strain_GE5|Ser|anticodon_CGA|feature_4|seqid_NC_000868.1|location__1376124_1376211____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022877)Node62/62.7/39:0.0764174451,Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GGA|feature_2|seqid_NC_000868.1|location__638588_638675____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0000023266)Node61/91.8/40:0.1474557360,Pyrococcus_abyssi|strain_GE5|Ser|anticodon_TGA|feature_1|seqid_NC_000868.1|location__503939_504026____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0703871389)Node60/90.7/39:0.1916991283,Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GCT|feature_3|seqid_NC_000868.1|location__894808_894895____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.1409271035)Node59/84.5/49:0.2481679854,(Staphylothermus_marinus|strain_F1|Ser|anticodon_GCT|feature_3|seqid_NC_009033.1|location__864113_864198____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0648305296,(Ignisphaera_aggregans|Ser|GCT|tRNA31:0.0000020103,(Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GCT|feature_1|seqid_NC_007181.1|location__72569_72657__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1839286829,Saccharolobus_islandicus|Ser|GCT|tRNA27:0.1615311294)Node78/47.4/94:0.1262540154)Node77/54.4/76:0.0532018615)Node76/0/87:0.0000020144)Node58/97.8/60:0.3127674863)Node53/0/16:0.0000029431,Saccharolobus_islandicus|Ser|GGA|tRNA19:0.0415739886)Node52/97.4/58:0.1519395539)Node51/92.8/60:0.1106577911)Node50/98/60:0.2487354713)Node49/92.3/52:0.1233922943,Saccharolobus_islandicus|Ser|CGA|tRNA7:0.0841615932)Node48/38.8/51:0.0177398501,Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_CGA|feature_2|seqid_NC_007181.1|location_join__512630_512668______512693_512740_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000021469)Node47/100/60:0.5100739143)Node46/53.4/53:0.0197027222,Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_TGA|feature_2|seqid_NC_003364.1|location__1025346_1025434__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000029310)Node45/0/51:0.0069913259,(Thermoproteus_tenax|Ser|TGA|tRNA8:0.0000022819,Thermoproteus_tenax|Ser|CGA|tRNA14:0.0221226842)Node79/83.5/80:0.0206373894)Node44/73.6/54:0.0128184359,Pyrobaculum_islandicum|Ser|TGA|tRNA27:0.0000022643)Node43/0/43:0.0000027756,Pyrobaculum_islandicum|Ser|CGA|tRNA9:0.0402603229)Node42/94.5/53:0.1149728324,(Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GGA|feature_3|seqid_NC_003364.1|location__2007524_2007609____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000010002,Pyrobaculum_islandicum|Ser|GGA|tRNA5:0.0000010002)Node80/0/88:0.0032510571)Node41/91.2/33:0.1196802202)Node33/0/37:0.0000023447,(Caldivirga_maquilingensis|Ser|GCT|tRNA6:0.1345493037,Caldivirga_maquilingensis|Ser|TGA|tRNA15:0.0000025526)Node81/95.1/82:0.1135681057)Node32/0/41:0.0000021803,Caldivirga_maquilingensis|Ser|CGA|tRNA29:0.0000022026)Node31/77/53:0.0313216911,(Caldivirga_maquilingensis|Ser|GGA|tRNA13:0.0212022881,((Vulcanisaeta_moutnovskia|Ser|TGA|tRNA4:0.0820725383,(Vulcanisaeta_moutnovskia|Ser|GGA|tRNA29:0.0000021295,(Vulcanisaeta_moutnovskia|Ser|GCT|tRNA36:0.1911261059,((((Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GCT|feature_4|seqid_NC_003364.1|location__2007729_2007814____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0186023526,Pyrobaculum_islandicum|Ser|GCT|tRNA6:0.0213483494)Node90/24.9/90:0.0464085561,(Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_TGA|feature_3|seqid_NC_002578.1|location__1340142_1340223____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:1.0282987383,Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GCT|feature_1|seqid_NC_002578.1|location__996289_996371__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0844429950)Node91/78.7/63:0.6240517880)Node89/77.3/56:0.0466730146,Thermoproteus_tenax|Ser|GCT|tRNA3:0.0000022695)Node88/91.5/54:0.0740644914,Thermoproteus_tenax|Ser|GGA|tRNA13:0.0179187441)Node87/82.6/50:0.1317876897)Node86/0/51:0.0000029802)Node85/97.1/61:0.0989755584)Node84/0/27:0.0000027985,Vulcanisaeta_moutnovskia|Ser|CGA|tRNA6:0.0000023187)Node83/78.8/35:0.0213688076)Node82/64/54:0.0141928742)Node30/96.9/67:0.2316591169)Node4/91.7/69:0.1369454825,((((((((((Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAA|feature_1|seqid_NC_003364.1|location__883334_883422__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000010002,Pyrobaculum_islandicum|Leu|CAA|tRNA28:0.0000010002)Node101/95.3/100:0.0391656723,((Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAA|feature_4|seqid_NC_003364.1|location__1959974_1960062____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000010002,Pyrobaculum_islandicum|Leu|TAA|tRNA4:0.0000010002)Node103/0/84:0.0000021394,(Thermoproteus_tenax|Leu|TAA|tRNA42:0.0000021368,Thermoproteus_tenax|Leu|CAA|tRNA30:0.0192357374)Node104/85.2/90:0.0186703808)Node102/0/64:0.0000023026)Node100/87.1/85:0.0772755708,((((((((Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAG|feature_2|seqid_NC_003364.1|location__1217577_1217665____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000010002,Thermoproteus_tenax|Leu|CAG|tRNA28:0.0000021646)Node112/0/41:0.0000029380,Pyrobaculum_islandicum|Leu|CAG|tRNA17:0.0000010002)Node111/0/96:0.0083949754,((Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAG|feature_5|seqid_NC_003364.1|location__2020793_2020881____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000010002,Thermoproteus_tenax|Leu|TAG|tRNA17:0.0000010002)Node114/0/55:0.0000010002,Pyrobaculum_islandicum|Leu|TAG|tRNA23:0.0000026837)Node113/74.7/83:0.0116127893)Node110/79.3/47:0.0191405691,((Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_GAG|feature_3|seqid_NC_003364.1|location__1420271_1420359____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000010002,Thermoproteus_tenax|Leu|GAG|tRNA29:0.0000010002)Node116/0/35:0.0000010002,Pyrobaculum_islandicum|Leu|GAG|tRNA7:0.0000010002)Node115/0/90:0.0000022135)Node109/86/75:0.0727213019,(((Caldivirga_maquilingensis|Leu|CAG|tRNA16:0.0094106111,Caldivirga_maquilingensis|Leu|TAG|tRNA30:0.0105725000)Node119/93.8/93:0.0416233890,Caldivirga_maquilingensis|Leu|GAG|tRNA31:0.0000026403)Node118/77.1/95:0.0319269474,((Vulcanisaeta_moutnovskia|Leu|TAG|tRNA32:0.0000022529,Vulcanisaeta_moutnovskia|Leu|CAG|tRNA47:0.0809275886)Node121/83.4/68:0.0206522214,Vulcanisaeta_moutnovskia|Leu|GAG|tRNA43:0.0000024885)Node120/80.7/87:0.0554676886)Node117/46.6/74:0.0473338516)Node108/78.3/65:0.0293706012,Staphylothermus_marinus|strain_F1|Leu|anticodon_GAG|feature_4|seqid_NC_009033.1|location__767377_767465____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000029782)Node107/88.6/59:0.0900200765,Staphylothermus_marinus|strain_F1|Leu|anticodon_TAG|feature_2|seqid_NC_009033.1|location__633250_633338__-_|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000021685)Node106/82.8/28:0.0187429830,((((Staphylothermus_marinus|strain_F1|Leu|anticodon_CAG|feature_1|seqid_NC_009033.1|location__558426_558514____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0194057928,(Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAG|feature_2|seqid_NC_007181.1|location_join__512778_512818______512833_512878_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000010002,(Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAG|feature_3|seqid_NC_007181.1|location_join__716510_716550__-___716447_716492__-__|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022912,Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_GAG|feature_4|seqid_NC_007181.1|location__799284_799369____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1527284056)Node127/24/72:0.0186854073)Node126/89/78:0.0396947855)Node125/78.5/71:0.0209267332,Ignisphaera_aggregans|Leu|CAG|tRNA42:0.0000021796)Node124/0/68:0.0087437821,Ignisphaera_aggregans|Leu|GAG|tRNA5:0.0412013890)Node123/0/45:0.0109280283,Ignisphaera_aggregans|Leu|TAG|tRNA41:0.0000020850)Node122/0/17:0.0000028229)Node105/77.9/63:0.0417689859)Node99/80.2/74:0.0412467835,(Ignisphaera_aggregans|Leu|CAA|tRNA10:0.0426562812,Ignisphaera_aggregans|Leu|TAA|tRNA33:0.0000010002)Node128/83.9/98:0.0437613251)Node98/85.5/74:0.0427571499,Staphylothermus_marinus|strain_F1|Leu|anticodon_CAA|feature_3|seqid_NC_009033.1|location_join__643024_643064__-___642941_642989__-__|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0412726014)Node97/0/52:0.0000021395,Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAA|feature_1|seqid_NC_007181.1|location__499437_499521____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022394)Node96/91.6/70:0.0198477634,Staphylothermus_marinus|strain_F1|Leu|anticodon_TAA|feature_5|seqid_NC_009033.1|location_join__841468_841508______841542_841590_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000028727)Node95/0/52:0.0000022015,((Vulcanisaeta_moutnovskia|Leu|CAA|tRNA8:0.0205329715,Vulcanisaeta_moutnovskia|Leu|TAA|tRNA17:0.0000010002)Node130/0/79:0.0000024226,(Saccharolobus_islandicus|Leu|TAA|tRNA39:0.0166808053,(((Saccharolobus_islandicus|Leu|CAG|tRNA40:0.1151255360,Saccharolobus_islandicus|Leu|TAG|tRNA44:0.0160045224)Node134/90.9/100:0.1156010245,Saccharolobus_islandicus|Leu|GAG|tRNA48:0.0947116640)Node133/86.1/97:0.0649545450,(Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAA|feature_5|seqid_NC_007181.1|location__1111006_1111090____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022751,Saccharolobus_islandicus|Leu|CAA|tRNA46:0.0213564163)Node135/76.3/98:0.0419127666)Node132/80.5/94:0.0600761336)Node131/74.1/82:0.0683324154)Node129/88.2/70:0.0405084006)Node94/27.2/61:0.0192252810,(Caldivirga_maquilingensis|Leu|TAA|tRNA37:0.0000020928,Caldivirga_maquilingensis|Leu|CAA|tRNA41:0.0192276792)Node136/0/90:0.0000021723)Node93/94.9/79:0.1491231797,Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAA|feature_2|seqid_NC_000868.1|location__601869_601956____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0469270971)Node92/88.8/77:0.1217114411)Node3/57/74:0.0436114559);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 2000 bootstrap trees
+Log-likelihood of consensus tree: -3599.011076
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAA|feature_1|seqid_NC_003551.1|location__563670_563760____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|
+|  +--Methanopyrus_kandleri|strain_AV19|Leu|anticodon_GAG|feature_2|seqid_NC_003551.1|location__589640_589730____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
++--| (100)
+|  +--Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAG|feature_3|seqid_NC_003551.1|location__674555_674645__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|
+|                          +--Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_GAG|feature_1|seqid_NC_000909.1|location__97628_97716____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       +--| (45)
+|                       |  |  +--Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_GAG|feature_3|seqid_NC_009635.1|location__1325633_1325718__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |  +--| (53)
+|                       |     |           +--Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAG|feature_1|seqid_NC_003901.1|location__181283_181368____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |        +--| (79)
+|                       |     |        |  +--Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_3|seqid_NC_003901.1|location__2560526_2560614____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |     +--| (61)
+|                       |     |     |  |  +--Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_4|seqid_NC_003901.1|location__2560705_2560790____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |     |  +--| (61)
+|                       |     |     |     |  +--Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAG|feature_2|seqid_NC_003901.1|location__945436_945521____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |     |     +--| (63)
+|                       |     |     |        +--Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAA|feature_5|seqid_NC_003901.1|location__3542955_3543040__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |  +--| (33)
+|                       |     |  |  |  +--Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAG|feature_2|seqid_NC_007796.1|location__677253_677338__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     |  |  +--| (62)
+|                       |     |  |     +---Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAG|feature_3|seqid_NC_007796.1|location__2548308_2548393____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                       |     +--| (49)
+|                       |        +--Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_GAG|feature_5|seqid_NC_007796.1|location__3068247_3068332__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                    +--| (59)
+|                    |  |     +--Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_GAG|feature_1|seqid_NC_002578.1|location__15027_15112__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                    |  |  +--| (48)
+|                    |  |  |  +----Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAA|feature_5|seqid_NC_002578.1|location__1008252_1008337____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                    |  +--| (58)
+|                    |     |  +--Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAG|feature_2|seqid_NC_002578.1|location__656333_656418__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                    |     +--| (99)
+|                    |        +--Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAG|feature_3|seqid_NC_002578.1|location__669963_670048____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|                 +--| (55)
+|                 |  +--Pyrococcus_abyssi|strain_GE5|Leu|anticodon_GAG|feature_4|seqid_NC_000868.1|location__955111_955199__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|              +--| (49)
+|              |  +--Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAG|feature_1|seqid_NC_000868.1|location__506289_506377____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|           +--| (56)
+|           |  +--Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAG|feature_3|seqid_NC_000868.1|location__823196_823284____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|        +--| (40)
+|        |  +--Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAA|feature_5|seqid_NC_000868.1|location__1413208_1413296__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|     +--| (69)
+|     |  |     +--Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAA|feature_2|seqid_NC_000909.1|location__215209_215297____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  |  +--| (56)
+|     |  |  |  |  +--Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAA|feature_1|seqid_NC_009635.1|location__971237_971322____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  |  |  +--| (58)
+|     |  |  |     |     +--Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAA|feature_4|seqid_NC_002578.1|location__986243_986328__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  |  |     |  +--| (95)
+|     |  |  |     |  |  +--Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAA|feature_1|seqid_NC_007796.1|location__412577_412662____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  |  |     +--| (58)
+|     |  |  |        |  +----Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAA|feature_6|seqid_NC_003901.1|location__3637590_3637673____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  |  |        +--| (73)
+|     |  |  |           +---Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAA|feature_4|seqid_NC_007796.1|location__2694654_2694737__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |  +--| (56)
+|     |     |  +--Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAG|feature_3|seqid_NC_000909.1|location__637981_638069____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|     |     +--| (77)
+|     |        +--Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAG|feature_2|seqid_NC_009635.1|location__1293937_1294022____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  +--| (69)
+|  |  |                 +--Methanopyrus_kandleri|strain_AV19|Ser|anticodon_TGA|feature_1|seqid_NC_003551.1|location__566034_566125____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |              +--| (58)
+|  |  |              |  |  +--Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GGA|feature_2|seqid_NC_003551.1|location__1552829_1552920__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |              |  +--| (56)
+|  |  |              |     |  +--Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GCT|feature_3|seqid_NC_003551.1|location__1670464_1670555____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |              |     +--| (58)
+|  |  |              |        |      +--Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GCT|feature_3|seqid_NC_000909.1|location__1313164_1313249____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |              |        |   +--| (100)
+|  |  |              |        |   |  +--Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GCT|feature_1|seqid_NC_009635.1|location__281816_281901____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |              |        +---| (66)
+|  |  |              |            |     +--Prim_tRNA_I|ancestral_reference|noCCA
+|  |  |              |            +-----| (100)
+|  |  |              |                  +--Prim_tRNA_II|ancestral_reference|noCCA
+|  |  |           +--| (30)
+|  |  |           |  +-----Ignisphaera_aggregans|Ser|CGA|tRNA14
+|  |  |        +--| (37)
+|  |  |        |  |                 +--Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_CGA|feature_1|seqid_NC_003364.1|location__380199_380284__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              +--| (53)
+|  |  |        |  |              |  |           +--Staphylothermus_marinus|strain_F1|Ser|anticodon_CGA|feature_1|seqid_NC_009033.1|location_join__563620_563658______563718_563770_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        +--| (52)
+|  |  |        |  |              |  |        |  |  +--Staphylothermus_marinus|strain_F1|Ser|anticodon_GGA|feature_2|seqid_NC_009033.1|location__810961_811050____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |  +--| (60)
+|  |  |        |  |              |  |        |     |  +--Staphylothermus_marinus|strain_F1|Ser|anticodon_TGA|feature_4|seqid_NC_009033.1|location__1017185_1017274____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |     +--| (60)
+|  |  |        |  |              |  |        |        |     +--Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GGA|feature_3|seqid_NC_007181.1|location__542558_542643__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |        |  +--| (58)
+|  |  |        |  |              |  |        |        |  |  |     +--Ignisphaera_aggregans|Ser|TGA|tRNA8
+|  |  |        |  |              |  |        |        |  |  |  +--| (51)
+|  |  |        |  |              |  |        |        |  |  |  |  |  +--Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_TGA|feature_4|seqid_NC_007181.1|location__648768_648852__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |        |  |  |  |  +--| (99)
+|  |  |        |  |              |  |        |        |  |  |  |     +--Saccharolobus_islandicus|Ser|TGA|tRNA14
+|  |  |        |  |              |  |        |        |  |  +--| (59)
+|  |  |        |  |              |  |        |        |  |     +--Ignisphaera_aggregans|Ser|GGA|tRNA36
+|  |  |        |  |              |  |        |        +--| (58)
+|  |  |        |  |              |  |        |           |  +--Saccharolobus_islandicus|Ser|GGA|tRNA19
+|  |  |        |  |              |  |        |           +--| (31)
+|  |  |        |  |              |  |        |              |                  +--Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GGA|feature_1|seqid_NC_000909.1|location__186977_187066____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               +--| (54)
+|  |  |        |  |              |  |        |              |               |  |        +--Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GGA|feature_2|seqid_NC_009635.1|location__1145956_1146041__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |  |     +--| (54)
+|  |  |        |  |              |  |        |              |               |  |     |  +--Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_TGA|feature_3|seqid_NC_009635.1|location__1173041_1173128__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |  |  +--| (20)
+|  |  |        |  |              |  |        |              |               |  |  |  |      +---Methanosarcina_mazei|strain_Go1|Ser|anticodon_GCT|feature_1|seqid_NC_003901.1|location__1111247_1111332__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |  |  |  +------| (92)
+|  |  |        |  |              |  |        |              |               |  |  |         +--Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GCT|feature_4|seqid_NC_007796.1|location__3180435_3180519__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |  +--| (52)
+|  |  |        |  |              |  |        |              |               |     |  +--Methanosarcina_mazei|strain_Go1|Ser|anticodon_GGA|feature_3|seqid_NC_003901.1|location__2557488_2557571____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |     +--| (55)
+|  |  |        |  |              |  |        |              |               |        |        +--Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_TGA|feature_1|seqid_NC_007796.1|location__960737_960821____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |        |     +--| (99)
+|  |  |        |  |              |  |        |              |               |        |     |  +--Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_CGA|feature_2|seqid_NC_007796.1|location__1088812_1088896__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |        |  +--| (48)
+|  |  |        |  |              |  |        |              |               |        |  |  |        +----Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_CGA|feature_4|seqid_NC_002578.1|location__1477252_1477335__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |        |  |  |     +--| (68)
+|  |  |        |  |              |  |        |              |               |        |  |  |     |  +--Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GGA|feature_2|seqid_NC_002578.1|location__1185298_1185383____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |        |  |  |  +--| (55)
+|  |  |        |  |              |  |        |              |               |        |  |  |  |  +----------Methanosarcina_mazei|strain_Go1|Ser|anticodon_CGA|feature_2|seqid_NC_003901.1|location__2154730_2154810__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |        |  |  +--| (26)
+|  |  |        |  |              |  |        |              |               |        |  |     +-------Methanosarcina_mazei|strain_Go1|Ser|anticodon_TGA|feature_4|seqid_NC_003901.1|location__3174092_3174177__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |               |        +--| (46)
+|  |  |        |  |              |  |        |              |               |           +--Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GGA|feature_3|seqid_NC_007796.1|location__2532856_2532940____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |           +---| (59)
+|  |  |        |  |              |  |        |              |           |   +--Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_TGA|feature_2|seqid_NC_000909.1|location__303991_304081____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |        +--| (40)
+|  |  |        |  |              |  |        |              |        |  |  +--Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GGA|feature_2|seqid_NC_000868.1|location__638588_638675____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |        |  +--| (43)
+|  |  |        |  |              |  |        |              |        |     +--Pyrococcus_abyssi|strain_GE5|Ser|anticodon_CGA|feature_4|seqid_NC_000868.1|location__1376124_1376211____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |     +--| (39)
+|  |  |        |  |              |  |        |              |     |  +--Pyrococcus_abyssi|strain_GE5|Ser|anticodon_TGA|feature_1|seqid_NC_000868.1|location__503939_504026____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              |  +--| (49)
+|  |  |        |  |              |  |        |              |  |  +--Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GCT|feature_3|seqid_NC_000868.1|location__894808_894895____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |              +--| (60)
+|  |  |        |  |              |  |        |                 |  +--Staphylothermus_marinus|strain_F1|Ser|anticodon_GCT|feature_3|seqid_NC_009033.1|location__864113_864198____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |                 +--| (87)
+|  |  |        |  |              |  |        |                    |  +--Ignisphaera_aggregans|Ser|GCT|tRNA31
+|  |  |        |  |              |  |        |                    +--| (76)
+|  |  |        |  |              |  |        |                       |  +--Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GCT|feature_1|seqid_NC_007181.1|location__72569_72657__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |              |  |        |                       +--| (94)
+|  |  |        |  |              |  |        |                          +--Saccharolobus_islandicus|Ser|GCT|tRNA27
+|  |  |        |  |              |  |     +--| (51)
+|  |  |        |  |              |  |     |  +--Saccharolobus_islandicus|Ser|CGA|tRNA7
+|  |  |        |  |              |  +-----| (60)
+|  |  |        |  |              |        +--Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_CGA|feature_2|seqid_NC_007181.1|location_join__512630_512668______512693_512740_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |           +--| (51)
+|  |  |        |  |           |  +--Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_TGA|feature_2|seqid_NC_003364.1|location__1025346_1025434__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |  |        +--| (54)
+|  |  |        |  |        |  |  +--Thermoproteus_tenax|Ser|TGA|tRNA8
+|  |  |        |  |        |  +--| (80)
+|  |  |        |  |        |     +--Thermoproteus_tenax|Ser|CGA|tRNA14
+|  |  |        |  |     +--| (43)
+|  |  |        |  |     |  +--Pyrobaculum_islandicum|Ser|TGA|tRNA27
+|  |  |        |  |  +--| (53)
+|  |  |        |  |  |  +--Pyrobaculum_islandicum|Ser|CGA|tRNA9
+|  |  |        |  +--| (33)
+|  |  |        |     |  +--Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GGA|feature_3|seqid_NC_003364.1|location__2007524_2007609____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |  |        |     +--| (88)
+|  |  |        |        +--Pyrobaculum_islandicum|Ser|GGA|tRNA5
+|  |  |     +--| (41)
+|  |  |     |  |  +--Caldivirga_maquilingensis|Ser|GCT|tRNA6
+|  |  |     |  +--| (82)
+|  |  |     |     +--Caldivirga_maquilingensis|Ser|TGA|tRNA15
+|  |  |  +--| (53)
+|  |  |  |  +--Caldivirga_maquilingensis|Ser|CGA|tRNA29
+|  |  +--| (67)
+|  |     |  +--Caldivirga_maquilingensis|Ser|GGA|tRNA13
+|  |     +--| (54)
+|  |        |     +--Vulcanisaeta_moutnovskia|Ser|TGA|tRNA4
+|  |        |  +--| (27)
+|  |        |  |  |  +--Vulcanisaeta_moutnovskia|Ser|GGA|tRNA29
+|  |        |  |  +--| (61)
+|  |        |  |     |  +--Vulcanisaeta_moutnovskia|Ser|GCT|tRNA36
+|  |        |  |     +--| (51)
+|  |        |  |        |           +--Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GCT|feature_4|seqid_NC_003364.1|location__2007729_2007814____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |        |  |        |        +--| (90)
+|  |        |  |        |        |  +--Pyrobaculum_islandicum|Ser|GCT|tRNA6
+|  |        |  |        |     +--| (56)
+|  |        |  |        |     |  |      +-----------Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_TGA|feature_3|seqid_NC_002578.1|location__1340142_1340223____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |        |  |        |     |  +------| (63)
+|  |        |  |        |     |         +--Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GCT|feature_1|seqid_NC_002578.1|location__996289_996371__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+|  |        |  |        |  +--| (54)
+|  |        |  |        |  |  +--Thermoproteus_tenax|Ser|GCT|tRNA3
+|  |        |  |        +--| (50)
+|  |        |  |           +--Thermoproteus_tenax|Ser|GGA|tRNA13
+|  |        +--| (35)
+|  |           +--Vulcanisaeta_moutnovskia|Ser|CGA|tRNA6
++--| (74)
+   |                             +--Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAA|feature_1|seqid_NC_003364.1|location__883334_883422__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                          +--| (100)
+   |                          |  +--Pyrobaculum_islandicum|Leu|CAA|tRNA28
+   |                       +--| (85)
+   |                       |  |     +--Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAA|feature_4|seqid_NC_003364.1|location__1959974_1960062____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                       |  |  +--| (84)
+   |                       |  |  |  +--Pyrobaculum_islandicum|Leu|TAA|tRNA4
+   |                       |  +--| (64)
+   |                       |     |  +--Thermoproteus_tenax|Leu|TAA|tRNA42
+   |                       |     +--| (90)
+   |                       |        +--Thermoproteus_tenax|Leu|CAA|tRNA30
+   |                    +--| (74)
+   |                    |  |                       +--Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAG|feature_2|seqid_NC_003364.1|location__1217577_1217665____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |  |                    +--| (45)
+   |                    |  |                    |  +--Pyrobaculum_islandicum|Leu|CAG|tRNA17
+   |                    |  |                 +--| (96)
+   |                    |  |                 |  +--Thermoproteus_tenax|Leu|CAG|tRNA28
+   |                    |  |              +--| (47)
+   |                    |  |              |  |     +--Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAG|feature_5|seqid_NC_003364.1|location__2020793_2020881____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |  |              |  |  +--| (55)
+   |                    |  |              |  |  |  +--Thermoproteus_tenax|Leu|TAG|tRNA17
+   |                    |  |              |  +--| (83)
+   |                    |  |              |     +--Pyrobaculum_islandicum|Leu|TAG|tRNA23
+   |                    |  |           +--| (75)
+   |                    |  |           |  |     +--Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_GAG|feature_3|seqid_NC_003364.1|location__1420271_1420359____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |  |           |  |  +--| (38)
+   |                    |  |           |  |  |  +--Pyrobaculum_islandicum|Leu|GAG|tRNA7
+   |                    |  |           |  +--| (90)
+   |                    |  |           |     +--Thermoproteus_tenax|Leu|GAG|tRNA29
+   |                    |  |        +--| (65)
+   |                    |  |        |  |        +--Caldivirga_maquilingensis|Leu|CAG|tRNA16
+   |                    |  |        |  |     +--| (93)
+   |                    |  |        |  |     |  +--Caldivirga_maquilingensis|Leu|TAG|tRNA30
+   |                    |  |        |  |  +--| (95)
+   |                    |  |        |  |  |  +--Caldivirga_maquilingensis|Leu|GAG|tRNA31
+   |                    |  |        |  +--| (74)
+   |                    |  |        |     |     +--Vulcanisaeta_moutnovskia|Leu|TAG|tRNA32
+   |                    |  |        |     |  +--| (68)
+   |                    |  |        |     |  |  +--Vulcanisaeta_moutnovskia|Leu|CAG|tRNA47
+   |                    |  |        |     +--| (87)
+   |                    |  |        |        +--Vulcanisaeta_moutnovskia|Leu|GAG|tRNA43
+   |                    |  |     +--| (59)
+   |                    |  |     |  +--Staphylothermus_marinus|strain_F1|Leu|anticodon_GAG|feature_4|seqid_NC_009033.1|location__767377_767465____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |  |  +--| (28)
+   |                    |  |  |  +--Staphylothermus_marinus|strain_F1|Leu|anticodon_TAG|feature_2|seqid_NC_009033.1|location__633250_633338__-_|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |  +--| (63)
+   |                    |     |           +--Staphylothermus_marinus|strain_F1|Leu|anticodon_CAG|feature_1|seqid_NC_009033.1|location__558426_558514____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |     |        +--| (71)
+   |                    |     |        |  |  +--Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAG|feature_2|seqid_NC_007181.1|location_join__512778_512818______512833_512878_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |     |        |  +--| (78)
+   |                    |     |        |     |  +--Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAG|feature_3|seqid_NC_007181.1|location_join__716510_716550__-___716447_716492__-__|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |     |        |     +--| (72)
+   |                    |     |        |        +--Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_GAG|feature_4|seqid_NC_007181.1|location__799284_799369____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |                    |     |     +--| (68)
+   |                    |     |     |  +--Ignisphaera_aggregans|Leu|CAG|tRNA42
+   |                    |     |  +--| (45)
+   |                    |     |  |  +--Ignisphaera_aggregans|Leu|GAG|tRNA5
+   |                    |     +--| (17)
+   |                    |        +--Ignisphaera_aggregans|Leu|TAG|tRNA41
+   |                 +--| (74)
+   |                 |  |  +--Ignisphaera_aggregans|Leu|CAA|tRNA10
+   |                 |  +--| (98)
+   |                 |     +--Ignisphaera_aggregans|Leu|TAA|tRNA33
+   |              +--| (52)
+   |              |  +--Staphylothermus_marinus|strain_F1|Leu|anticodon_CAA|feature_3|seqid_NC_009033.1|location_join__643024_643064__-___642941_642989__-__|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |           +--| (70)
+   |           |  +--Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAA|feature_1|seqid_NC_007181.1|location__499437_499521____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |        +--| (52)
+   |        |  +--Staphylothermus_marinus|strain_F1|Leu|anticodon_TAA|feature_5|seqid_NC_009033.1|location_join__841468_841508______841542_841590_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |     +--| (61)
+   |     |  |     +--Vulcanisaeta_moutnovskia|Leu|CAA|tRNA8
+   |     |  |  +--| (79)
+   |     |  |  |  +--Vulcanisaeta_moutnovskia|Leu|TAA|tRNA17
+   |     |  +--| (70)
+   |     |     |  +--Saccharolobus_islandicus|Leu|TAA|tRNA39
+   |     |     +--| (82)
+   |     |        |        +--Saccharolobus_islandicus|Leu|CAG|tRNA40
+   |     |        |     +--| (100)
+   |     |        |     |  +--Saccharolobus_islandicus|Leu|TAG|tRNA44
+   |     |        |  +--| (97)
+   |     |        |  |  +--Saccharolobus_islandicus|Leu|GAG|tRNA48
+   |     |        +--| (94)
+   |     |           |  +--Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAA|feature_5|seqid_NC_007181.1|location__1111006_1111090____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+   |     |           +--| (98)
+   |     |              +--Saccharolobus_islandicus|Leu|CAA|tRNA46
+   |  +--| (79)
+   |  |  |  +--Caldivirga_maquilingensis|Leu|TAA|tRNA37
+   |  |  +--| (90)
+   |  |     +--Caldivirga_maquilingensis|Leu|CAA|tRNA41
+   +--| (77)
+      +--Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAA|feature_2|seqid_NC_000868.1|location__601869_601956____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+
+
+Consensus tree in newick format: 
+
+(Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAA|feature_1|seqid_NC_003551.1|location__563670_563760____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0993249881,(Methanopyrus_kandleri|strain_AV19|Leu|anticodon_GAG|feature_2|seqid_NC_003551.1|location__589640_589730____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0452441780,Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAG|feature_3|seqid_NC_003551.1|location__674555_674645__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790)100:0.0354383030,(((((((((Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_GAG|feature_1|seqid_NC_000909.1|location__97628_97716____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1267980390,(Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_GAG|feature_3|seqid_NC_009635.1|location__1325633_1325718__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0870746732,((((Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAG|feature_1|seqid_NC_003901.1|location__181283_181368____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1883196084,Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_3|seqid_NC_003901.1|location__2560526_2560614____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790)79:0.0153121552,(Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_4|seqid_NC_003901.1|location__2560705_2560790____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,(Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAG|feature_2|seqid_NC_003901.1|location__945436_945521____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0683290171,Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAA|feature_5|seqid_NC_003901.1|location__3542955_3543040__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2040806061)63:0.1598536703)61:0.0383376832)61:0.0839589551,(Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAG|feature_2|seqid_NC_007796.1|location__677253_677338__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1472660576,Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAG|feature_3|seqid_NC_007796.1|location__2548308_2548393____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.3506619366)62:0.1580502227)33:0.0000029837,Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_GAG|feature_5|seqid_NC_007796.1|location__3068247_3068332__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2507707343)49:0.0709177675)53:0.0993646423)45:0.0000020449,((Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_GAG|feature_1|seqid_NC_002578.1|location__15027_15112__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0290652825,Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAA|feature_5|seqid_NC_002578.1|location__1008252_1008337____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.4805667461)48:0.0413975227,(Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAG|feature_2|seqid_NC_002578.1|location__656333_656418__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000027211,Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAG|feature_3|seqid_NC_002578.1|location__669963_670048____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0162883983)99:0.2020069146)58:0.1407541417)59:0.2056974728,Pyrococcus_abyssi|strain_GE5|Leu|anticodon_GAG|feature_4|seqid_NC_000868.1|location__955111_955199__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790)55:0.0211970253,Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAG|feature_1|seqid_NC_000868.1|location__506289_506377____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0413968651)49:0.0000024993,Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAG|feature_3|seqid_NC_000868.1|location__823196_823284____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790)56:0.0684039724,Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAA|feature_5|seqid_NC_000868.1|location__1413208_1413296__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0453414851)40:0.0000023452,((Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAA|feature_2|seqid_NC_000909.1|location__215209_215297____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0698735714,(Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAA|feature_1|seqid_NC_009635.1|location__971237_971322____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0412704650,((Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAA|feature_4|seqid_NC_002578.1|location__986243_986328__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2846503380,Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAA|feature_1|seqid_NC_007796.1|location__412577_412662____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2100628142)95:0.1681227148,(Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAA|feature_6|seqid_NC_003901.1|location__3637590_3637673____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.4606564470,Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAA|feature_4|seqid_NC_007796.1|location__2694654_2694737__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.3987958842)73:0.0573904090)58:0.0902993455)58:0.0396785192)56:0.0534909912,(Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAG|feature_3|seqid_NC_000909.1|location__637981_638069____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0914822359,Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAG|feature_2|seqid_NC_009635.1|location__1293937_1294022____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1814427511)77:0.0383506086)56:0.1881807262)69:0.0844067171,((((((Methanopyrus_kandleri|strain_AV19|Ser|anticodon_TGA|feature_1|seqid_NC_003551.1|location__566034_566125____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,(Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GGA|feature_2|seqid_NC_003551.1|location__1552829_1552920__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0216792857,(Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GCT|feature_3|seqid_NC_003551.1|location__1670464_1670555____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,((Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GCT|feature_3|seqid_NC_000909.1|location__1313164_1313249____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0711876588,Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GCT|feature_1|seqid_NC_009635.1|location__281816_281901____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2775755533)100:0.1492268533,(Prim_tRNA_I|ancestral_reference|noCCA:0.0000022790,Prim_tRNA_II|ancestral_reference|noCCA:0.0000022790)100:0.5098293122)66:0.4027612329)58:0.0673708244)56:0.0215409756)58:0.1229202500,Ignisphaera_aggregans|Ser|CGA|tRNA14:0.5052241455)30:0.0749655006,((((((Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_CGA|feature_1|seqid_NC_003364.1|location__380199_380284__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,(((Staphylothermus_marinus|strain_F1|Ser|anticodon_CGA|feature_1|seqid_NC_009033.1|location_join__563620_563658______563718_563770_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0391932013,(Staphylothermus_marinus|strain_F1|Ser|anticodon_GGA|feature_2|seqid_NC_009033.1|location__810961_811050____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000023004,(Staphylothermus_marinus|strain_F1|Ser|anticodon_TGA|feature_4|seqid_NC_009033.1|location__1017185_1017274____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1057264548,((Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GGA|feature_3|seqid_NC_007181.1|location__542558_542643__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0940020588,((Ignisphaera_aggregans|Ser|TGA|tRNA8:0.0000029837,(Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_TGA|feature_4|seqid_NC_007181.1|location__648768_648852__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0852517298,Saccharolobus_islandicus|Ser|TGA|tRNA14:0.0637530604)99:0.1791768122)51:0.0216396828,Ignisphaera_aggregans|Ser|GGA|tRNA36:0.0000029837)59:0.1117274683)58:0.0196633960,(Saccharolobus_islandicus|Ser|GGA|tRNA19:0.0412868278,((((((Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GGA|feature_1|seqid_NC_000909.1|location__186977_187066____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0677076270,(((Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GGA|feature_2|seqid_NC_009635.1|location__1145956_1146041__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0460204265,Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_TGA|feature_3|seqid_NC_009635.1|location__1173041_1173128__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA:0.3201016192)54:0.0242017636,(Methanosarcina_mazei|strain_Go1|Ser|anticodon_GCT|feature_1|seqid_NC_003901.1|location__1111247_1111332__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.3672674965,Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GCT|feature_4|seqid_NC_007796.1|location__3180435_3180519__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2789948576)92:0.6045345686)20:0.0000023004,(Methanosarcina_mazei|strain_Go1|Ser|anticodon_GGA|feature_3|seqid_NC_003901.1|location__2557488_2557571____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2014509137,(((Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_TGA|feature_1|seqid_NC_007796.1|location__960737_960821____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0540815265,Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_CGA|feature_2|seqid_NC_007796.1|location__1088812_1088896__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790)99:0.1520708385,(((Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_CGA|feature_4|seqid_NC_002578.1|location__1477252_1477335__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.4331554495,Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GGA|feature_2|seqid_NC_002578.1|location__1185298_1185383____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1025270591)68:0.0991538519,Methanosarcina_mazei|strain_Go1|Ser|anticodon_CGA|feature_2|seqid_NC_003901.1|location__2154730_2154810__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.9549795283)55:0.1182058300,Methanosarcina_mazei|strain_Go1|Ser|anticodon_TGA|feature_4|seqid_NC_003901.1|location__3174092_3174177__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA:0.6969659570)26:0.0000026554)48:0.1752297705,Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GGA|feature_3|seqid_NC_007796.1|location__2532856_2532940____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2211252546)46:0.0702608167)55:0.3147241686)52:0.0626766568)54:0.1829885862,Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_TGA|feature_2|seqid_NC_000909.1|location__303991_304081____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA:0.2273216378)59:0.3582450738,(Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GGA|feature_2|seqid_NC_000868.1|location__638588_638675____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0000023004,Pyrococcus_abyssi|strain_GE5|Ser|anticodon_CGA|feature_4|seqid_NC_000868.1|location__1376124_1376211____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0777088426)43:0.0990016027)40:0.0411812468,Pyrococcus_abyssi|strain_GE5|Ser|anticodon_TGA|feature_1|seqid_NC_000868.1|location__503939_504026____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0801877721)39:0.1811708999,Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GCT|feature_3|seqid_NC_000868.1|location__894808_894895____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.1381887022)49:0.2460483846,(Staphylothermus_marinus|strain_F1|Ser|anticodon_GCT|feature_3|seqid_NC_009033.1|location__864113_864198____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0648366137,(Ignisphaera_aggregans|Ser|GCT|tRNA31:0.0000026556,(Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GCT|feature_1|seqid_NC_007181.1|location__72569_72657__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1832408740,Saccharolobus_islandicus|Ser|GCT|tRNA27:0.1601976563)94:0.1251482458)76:0.0525196688)87:0.0002177485)60:0.3092105241)31:0.0000023004)58:0.1507223674)60:0.1097394061)60:0.2470674831)52:0.1223751289,Saccharolobus_islandicus|Ser|CGA|tRNA7:0.0835316245)51:0.0176333496,Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_CGA|feature_2|seqid_NC_007181.1|location_join__512630_512668______512693_512740_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000029837)60:0.5034666821)53:0.0194918547,Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_TGA|feature_2|seqid_NC_003364.1|location__1025346_1025434__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790)51:0.0068823337,(Thermoproteus_tenax|Ser|TGA|tRNA8:0.0000022790,Thermoproteus_tenax|Ser|CGA|tRNA14:0.0218686811)80:0.0204066945)54:0.0127179442,Pyrobaculum_islandicum|Ser|TGA|tRNA27:0.0000022790)43:0.0000022790,Pyrobaculum_islandicum|Ser|CGA|tRNA9:0.0398333075)53:0.1134267068,(Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GGA|feature_3|seqid_NC_003364.1|location__2007524_2007609____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,Pyrobaculum_islandicum|Ser|GGA|tRNA5:0.0000022790)88:0.0033741971)33:0.1180045692)37:0.0000029837,(Caldivirga_maquilingensis|Ser|GCT|tRNA6:0.1338052455,Caldivirga_maquilingensis|Ser|TGA|tRNA15:0.0000022790)82:0.1134055425)41:0.0000028660,Caldivirga_maquilingensis|Ser|CGA|tRNA29:0.0000026540)53:0.0301433409,(Caldivirga_maquilingensis|Ser|GGA|tRNA13:0.0209987370,((Vulcanisaeta_moutnovskia|Ser|TGA|tRNA4:0.0813321349,(Vulcanisaeta_moutnovskia|Ser|GGA|tRNA29:0.0000022790,(Vulcanisaeta_moutnovskia|Ser|GCT|tRNA36:0.1895556404,((((Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GCT|feature_4|seqid_NC_003364.1|location__2007729_2007814____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0185185848,Pyrobaculum_islandicum|Ser|GCT|tRNA6:0.0212572762)90:0.0462491912,(Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_TGA|feature_3|seqid_NC_002578.1|location__1340142_1340223____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:1.0211417540,Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GCT|feature_1|seqid_NC_002578.1|location__996289_996371__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0815591342)63:0.6202321725)56:0.0464120614,Thermoproteus_tenax|Ser|GCT|tRNA3:0.0000022790)54:0.0737173529,Thermoproteus_tenax|Ser|GGA|tRNA13:0.0177847023)50:0.1311418092)51:0.0000027110)61:0.0990124909)27:0.0000023004,Vulcanisaeta_moutnovskia|Ser|CGA|tRNA6:0.0000022790)35:0.0211666190)54:0.0149272728)67:0.2272184437)69:0.1350786199,((((((((((Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAA|feature_1|seqid_NC_003364.1|location__883334_883422__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,Pyrobaculum_islandicum|Leu|CAA|tRNA28:0.0000022790)100:0.0389664654,((Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAA|feature_4|seqid_NC_003364.1|location__1959974_1960062____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,Pyrobaculum_islandicum|Leu|TAA|tRNA4:0.0000022790)84:0.0000022790,(Thermoproteus_tenax|Leu|TAA|tRNA42:0.0000022790,Thermoproteus_tenax|Leu|CAA|tRNA30:0.0191385891)90:0.0185781634)64:0.0000022790)85:0.0768267675,((((((((Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAG|feature_2|seqid_NC_003364.1|location__1217577_1217665____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,Pyrobaculum_islandicum|Leu|CAG|tRNA17:0.0000022790)45:0.0000022790,Thermoproteus_tenax|Leu|CAG|tRNA28:0.0000022790)96:0.0082734329,((Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAG|feature_5|seqid_NC_003364.1|location__2020793_2020881____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,Thermoproteus_tenax|Leu|TAG|tRNA17:0.0000022790)55:0.0000022790,Pyrobaculum_islandicum|Leu|TAG|tRNA23:0.0000022790)83:0.0116176770)47:0.0190401798,((Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_GAG|feature_3|seqid_NC_003364.1|location__1420271_1420359____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,Pyrobaculum_islandicum|Leu|GAG|tRNA7:0.0000022790)38:0.0000022790,Thermoproteus_tenax|Leu|GAG|tRNA29:0.0000022790)90:0.0000022790)75:0.0721999934,(((Caldivirga_maquilingensis|Leu|CAG|tRNA16:0.0091217008,Caldivirga_maquilingensis|Leu|TAG|tRNA30:0.0107527170)93:0.0414174563,Caldivirga_maquilingensis|Leu|GAG|tRNA31:0.0000023004)95:0.0320152420,((Vulcanisaeta_moutnovskia|Leu|TAG|tRNA32:0.0000022790,Vulcanisaeta_moutnovskia|Leu|CAG|tRNA47:0.0805017053)68:0.0205402622,Vulcanisaeta_moutnovskia|Leu|GAG|tRNA43:0.0000022790)87:0.0549312206)74:0.0468831855)65:0.0292187773,Staphylothermus_marinus|strain_F1|Leu|anticodon_GAG|feature_4|seqid_NC_009033.1|location__767377_767465____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000024954)59:0.0895098614,Staphylothermus_marinus|strain_F1|Leu|anticodon_TAG|feature_2|seqid_NC_009033.1|location__633250_633338__-_|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000020398)28:0.0186509075,((((Staphylothermus_marinus|strain_F1|Leu|anticodon_CAG|feature_1|seqid_NC_009033.1|location__558426_558514____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0193168495,(Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAG|feature_2|seqid_NC_007181.1|location_join__512778_512818______512833_512878_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,(Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAG|feature_3|seqid_NC_007181.1|location_join__716510_716550__-___716447_716492__-__|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000027589,Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_GAG|feature_4|seqid_NC_007181.1|location__799284_799369____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.1515830341)72:0.0186056188)78:0.0395140035)71:0.0207734999,Ignisphaera_aggregans|Leu|CAG|tRNA42:0.0000022790)68:0.0088747838,Ignisphaera_aggregans|Leu|GAG|tRNA5:0.0409860637)45:0.0106783986,Ignisphaera_aggregans|Leu|TAG|tRNA41:0.0000022790)17:0.0000023004)63:0.0415305881)74:0.0411994203,(Ignisphaera_aggregans|Leu|CAA|tRNA10:0.0424760523,Ignisphaera_aggregans|Leu|TAA|tRNA33:0.0000022790)98:0.0438470930)74:0.0421029947,Staphylothermus_marinus|strain_F1|Leu|anticodon_CAA|feature_3|seqid_NC_009033.1|location_join__643024_643064__-___642941_642989__-__|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0408739488)52:0.0000022790,Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAA|feature_1|seqid_NC_007181.1|location__499437_499521____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790)70:0.0196620477,Staphylothermus_marinus|strain_F1|Leu|anticodon_TAA|feature_5|seqid_NC_009033.1|location_join__841468_841508______841542_841590_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790)52:0.0000022790,((Vulcanisaeta_moutnovskia|Leu|CAA|tRNA8:0.0203360555,Vulcanisaeta_moutnovskia|Leu|TAA|tRNA17:0.0000022790)79:0.0000022790,(Saccharolobus_islandicus|Leu|TAA|tRNA39:0.0165471625,(((Saccharolobus_islandicus|Leu|CAG|tRNA40:0.1144365537,Saccharolobus_islandicus|Leu|TAG|tRNA44:0.0162232253)100:0.1141056548,Saccharolobus_islandicus|Leu|GAG|tRNA48:0.0939950536)97:0.0643320296,(Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAA|feature_5|seqid_NC_007181.1|location__1111006_1111090____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA:0.0000022790,Saccharolobus_islandicus|Leu|CAA|tRNA46:0.0211761605)98:0.0414516531)94:0.0595645763)82:0.0675808180)70:0.0401261966)61:0.0190523172,(Caldivirga_maquilingensis|Leu|TAA|tRNA37:0.0000022790,Caldivirga_maquilingensis|Leu|CAA|tRNA41:0.0190552769)90:0.0000027719)79:0.1474332516,Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAA|feature_2|seqid_NC_000868.1|location__601869_601956____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA:0.0463548027)77:0.1203422791)74:0.0429951703);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t 08_fixed_backbone_sensitivity/phylogeny/Leu_Ser_Prim_expanded_fixed97.treefile -m "GTR{0.766499,3.65751,4.08217,1.06317,5.08386}+F{0.156506,0.322726,0.367646,0.153122}+I{0.151675}+G4{0.808949}" --length 97
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s 08_fixed_backbone_sensitivity/Archaea_tRNA_Leu_Ser_Prim_expanded_fixed97.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s 08_fixed_backbone_sensitivity/Archaea_tRNA_Leu_Ser_Prim_expanded_fixed97.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Sep 21 17:04:12 2026
+Total CPU time used: 546.828471 seconds (0h:9m:6s)
+Total wall-clock time used: 281.5322649 seconds (0h:4m:41s)
+

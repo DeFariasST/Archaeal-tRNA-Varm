@@ -1,0 +1,41 @@
+Expanded structural projection validation
+=========================================
+
+Alignment length: 97
+Alignment sequences: 138
+Modern Leu+Ser sequences: 136
+Leu structural headers: 75
+Ser structural headers: 61
+Structural map entries: 11556
+Projected residues: 11555
+
+Unmatched headers: 0
+
+Missing sequence positions: 0
+
+Base mismatches: 22
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	49	C	G	51
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	50	G	T	52
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	51	T	A	55
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	54	A	G	59
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	55	G	C	60
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	57	C	T	62
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	58	T	G	64
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	59	G	C	65
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	60	C	G	73
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	61	G	C	74
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	62	C	G	75
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	65	G	T	78
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	67	T	C	80
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	68	C	A	81
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	71	A	T	84
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	72	T	C	85
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	75	C	G	88
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	76	G	T	89
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	77	T	C	90
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	81	C	G	94
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	83	G	C	96
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	84	C	G	97
+
+Map entries not projected: 1
+Ser	Saccharolobus_islandicus|Ser|TGA|tRNA14	85

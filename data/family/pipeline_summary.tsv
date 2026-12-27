@@ -1,0 +1,3 @@
+dataset	input_sequences	alignment_length	rooting_report	directional_substitutions	high_confidence_PP_ge_0.80
+Leu	47	87	Prim_monophyly; PASS; Prim I and Prim II form an exclusive clade; rooted tree written.	340	242
+Ser	39	89	Prim_monophyly; PASS; Prim I and Prim II form an exclusive clade; rooted tree written.	438	271

@@ -1,0 +1,32 @@
+1941 1887 52222 Counter({'Leu-Leu': 47173, 'Ser-Ser': 5003, 'Leu-Ser': 46}) 98 Counter({'Ser': 44, 'Leu': 10}) {'1'} 0.0 0.149901
+Metadata Counter({'Leu': 75, 'Ser': 61, 'Prim': 2}) fixed alignment truncations [('Saccharolobus_islandicus|Ser|TGA|tRNA14', 1)]
+Table 1 verified
+Modal, PP-filtered, V-region [16, 15, 8]
+Leu 340 242
+Ser 438 271
+Network matches at distance <= 0.15, including 54 isolated records
+Validated endpoints Leu
+Validated endpoints Ser
+Verified module_prim_divergence_summary.tsv 12
+Verified paired_prim_divergence_tests.tsv 12
+Verified prim_reference_sites.tsv 97
+Verified sequence_prim_divergence.tsv 492
+Verified species_family_prim_divergence.tsv 120
+Verified module_prim_divergence_summary.tsv 12
+Verified paired_prim_divergence_tests.tsv 12
+Verified prim_reference_sites.tsv 94
+Verified sequence_prim_divergence.tsv 816
+Verified species_family_prim_divergence.tsv 192
+Verified module_prim_divergence_summary.tsv 12
+Verified paired_prim_divergence_tests.tsv 12
+Verified prim_reference_sites.tsv 97
+Verified sequence_prim_divergence.tsv 816
+Verified species_family_prim_divergence.tsv 192
+Verified Leu_pairwise_distances.tsv 2775
+Verified Ser_pairwise_distances.tsv 1830
+Verified conditional_permanova.tsv 24
+Verified mantel_results.tsv 4
+Verified permanova_results.tsv 18
+Verified sequence_metadata.tsv 136
+Verified within_between_distances.tsv 18
+All requested checks passed.

@@ -1,0 +1,3 @@
+dataset	all_sequences	modern_sequences	prim_sequences	alignment_length	directional_substitutions	high_confidence_substitutions	transition_high_confidence	transversion_high_confidence	variable_columns_modern	gap_rich_columns_ge_0.25
+Leu	47	45	2	87	340	242	143	99	62	2
+Ser	39	37	2	89	438	271	136	135	61	7

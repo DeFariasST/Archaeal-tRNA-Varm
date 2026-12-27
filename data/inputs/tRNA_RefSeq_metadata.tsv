@@ -1,0 +1,83 @@
+species	strain	assembly_accession	sequence_accession	isotype	anticodon	feature_number	location	strand	length_refseq	length_mature	product
+Methanopyrus kandleri	AV19	GCF_000007185.1	NC_003551.1	Leu	TAA	1	[563670:563760](+)	+	90	90	tRNA-Leu
+Methanopyrus kandleri	AV19	GCF_000007185.1	NC_003551.1	Ser	TGA	1	[566034:566125](+)	+	91	91	tRNA-Ser
+Methanopyrus kandleri	AV19	GCF_000007185.1	NC_003551.1	Leu	GAG	2	[589640:589730](+)	+	90	90	tRNA-Leu
+Methanopyrus kandleri	AV19	GCF_000007185.1	NC_003551.1	Leu	TAG	3	[674555:674645](-)	-	90	90	tRNA-Leu
+Methanopyrus kandleri	AV19	GCF_000007185.1	NC_003551.1	Ser	GGA	2	[1552829:1552920](-)	-	91	91	tRNA-Ser
+Methanopyrus kandleri	AV19	GCF_000007185.1	NC_003551.1	Ser	GCT	3	[1670464:1670555](+)	+	91	91	tRNA-Ser
+Methanocaldococcus jannaschii	DSM 2661	GCF_000091665.1	NC_000909.1	Leu	GAG	1	[97628:97716](+)	+	88	88	tRNA-Leu
+Methanocaldococcus jannaschii	DSM 2661	GCF_000091665.1	NC_000909.1	Ser	GGA	1	[186977:187066](+)	+	89	89	tRNA-Ser
+Methanocaldococcus jannaschii	DSM 2661	GCF_000091665.1	NC_000909.1	Leu	TAA	2	[215209:215297](+)	+	88	88	tRNA-Leu
+Methanocaldococcus jannaschii	DSM 2661	GCF_000091665.1	NC_000909.1	Ser	TGA	2	[303991:304081](+)	+	90	90	tRNA-Ser
+Methanocaldococcus jannaschii	DSM 2661	GCF_000091665.1	NC_000909.1	Leu	TAG	3	[637981:638069](+)	+	88	88	tRNA-Leu
+Methanocaldococcus jannaschii	DSM 2661	GCF_000091665.1	NC_000909.1	Ser	GCT	3	[1313164:1313249](+)	+	85	88	tRNA-Ser
+Methanococcus aeolicus	Nankai-3	GCF_000017185.1	NC_009635.1	Ser	GCT	1	[281816:281901](+)	+	85	88	tRNA-Ser
+Methanococcus aeolicus	Nankai-3	GCF_000017185.1	NC_009635.1	Leu	TAA	1	[971237:971322](+)	+	85	88	tRNA-Leu
+Methanococcus aeolicus	Nankai-3	GCF_000017185.1	NC_009635.1	Ser	GGA	2	[1145956:1146041](-)	-	85	88	tRNA-Ser
+Methanococcus aeolicus	Nankai-3	GCF_000017185.1	NC_009635.1	Ser	TGA	3	[1173041:1173128](-)	-	87	90	tRNA-Ser
+Methanococcus aeolicus	Nankai-3	GCF_000017185.1	NC_009635.1	Leu	TAG	2	[1293937:1294022](+)	+	85	88	tRNA-Leu
+Methanococcus aeolicus	Nankai-3	GCF_000017185.1	NC_009635.1	Leu	GAG	3	[1325633:1325718](-)	-	85	88	tRNA-Leu
+Methanosarcina mazei	Go1	GCF_000007065.1	NC_003901.1	Leu	CAG	1	[181283:181368](+)	+	85	88	tRNA-Leu
+Methanosarcina mazei	Go1	GCF_000007065.1	NC_003901.1	Leu	TAG	2	[945436:945521](+)	+	85	88	tRNA-Leu
+Methanosarcina mazei	Go1	GCF_000007065.1	NC_003901.1	Ser	GCT	1	[1111247:1111332](-)	-	85	88	tRNA-Ser
+Methanosarcina mazei	Go1	GCF_000007065.1	NC_003901.1	Ser	CGA	2	[2154730:2154810](-)	-	80	83	tRNA-Ser
+Methanosarcina mazei	Go1	GCF_000007065.1	NC_003901.1	Ser	GGA	3	[2557488:2557571](+)	+	83	86	tRNA-Ser
+Methanosarcina mazei	Go1	GCF_000007065.1	NC_003901.1	Leu	GAG	3	[2560526:2560614](+)	+	88	88	tRNA-Leu
+Methanosarcina mazei	Go1	GCF_000007065.1	NC_003901.1	Leu	GAG	4	[2560705:2560790](+)	+	85	88	tRNA-Leu
+Methanosarcina mazei	Go1	GCF_000007065.1	NC_003901.1	Ser	TGA	4	[3174092:3174177](-)	-	85	88	tRNA-Ser
+Methanosarcina mazei	Go1	GCF_000007065.1	NC_003901.1	Leu	TAA	5	[3542955:3543040](-)	-	85	88	tRNA-Leu
+Methanosarcina mazei	Go1	GCF_000007065.1	NC_003901.1	Leu	CAA	6	[3637590:3637673](+)	+	83	86	tRNA-Leu
+Methanospirillum hungatei	JF-1	GCF_000013445.1	NC_007796.1	Leu	TAA	1	[412577:412662](+)	+	85	88	tRNA-Leu
+Methanospirillum hungatei	JF-1	GCF_000013445.1	NC_007796.1	Leu	CAG	2	[677253:677338](-)	-	85	88	tRNA-Leu
+Methanospirillum hungatei	JF-1	GCF_000013445.1	NC_007796.1	Ser	TGA	1	[960737:960821](+)	+	84	87	tRNA-Ser
+Methanospirillum hungatei	JF-1	GCF_000013445.1	NC_007796.1	Ser	CGA	2	[1088812:1088896](-)	-	84	87	tRNA-Ser
+Methanospirillum hungatei	JF-1	GCF_000013445.1	NC_007796.1	Ser	GGA	3	[2532856:2532940](+)	+	84	87	tRNA-Ser
+Methanospirillum hungatei	JF-1	GCF_000013445.1	NC_007796.1	Leu	TAG	3	[2548308:2548393](+)	+	85	88	tRNA-Leu
+Methanospirillum hungatei	JF-1	GCF_000013445.1	NC_007796.1	Leu	CAA	4	[2694654:2694737](-)	-	83	86	tRNA-Leu
+Methanospirillum hungatei	JF-1	GCF_000013445.1	NC_007796.1	Leu	GAG	5	[3068247:3068332](-)	-	85	88	tRNA-Leu
+Methanospirillum hungatei	JF-1	GCF_000013445.1	NC_007796.1	Ser	GCT	4	[3180435:3180519](-)	-	84	87	tRNA-Ser
+Pyrobaculum aerophilum	IM2	GCF_000007225.1	NC_003364.1	Ser	CGA	1	[380199:380284](-)	-	85	88	tRNA-Ser
+Pyrobaculum aerophilum	IM2	GCF_000007225.1	NC_003364.1	Leu	CAA	1	[883334:883422](-)	-	88	88	tRNA-Leu
+Pyrobaculum aerophilum	IM2	GCF_000007225.1	NC_003364.1	Ser	TGA	2	[1025346:1025434](-)	-	88	88	tRNA-Ser
+Pyrobaculum aerophilum	IM2	GCF_000007225.1	NC_003364.1	Leu	CAG	2	[1217577:1217665](+)	+	88	88	tRNA-Leu
+Pyrobaculum aerophilum	IM2	GCF_000007225.1	NC_003364.1	Leu	GAG	3	[1420271:1420359](+)	+	88	88	tRNA-Leu
+Pyrobaculum aerophilum	IM2	GCF_000007225.1	NC_003364.1	Leu	TAA	4	[1959974:1960062](+)	+	88	88	tRNA-Leu
+Pyrobaculum aerophilum	IM2	GCF_000007225.1	NC_003364.1	Ser	GGA	3	[2007524:2007609](+)	+	85	88	tRNA-Ser
+Pyrobaculum aerophilum	IM2	GCF_000007225.1	NC_003364.1	Ser	GCT	4	[2007729:2007814](+)	+	85	88	tRNA-Ser
+Pyrobaculum aerophilum	IM2	GCF_000007225.1	NC_003364.1	Leu	TAG	5	[2020793:2020881](+)	+	88	88	tRNA-Leu
+Pyrococcus abyssi	GE5	GCF_000195935.2	NC_000868.1	Ser	TGA	1	[503939:504026](+)	+	87	87	tRNA-Ser
+Pyrococcus abyssi	GE5	GCF_000195935.2	NC_000868.1	Leu	TAG	1	[506289:506377](+)	+	88	88	tRNA-Leu
+Pyrococcus abyssi	GE5	GCF_000195935.2	NC_000868.1	Leu	TAA	2	[601869:601956](+)	+	87	87	tRNA-Leu
+Pyrococcus abyssi	GE5	GCF_000195935.2	NC_000868.1	Ser	GGA	2	[638588:638675](+)	+	87	87	tRNA-Ser
+Pyrococcus abyssi	GE5	GCF_000195935.2	NC_000868.1	Leu	CAG	3	[823196:823284](+)	+	88	88	tRNA-Leu
+Pyrococcus abyssi	GE5	GCF_000195935.2	NC_000868.1	Ser	GCT	3	[894808:894895](+)	+	87	87	tRNA-Ser
+Pyrococcus abyssi	GE5	GCF_000195935.2	NC_000868.1	Leu	GAG	4	[955111:955199](-)	-	88	88	tRNA-Leu
+Pyrococcus abyssi	GE5	GCF_000195935.2	NC_000868.1	Ser	CGA	4	[1376124:1376211](+)	+	87	87	tRNA-Ser
+Pyrococcus abyssi	GE5	GCF_000195935.2	NC_000868.1	Leu	CAA	5	[1413208:1413296](-)	-	88	88	tRNA-Leu
+Staphylothermus marinus	F1	GCF_000015945.1	NC_009033.1	Leu	CAG	1	[558426:558514](+)	+	88	88	tRNA-Leu
+Staphylothermus marinus	F1	GCF_000015945.1	NC_009033.1	Ser	CGA	1	join{[563620:563658](+),[563718:563770](+)}	+	90	90	tRNA-Ser
+Staphylothermus marinus	F1	GCF_000015945.1	NC_009033.1	Leu	TAG	2	[633250:633338](-)	-	88	88	tRNA-Leu
+Staphylothermus marinus	F1	GCF_000015945.1	NC_009033.1	Leu	CAA	3	join{[643024:643064](-),[642941:642989](-)}	-	88	88	tRNA-Leu
+Staphylothermus marinus	F1	GCF_000015945.1	NC_009033.1	Leu	GAG	4	[767377:767465](+)	+	88	88	tRNA-Leu
+Staphylothermus marinus	F1	GCF_000015945.1	NC_009033.1	Ser	GGA	2	[810961:811050](+)	+	89	89	tRNA-Ser
+Staphylothermus marinus	F1	GCF_000015945.1	NC_009033.1	Leu	TAA	5	join{[841468:841508](+),[841542:841590](+)}	+	88	88	tRNA-Leu
+Staphylothermus marinus	F1	GCF_000015945.1	NC_009033.1	Ser	GCT	3	[864113:864198](+)	+	85	88	tRNA-Ser
+Staphylothermus marinus	F1	GCF_000015945.1	NC_009033.1	Ser	TGA	4	[1017185:1017274](+)	+	89	89	tRNA-Ser
+Sulfolobus acidocaldarius	DSM 639	GCF_000012285.1	NC_007181.1	Ser	GCT	1	[72569:72657](-)	-	88	88	tRNA-Ser
+Sulfolobus acidocaldarius	DSM 639	GCF_000012285.1	NC_007181.1	Leu	TAA	1	[499437:499521](+)	+	84	87	tRNA-Leu
+Sulfolobus acidocaldarius	DSM 639	GCF_000012285.1	NC_007181.1	Ser	CGA	2	join{[512630:512668](+),[512693:512740](+)}	+	85	88	tRNA-Ser
+Sulfolobus acidocaldarius	DSM 639	GCF_000012285.1	NC_007181.1	Leu	CAG	2	join{[512778:512818](+),[512833:512878](+)}	+	85	88	tRNA-Leu
+Sulfolobus acidocaldarius	DSM 639	GCF_000012285.1	NC_007181.1	Ser	GGA	3	[542558:542643](-)	-	85	88	tRNA-Ser
+Sulfolobus acidocaldarius	DSM 639	GCF_000012285.1	NC_007181.1	Ser	TGA	4	[648768:648852](-)	-	84	87	tRNA-Ser
+Sulfolobus acidocaldarius	DSM 639	GCF_000012285.1	NC_007181.1	Leu	TAG	3	join{[716510:716550](-),[716447:716492](-)}	-	85	88	tRNA-Leu
+Sulfolobus acidocaldarius	DSM 639	GCF_000012285.1	NC_007181.1	Leu	GAG	4	[799284:799369](+)	+	85	88	tRNA-Leu
+Sulfolobus acidocaldarius	DSM 639	GCF_000012285.1	NC_007181.1	Leu	CAA	5	[1111006:1111090](+)	+	84	87	tRNA-Leu
+Thermoplasma acidophilum	DSM 1728	GCF_000195915.1	NC_002578.1	Leu	GAG	1	[15027:15112](-)	-	85	88	tRNA-Leu
+Thermoplasma acidophilum	DSM 1728	GCF_000195915.1	NC_002578.1	Leu	TAG	2	[656333:656418](-)	-	85	88	tRNA-Leu
+Thermoplasma acidophilum	DSM 1728	GCF_000195915.1	NC_002578.1	Leu	CAG	3	[669963:670048](+)	+	85	88	tRNA-Leu
+Thermoplasma acidophilum	DSM 1728	GCF_000195915.1	NC_002578.1	Leu	TAA	4	[986243:986328](-)	-	85	88	tRNA-Leu
+Thermoplasma acidophilum	DSM 1728	GCF_000195915.1	NC_002578.1	Ser	GCT	1	[996289:996371](-)	-	82	85	tRNA-Ser
+Thermoplasma acidophilum	DSM 1728	GCF_000195915.1	NC_002578.1	Leu	CAA	5	[1008252:1008337](+)	+	85	88	tRNA-Leu
+Thermoplasma acidophilum	DSM 1728	GCF_000195915.1	NC_002578.1	Ser	GGA	2	[1185298:1185383](+)	+	85	88	tRNA-Ser
+Thermoplasma acidophilum	DSM 1728	GCF_000195915.1	NC_002578.1	Ser	TGA	3	[1340142:1340223](+)	+	81	84	tRNA-Ser
+Thermoplasma acidophilum	DSM 1728	GCF_000195915.1	NC_002578.1	Ser	CGA	4	[1477252:1477335](-)	-	83	86	tRNA-Ser

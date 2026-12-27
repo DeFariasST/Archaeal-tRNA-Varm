@@ -1,0 +1,56 @@
+nadd = 54
+nthread = 0
+nthreadpair = 0
+nthreadtb = 0
+ppenalty_ex = 0
+stacksize: 8192 kb
+generating a scoring matrix for nucleotide (dist=200) ... done
+Gap Penalty = -1.53, +0.00, +0.00
+
+
+
+Making a distance matrix ..
+
+There are 6 ambiguous characters.
+    1 / 138  101 / 138
+done.
+
+Constructing a UPGMA tree (efffree=0) ... 
+    0 / 138   10 / 138   20 / 138   30 / 138   40 / 138   50 / 138   60 / 138   70 / 138   80 / 138   90 / 138  100 / 138  110 / 138  120 / 138  130 / 138
+done.
+
+Progressive alignment 1/2... 
+STEP     1 / 137  fSTEP     2 / 137  fSTEP     3 / 137  fSTEP     4 / 137  fSTEP     5 / 137  fSTEP     6 / 137  fSTEP     7 / 137  fSTEP     8 / 137  fSTEP     9 / 137  fSTEP    13 / 137  fSTEP    15 / 137  fSTEP    16 / 137  fSTEP    20 / 137  fSTEP    21 / 137  fSTEP    22 / 137  fSTEP    23 / 137  fSTEP    24 / 137  fSTEP    25 / 137  fSTEP    26 / 137  fSTEP    27 / 137  fSTEP    28 / 137  fSTEP    29 / 137  fSTEP    32 / 137  fSTEP    35 / 137  fSTEP    37 / 137  fSTEP    38 / 137  fSTEP    39 / 137  fSTEP    41 / 137  fSTEP    43 / 137  fSTEP    44 / 137  fSTEP    45 / 137  fSTEP    47 / 137  fSTEP    50 / 137  fSTEP    51 / 137  fSTEP    52 / 137  fSTEP    53 / 137  fSTEP    54 / 137  fSTEP    56 / 137  fSTEP    59 / 137  fSTEP    60 / 137  fSTEP    61 / 137  fSTEP    63 / 137  fSTEP    70 / 137  fSTEP    72 / 137  fSTEP    73 / 137  fSTEP    74 / 137  fSTEP    80 / 137  fSTEP    81 / 137  fSTEP    83 / 137  fSTEP    84 / 137  fSTEP    85 / 137  fSTEP    88 / 137  fSTEP   110 / 137  fSTEP   111 / 137  f
+done.
+
+Making a distance matrix from msa.. 
+    0 / 138  100 / 138
+done.
+
+Constructing a UPGMA tree (efffree=1) ... 
+    0 / 138   10 / 138   20 / 138   30 / 138   40 / 138   50 / 138   60 / 138   70 / 138   80 / 138   90 / 138  100 / 138  110 / 138  120 / 138  130 / 138
+done.
+
+Progressive alignment 2/2... 
+STEP     1 / 137  fSTEP     2 / 137  fSTEP     3 / 137  fSTEP     4 / 137  fSTEP     5 / 137  fSTEP     6 / 137  fSTEP     7 / 137  fSTEP     8 / 137  fSTEP     9 / 137  fSTEP    11 / 137  fSTEP    12 / 137  fSTEP    16 / 137  fSTEP    17 / 137  fSTEP    18 / 137  fSTEP    19 / 137  fSTEP    20 / 137  fSTEP    21 / 137  fSTEP    22 / 137  fSTEP    24 / 137  fSTEP    26 / 137  fSTEP    28 / 137  fSTEP    29 / 137  fSTEP    30 / 137  fSTEP    32 / 137  fSTEP    36 / 137  fSTEP    38 / 137  fSTEP    39 / 137  fSTEP    41 / 137  fSTEP    42 / 137  fSTEP    44 / 137  fSTEP    46 / 137  fSTEP    47 / 137  fSTEP    51 / 137  fSTEP    53 / 137  fSTEP    54 / 137  fSTEP    56 / 137  fSTEP    57 / 137  fSTEP    58 / 137  fSTEP    60 / 137  fSTEP    62 / 137  fSTEP    65 / 137  fSTEP    68 / 137  fSTEP    71 / 137  fSTEP    72 / 137  fSTEP    73 / 137  fSTEP    74 / 137  fSTEP    78 / 137  fSTEP    81 / 137  fSTEP    82 / 137  fSTEP    88 / 137  fSTEP    91 / 137  fSTEP    93 / 137  fSTEP   112 / 137  fSTEP   121 / 137  f
+done.
+
+disttbfast (nuc) Version 7.526
+alg=A, model=DNA200 (2), 1.53 (4.59), -0.00 (-0.00), noshift, amax=0.0
+0 thread(s)
+
+
+To keep the alignment length, 1 letters were DELETED.
+To know the positions of deleted letters, rerun the same command with the --mapout option.
+
+Strategy:
+ FFT-NS-2 (Fast but rough)
+ Progressive method (guide trees were built 2 times.)
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

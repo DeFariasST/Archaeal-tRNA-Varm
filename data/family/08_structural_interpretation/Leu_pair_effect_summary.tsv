@@ -1,0 +1,6 @@
+dataset	pair_effect	high_confidence_mutation_rows	unique_high_confidence_pair_events
+Leu	double_pair_preserving	127	66
+Leu	unpaired	101	0
+Leu	single_pair_preserving	7	7
+Leu	pair_restoring	4	3
+Leu	pair_disrupting	3	2

@@ -1,0 +1,10 @@
+[2026-07-29 11:08:29] Base directory: PROJECT_ROOT/archaea_trna_RefSeq_annotations_v4/results/analysis_01_validation
+[2026-07-29 11:08:29] MAFFT Q-INS-i command: mafft-linsi
+[2026-07-29 11:08:29] IQ-TREE command: iqtree3
+[2026-07-29 11:08:29] Threads requested: auto
+[2026-07-29 11:08:29] Running Q-INS-i for Leu
+[2026-07-29 11:08:29] Running Q-INS-i for Ser
+[2026-07-29 11:08:29] Running unrooted ML tree and initial ASR for Leu
+[2026-07-29 11:09:18] Running unrooted ML tree and initial ASR for Ser
+[2026-07-29 11:09:55] Running ASR on Prim-rooted topology for Leu
+[2026-07-29 11:10:23] Running ASR on Prim-rooted topology for Ser

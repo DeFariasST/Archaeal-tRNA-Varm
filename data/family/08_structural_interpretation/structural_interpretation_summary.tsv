@@ -1,0 +1,3 @@
+dataset	modern_sequences	alignment_length	ss_records	stem_distribution	mapped_columns	high_confidence_mutations	anticodon_high_confidence	discriminator_high_confidence
+Leu	45	87	45	4:1,5:44	87	242	25	0
+Ser	37	89	37	4:1,5:35,6:1	89	271	11	1

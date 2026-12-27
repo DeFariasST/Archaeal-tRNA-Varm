@@ -1,0 +1,8 @@
+module	sites	changed_sites	fraction_changed	high_confidence_changes	fraction_high_confidence_changed
+discriminator	1	1	1.0	1	1.0
+V_region	22	9	0.4090909090909091	8	0.36363636363636365
+acceptor_stem	14	2	0.14285714285714285	2	0.14285714285714285
+T_arm	17	2	0.11764705882352941	2	0.11764705882352941
+anticodon_arm	17	2	0.11764705882352941	2	0.11764705882352941
+D_arm	20	0	0.0	0	0.0
+connectors	3	0	0.0	0	0.0

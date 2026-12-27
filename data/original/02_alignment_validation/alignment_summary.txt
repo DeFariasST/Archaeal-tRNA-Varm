@@ -1,0 +1,21 @@
+Number of sequences: 84
+Alignment length: 97
+
+Leu
+  n = 45
+  ungapped length = 83-87 (median 85)
+  gaps = 10-14 (median 12)
+
+Ser
+  n = 37
+  ungapped length = 80-88 (median 85)
+  gaps = 9-17 (median 12)
+
+Prim
+  n = 2
+  ungapped length = 76-85 (median 80.5)
+  gaps = 12-21 (median 16.5)
+
+Columns containing >=1 gap: 27
+Columns with >=50% gaps: 12
+All-gap columns: 0

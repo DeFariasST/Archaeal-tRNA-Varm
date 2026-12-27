@@ -1,0 +1,52 @@
+
+======================================================================
+Leu
+======================================================================
+SS records: 45
+Reference positions: 3824
+Predicted positions: 3824
+Missing positions: 0
+Extra positions: 0
+
+base: 3824/3824 (100.000%)
+
+structural_region: 3824/3824 (100.000%)
+
+structural_coordinate: 3824/3824 (100.000%)
+
+paired: 3824/3824 (100.000%)
+
+partner_sequence_position: 3824/3824 (100.000%)
+
+number_of_stems: 3824/3824 (100.000%)
+
+======================================================================
+Ser
+======================================================================
+SS records: 37
+Reference positions: 3138
+Predicted positions: 3138
+Missing positions: 0
+Extra positions: 0
+
+base: 3138/3138 (100.000%)
+
+structural_region: 3134/3138 (99.873%)
+First mismatches:
+  pos=50	OLD=variable_loop	NEW=variable_loop_1	Staphylothermus_marinus|strain=F1|Ser|anticodon=GCT|feature=3|seqid=NC_009033.1|
+  pos=52	OLD=variable_loop	NEW=variable_loop_1	Staphylothermus_marinus|strain=F1|Ser|anticodon=GCT|feature=3|seqid=NC_009033.1|
+  pos=53	OLD=variable_loop	NEW=variable_loop_1	Staphylothermus_marinus|strain=F1|Ser|anticodon=GCT|feature=3|seqid=NC_009033.1|
+  pos=54	OLD=variable_loop	NEW=variable_loop_1	Staphylothermus_marinus|strain=F1|Ser|anticodon=GCT|feature=3|seqid=NC_009033.1|
+
+structural_coordinate: 3134/3138 (99.873%)
+First mismatches:
+  pos=50	OLD=variable_loop_1	NEW=variable_loop_1_1	Staphylothermus_marinus|strain=F1|Ser|anticodon=GCT|feature=3|seqid=NC_009033.1|
+  pos=52	OLD=variable_loop_2	NEW=variable_loop_1_2	Staphylothermus_marinus|strain=F1|Ser|anticodon=GCT|feature=3|seqid=NC_009033.1|
+  pos=53	OLD=variable_loop_3	NEW=variable_loop_1_3	Staphylothermus_marinus|strain=F1|Ser|anticodon=GCT|feature=3|seqid=NC_009033.1|
+  pos=54	OLD=variable_loop_4	NEW=variable_loop_1_4	Staphylothermus_marinus|strain=F1|Ser|anticodon=GCT|feature=3|seqid=NC_009033.1|
+
+paired: 3138/3138 (100.000%)
+
+partner_sequence_position: 3138/3138 (100.000%)
+
+number_of_stems: 3138/3138 (100.000%)

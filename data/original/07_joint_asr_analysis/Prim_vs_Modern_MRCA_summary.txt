@@ -1,0 +1,54 @@
+Prim MRCA vs Modern MRCA
+========================
+
+Occupancy threshold for substitution comparison: 0.75
+Posterior threshold: 0.80
+Presence/absence difference threshold: 0.50
+
+Alignment sites: 97
+High-confidence substitution-comparable sites: 72
+High-confidence identical states: 62
+High-confidence substitutions: 10
+Strong presence/absence differences: 16
+
+High-confidence substitutions
+-----------------------------
+site=3	acceptor_stem	acceptor_stem_5p_3	G>C	pPrim=1.000	pModern=1.000
+site=34	anticodon_stem	anticodon_stem_5p_5	G>C	pPrim=1.000	pModern=1.000
+site=42	anticodon_stem	anticodon_stem_3p_1	C>G	pPrim=1.000	pModern=1.000
+site=47	variable_region	variable_region_1	C>T	pPrim=1.000	pModern=1.000
+site=59	variable_stem	variable_stem_3p_1	C>T	pPrim=1.000	pModern=1.000
+site=60	variable_stem	variable_stem_3p_2	G>C	pPrim=1.000	pModern=1.000
+site=74	T_stem	T_stem_5p_2	C>G	pPrim=1.000	pModern=1.000
+site=88	T_stem	T_stem_3p_4	G>C	pPrim=1.000	pModern=1.000
+site=94	acceptor_stem	acceptor_stem_3p_5	C>G	pPrim=1.000	pModern=1.000
+site=97	discriminator_base	discriminator_73_candidate	A>G	pPrim=1.000	pModern=1.000
+
+Strong presence/absence differences
+-----------------------------------
+site=49	variable_stem	modern_presence_enriched	PrimOcc=0.000	ModernOcc=1.000	LeuGap=0.000	SerGap=0.000
+site=50	variable_stem	modern_presence_enriched	PrimOcc=0.000	ModernOcc=1.000	LeuGap=0.000	SerGap=0.000
+site=51	variable_stem	modern_presence_enriched	PrimOcc=0.000	ModernOcc=1.000	LeuGap=0.000	SerGap=0.000
+site=52	variable_loop	modern_presence_enriched	PrimOcc=0.000	ModernOcc=0.988	LeuGap=0.000	SerGap=0.027
+site=55	variable_loop	modern_presence_enriched	PrimOcc=0.000	ModernOcc=1.000	LeuGap=0.000	SerGap=0.000
+site=56	variable_loop	modern_presence_enriched	PrimOcc=0.000	ModernOcc=0.988	LeuGap=0.000	SerGap=0.027
+site=58	variable_loop	modern_presence_enriched	PrimOcc=0.000	ModernOcc=0.963	LeuGap=0.022	SerGap=0.054
+site=64	variable_region	modern_presence_enriched	PrimOcc=0.500	ModernOcc=1.000	LeuGap=0.000	SerGap=0.000
+site=65	variable_region	modern_presence_enriched	PrimOcc=0.500	ModernOcc=1.000	LeuGap=0.000	SerGap=0.000
+site=66	.	prim_presence_enriched	PrimOcc=0.500	ModernOcc=0.000	LeuGap=1.000	SerGap=1.000
+site=67	.	prim_presence_enriched	PrimOcc=0.500	ModernOcc=0.000	LeuGap=1.000	SerGap=1.000
+site=68	.	prim_presence_enriched	PrimOcc=0.500	ModernOcc=0.000	LeuGap=1.000	SerGap=1.000
+site=69	.	prim_presence_enriched	PrimOcc=0.500	ModernOcc=0.000	LeuGap=1.000	SerGap=1.000
+site=70	.	prim_presence_enriched	PrimOcc=0.500	ModernOcc=0.000	LeuGap=1.000	SerGap=1.000
+site=71	.	prim_presence_enriched	PrimOcc=0.500	ModernOcc=0.000	LeuGap=1.000	SerGap=1.000
+site=72	.	prim_presence_enriched	PrimOcc=0.500	ModernOcc=0.000	LeuGap=1.000	SerGap=1.000
+
+Raw ASR sequences
+-----------------
+PRIM_MRCA   GCGGCGGTAGCCTAGCCTGGCCTAGGGCGCCGGGCTGCTAACCCGGCGGGCGGGTGTGCGCCGGCGCGGCGGCCGGGTTCAAATCCCGGCCGCCGCA
+MODERN_MRCA GCCGCGGTAGCCTAGCCTGGCCTAGGGCGCCGGCCTGCTAAGCCGGTGGGCGGGTGTGTCCCGGCGCGGCGGCGGGGTTCAAATCCCCGCCGCGGCG
+
+Occupancy/posterior masked sequences
+------------------------------------
+PRIM_MRCA   GCGGCGGTAGCCTAGCCTGGCCTAGGGCGCCGGGCTNCNAACCCGGCNNNNNNNNNNNCGCCNNNNNNNNNNCCGGGTTCAAATCCCGGCCGCCGCA
+MODERN_MRCA GCCGCGGTAGCCTAGCCTGGNNTAGGGCGCCGGCCTGCTAAGCCGGTNGGCGNNTGNGTCCCNGCNNNNNNNCGGGGTTCAAATCCCCGCCGCGGCG

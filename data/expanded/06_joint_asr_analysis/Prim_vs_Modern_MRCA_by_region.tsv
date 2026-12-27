@@ -1,0 +1,15 @@
+structural_region	sites	changed_sites	fraction_changed	high_confidence_changes	fraction_high_confidence_changed
+discriminator_base	1	1	1.0	1	1.0
+variable_region	6	3	0.5	3	0.5
+variable_stem	7	3	0.42857142857142855	3	0.42857142857142855
+variable_loop	9	3	0.3333333333333333	2	0.2222222222222222
+T_stem	10	2	0.2	2	0.2
+anticodon_stem	10	2	0.2	2	0.2
+acceptor_stem	14	2	0.14285714285714285	2	0.14285714285714285
+D_anticodon_connector	1	0	0.0	0	0.0
+D_loop	14	0	0.0	0	0.0
+D_stem	6	0	0.0	0	0.0
+T_loop	7	0	0.0	0	0.0
+acceptor_D_connector	2	0	0.0	0	0.0
+anticodon	3	0	0.0	0	0.0
+anticodon_loop	4	0	0.0	0	0.0

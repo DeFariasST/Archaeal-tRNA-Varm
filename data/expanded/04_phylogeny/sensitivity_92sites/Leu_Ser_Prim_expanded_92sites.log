@@ -1,0 +1,562 @@
+IQ-TREE version 3.1.3 for Linux x86 64-bit built Jul 26 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    HOST (AVX, 15 GB RAM)
+Command: iqtree3 -s 04_phylogeny/Archaea_tRNA_Leu_Ser_Prim_expanded_QINSI_92sites.fasta -st DNA -m MFP -alrt 2000 -bb 2000 -asr -T AUTO --prefix 04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites
+Seed:    465322 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Sep 21 16:02:58 2026
+Kernel:  AVX - auto-detect threads (8 CPU cores detected)
+
+Reading alignment file 04_phylogeny/Archaea_tRNA_Leu_Ser_Prim_expanded_QINSI_92sites.fasta ... Fasta format detected
+Reading fasta file: done in 0.000580788 secs using 89.02% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00027895 secs using 792.6% CPU
+Alignment has 138 sequences with 92 columns, 82 distinct patterns
+68 parsimony-informative, 7 singleton sites, 17 constant sites
+WARNING: Some sequence names are changed as follows:
+Methanopyrus_kandleri|strain=AV19|Leu|anticodon=TAA|feature=1|seqid=NC_003551.1|location=[563670:563760](+)|strand=+|assembly=GCF_000007185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAA|feature_1|seqid_NC_003551.1|location__563670_563760____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanopyrus_kandleri|strain=AV19|Leu|anticodon=GAG|feature=2|seqid=NC_003551.1|location=[589640:589730](+)|strand=+|assembly=GCF_000007185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanopyrus_kandleri|strain_AV19|Leu|anticodon_GAG|feature_2|seqid_NC_003551.1|location__589640_589730____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanopyrus_kandleri|strain=AV19|Leu|anticodon=TAG|feature=3|seqid=NC_003551.1|location=[674555:674645](-)|strand=-|assembly=GCF_000007185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAG|feature_3|seqid_NC_003551.1|location__674555_674645__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanocaldococcus_jannaschii|strain=DSM_2661|Leu|anticodon=GAG|feature=1|seqid=NC_000909.1|location=[97628:97716](+)|strand=+|assembly=GCF_000091665.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_GAG|feature_1|seqid_NC_000909.1|location__97628_97716____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanocaldococcus_jannaschii|strain=DSM_2661|Leu|anticodon=TAA|feature=2|seqid=NC_000909.1|location=[215209:215297](+)|strand=+|assembly=GCF_000091665.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAA|feature_2|seqid_NC_000909.1|location__215209_215297____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanocaldococcus_jannaschii|strain=DSM_2661|Leu|anticodon=TAG|feature=3|seqid=NC_000909.1|location=[637981:638069](+)|strand=+|assembly=GCF_000091665.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAG|feature_3|seqid_NC_000909.1|location__637981_638069____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanococcus_aeolicus|strain=Nankai-3|Leu|anticodon=TAA|feature=1|seqid=NC_009635.1|location=[971237:971322](+)|strand=+|assembly=GCF_000017185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAA|feature_1|seqid_NC_009635.1|location__971237_971322____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanococcus_aeolicus|strain=Nankai-3|Leu|anticodon=TAG|feature=2|seqid=NC_009635.1|location=[1293937:1294022](+)|strand=+|assembly=GCF_000017185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAG|feature_2|seqid_NC_009635.1|location__1293937_1294022____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanococcus_aeolicus|strain=Nankai-3|Leu|anticodon=GAG|feature=3|seqid=NC_009635.1|location=[1325633:1325718](-)|strand=-|assembly=GCF_000017185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_GAG|feature_3|seqid_NC_009635.1|location__1325633_1325718__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Leu|anticodon=CAG|feature=1|seqid=NC_003901.1|location=[181283:181368](+)|strand=+|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAG|feature_1|seqid_NC_003901.1|location__181283_181368____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Leu|anticodon=TAG|feature=2|seqid=NC_003901.1|location=[945436:945521](+)|strand=+|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAG|feature_2|seqid_NC_003901.1|location__945436_945521____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Leu|anticodon=GAG|feature=3|seqid=NC_003901.1|location=[2560526:2560614](+)|strand=+|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_3|seqid_NC_003901.1|location__2560526_2560614____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Leu|anticodon=GAG|feature=4|seqid=NC_003901.1|location=[2560705:2560790](+)|strand=+|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_4|seqid_NC_003901.1|location__2560705_2560790____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Leu|anticodon=TAA|feature=5|seqid=NC_003901.1|location=[3542955:3543040](-)|strand=-|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAA|feature_5|seqid_NC_003901.1|location__3542955_3543040__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Leu|anticodon=CAA|feature=6|seqid=NC_003901.1|location=[3637590:3637673](+)|strand=+|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAA|feature_6|seqid_NC_003901.1|location__3637590_3637673____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Leu|anticodon=TAA|feature=1|seqid=NC_007796.1|location=[412577:412662](+)|strand=+|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAA|feature_1|seqid_NC_007796.1|location__412577_412662____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Leu|anticodon=CAG|feature=2|seqid=NC_007796.1|location=[677253:677338](-)|strand=-|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAG|feature_2|seqid_NC_007796.1|location__677253_677338__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Leu|anticodon=TAG|feature=3|seqid=NC_007796.1|location=[2548308:2548393](+)|strand=+|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAG|feature_3|seqid_NC_007796.1|location__2548308_2548393____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Leu|anticodon=CAA|feature=4|seqid=NC_007796.1|location=[2694654:2694737](-)|strand=-|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAA|feature_4|seqid_NC_007796.1|location__2694654_2694737__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Leu|anticodon=GAG|feature=5|seqid=NC_007796.1|location=[3068247:3068332](-)|strand=-|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_GAG|feature_5|seqid_NC_007796.1|location__3068247_3068332__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Leu|anticodon=CAA|feature=1|seqid=NC_003364.1|location=[883334:883422](-)|strand=-|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAA|feature_1|seqid_NC_003364.1|location__883334_883422__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Leu|anticodon=CAG|feature=2|seqid=NC_003364.1|location=[1217577:1217665](+)|strand=+|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAG|feature_2|seqid_NC_003364.1|location__1217577_1217665____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Leu|anticodon=GAG|feature=3|seqid=NC_003364.1|location=[1420271:1420359](+)|strand=+|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_GAG|feature_3|seqid_NC_003364.1|location__1420271_1420359____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Leu|anticodon=TAA|feature=4|seqid=NC_003364.1|location=[1959974:1960062](+)|strand=+|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAA|feature_4|seqid_NC_003364.1|location__1959974_1960062____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Leu|anticodon=TAG|feature=5|seqid=NC_003364.1|location=[2020793:2020881](+)|strand=+|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAG|feature_5|seqid_NC_003364.1|location__2020793_2020881____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Leu|anticodon=TAG|feature=1|seqid=NC_000868.1|location=[506289:506377](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAG|feature_1|seqid_NC_000868.1|location__506289_506377____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Leu|anticodon=TAA|feature=2|seqid=NC_000868.1|location=[601869:601956](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAA|feature_2|seqid_NC_000868.1|location__601869_601956____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Leu|anticodon=CAG|feature=3|seqid=NC_000868.1|location=[823196:823284](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAG|feature_3|seqid_NC_000868.1|location__823196_823284____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Leu|anticodon=GAG|feature=4|seqid=NC_000868.1|location=[955111:955199](-)|strand=-|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Leu|anticodon_GAG|feature_4|seqid_NC_000868.1|location__955111_955199__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Leu|anticodon=CAA|feature=5|seqid=NC_000868.1|location=[1413208:1413296](-)|strand=-|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAA|feature_5|seqid_NC_000868.1|location__1413208_1413296__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Leu|anticodon=CAG|feature=1|seqid=NC_009033.1|location=[558426:558514](+)|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Leu|anticodon_CAG|feature_1|seqid_NC_009033.1|location__558426_558514____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Leu|anticodon=TAG|feature=2|seqid=NC_009033.1|location=[633250:633338](-)|strand=-|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Leu|anticodon_TAG|feature_2|seqid_NC_009033.1|location__633250_633338__-_|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Leu|anticodon=CAA|feature=3|seqid=NC_009033.1|location=join{[643024:643064](-),[642941:642989](-)}|strand=-|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Leu|anticodon_CAA|feature_3|seqid_NC_009033.1|location_join__643024_643064__-___642941_642989__-__|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Leu|anticodon=GAG|feature=4|seqid=NC_009033.1|location=[767377:767465](+)|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Leu|anticodon_GAG|feature_4|seqid_NC_009033.1|location__767377_767465____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Leu|anticodon=TAA|feature=5|seqid=NC_009033.1|location=join{[841468:841508](+),[841542:841590](+)}|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Leu|anticodon_TAA|feature_5|seqid_NC_009033.1|location_join__841468_841508______841542_841590_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Leu|anticodon=TAA|feature=1|seqid=NC_007181.1|location=[499437:499521](+)|strand=+|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAA|feature_1|seqid_NC_007181.1|location__499437_499521____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Leu|anticodon=CAG|feature=2|seqid=NC_007181.1|location=join{[512778:512818](+),[512833:512878](+)}|strand=+|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAG|feature_2|seqid_NC_007181.1|location_join__512778_512818______512833_512878_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Leu|anticodon=TAG|feature=3|seqid=NC_007181.1|location=join{[716510:716550](-),[716447:716492](-)}|strand=-|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAG|feature_3|seqid_NC_007181.1|location_join__716510_716550__-___716447_716492__-__|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Leu|anticodon=GAG|feature=4|seqid=NC_007181.1|location=[799284:799369](+)|strand=+|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_GAG|feature_4|seqid_NC_007181.1|location__799284_799369____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Leu|anticodon=CAA|feature=5|seqid=NC_007181.1|location=[1111006:1111090](+)|strand=+|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAA|feature_5|seqid_NC_007181.1|location__1111006_1111090____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Leu|anticodon=GAG|feature=1|seqid=NC_002578.1|location=[15027:15112](-)|strand=-|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_GAG|feature_1|seqid_NC_002578.1|location__15027_15112__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Leu|anticodon=TAG|feature=2|seqid=NC_002578.1|location=[656333:656418](-)|strand=-|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAG|feature_2|seqid_NC_002578.1|location__656333_656418__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Leu|anticodon=CAG|feature=3|seqid=NC_002578.1|location=[669963:670048](+)|strand=+|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAG|feature_3|seqid_NC_002578.1|location__669963_670048____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Leu|anticodon=TAA|feature=4|seqid=NC_002578.1|location=[986243:986328](-)|strand=-|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAA|feature_4|seqid_NC_002578.1|location__986243_986328__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Leu|anticodon=CAA|feature=5|seqid=NC_002578.1|location=[1008252:1008337](+)|strand=+|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAA|feature_5|seqid_NC_002578.1|location__1008252_1008337____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanopyrus_kandleri|strain=AV19|Ser|anticodon=TGA|feature=1|seqid=NC_003551.1|location=[566034:566125](+)|strand=+|assembly=GCF_000007185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanopyrus_kandleri|strain_AV19|Ser|anticodon_TGA|feature_1|seqid_NC_003551.1|location__566034_566125____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanopyrus_kandleri|strain=AV19|Ser|anticodon=GGA|feature=2|seqid=NC_003551.1|location=[1552829:1552920](-)|strand=-|assembly=GCF_000007185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GGA|feature_2|seqid_NC_003551.1|location__1552829_1552920__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanopyrus_kandleri|strain=AV19|Ser|anticodon=GCT|feature=3|seqid=NC_003551.1|location=[1670464:1670555](+)|strand=+|assembly=GCF_000007185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GCT|feature_3|seqid_NC_003551.1|location__1670464_1670555____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanocaldococcus_jannaschii|strain=DSM_2661|Ser|anticodon=GGA|feature=1|seqid=NC_000909.1|location=[186977:187066](+)|strand=+|assembly=GCF_000091665.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GGA|feature_1|seqid_NC_000909.1|location__186977_187066____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanocaldococcus_jannaschii|strain=DSM_2661|Ser|anticodon=TGA|feature=2|seqid=NC_000909.1|location=[303991:304081](+)|strand=+|assembly=GCF_000091665.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_TGA|feature_2|seqid_NC_000909.1|location__303991_304081____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanocaldococcus_jannaschii|strain=DSM_2661|Ser|anticodon=GCT|feature=3|seqid=NC_000909.1|location=[1313164:1313249](+)|strand=+|assembly=GCF_000091665.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GCT|feature_3|seqid_NC_000909.1|location__1313164_1313249____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanococcus_aeolicus|strain=Nankai-3|Ser|anticodon=GCT|feature=1|seqid=NC_009635.1|location=[281816:281901](+)|strand=+|assembly=GCF_000017185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GCT|feature_1|seqid_NC_009635.1|location__281816_281901____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanococcus_aeolicus|strain=Nankai-3|Ser|anticodon=GGA|feature=2|seqid=NC_009635.1|location=[1145956:1146041](-)|strand=-|assembly=GCF_000017185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GGA|feature_2|seqid_NC_009635.1|location__1145956_1146041__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanococcus_aeolicus|strain=Nankai-3|Ser|anticodon=TGA|feature=3|seqid=NC_009635.1|location=[1173041:1173128](-)|strand=-|assembly=GCF_000017185.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_TGA|feature_3|seqid_NC_009635.1|location__1173041_1173128__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Ser|anticodon=GCT|feature=1|seqid=NC_003901.1|location=[1111247:1111332](-)|strand=-|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Ser|anticodon_GCT|feature_1|seqid_NC_003901.1|location__1111247_1111332__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Ser|anticodon=CGA|feature=2|seqid=NC_003901.1|location=[2154730:2154810](-)|strand=-|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Ser|anticodon_CGA|feature_2|seqid_NC_003901.1|location__2154730_2154810__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Ser|anticodon=GGA|feature=3|seqid=NC_003901.1|location=[2557488:2557571](+)|strand=+|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Ser|anticodon_GGA|feature_3|seqid_NC_003901.1|location__2557488_2557571____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanosarcina_mazei|strain=Go1|Ser|anticodon=TGA|feature=4|seqid=NC_003901.1|location=[3174092:3174177](-)|strand=-|assembly=GCF_000007065.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanosarcina_mazei|strain_Go1|Ser|anticodon_TGA|feature_4|seqid_NC_003901.1|location__3174092_3174177__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Ser|anticodon=TGA|feature=1|seqid=NC_007796.1|location=[960737:960821](+)|strand=+|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_TGA|feature_1|seqid_NC_007796.1|location__960737_960821____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Ser|anticodon=CGA|feature=2|seqid=NC_007796.1|location=[1088812:1088896](-)|strand=-|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_CGA|feature_2|seqid_NC_007796.1|location__1088812_1088896__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Ser|anticodon=GGA|feature=3|seqid=NC_007796.1|location=[2532856:2532940](+)|strand=+|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GGA|feature_3|seqid_NC_007796.1|location__2532856_2532940____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Methanospirillum_hungatei|strain=JF-1|Ser|anticodon=GCT|feature=4|seqid=NC_007796.1|location=[3180435:3180519](-)|strand=-|assembly=GCF_000013445.1|source=NCBI_RefSeq|sequence=mature_CCA -> Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GCT|feature_4|seqid_NC_007796.1|location__3180435_3180519__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Ser|anticodon=CGA|feature=1|seqid=NC_003364.1|location=[380199:380284](-)|strand=-|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_CGA|feature_1|seqid_NC_003364.1|location__380199_380284__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Ser|anticodon=TGA|feature=2|seqid=NC_003364.1|location=[1025346:1025434](-)|strand=-|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_TGA|feature_2|seqid_NC_003364.1|location__1025346_1025434__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Ser|anticodon=GGA|feature=3|seqid=NC_003364.1|location=[2007524:2007609](+)|strand=+|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GGA|feature_3|seqid_NC_003364.1|location__2007524_2007609____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrobaculum_aerophilum|strain=IM2|Ser|anticodon=GCT|feature=4|seqid=NC_003364.1|location=[2007729:2007814](+)|strand=+|assembly=GCF_000007225.1|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GCT|feature_4|seqid_NC_003364.1|location__2007729_2007814____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Ser|anticodon=TGA|feature=1|seqid=NC_000868.1|location=[503939:504026](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Ser|anticodon_TGA|feature_1|seqid_NC_000868.1|location__503939_504026____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Ser|anticodon=GGA|feature=2|seqid=NC_000868.1|location=[638588:638675](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GGA|feature_2|seqid_NC_000868.1|location__638588_638675____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Ser|anticodon=GCT|feature=3|seqid=NC_000868.1|location=[894808:894895](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GCT|feature_3|seqid_NC_000868.1|location__894808_894895____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Pyrococcus_abyssi|strain=GE5|Ser|anticodon=CGA|feature=4|seqid=NC_000868.1|location=[1376124:1376211](+)|strand=+|assembly=GCF_000195935.2|source=NCBI_RefSeq|sequence=mature_CCA -> Pyrococcus_abyssi|strain_GE5|Ser|anticodon_CGA|feature_4|seqid_NC_000868.1|location__1376124_1376211____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Ser|anticodon=CGA|feature=1|seqid=NC_009033.1|location=join{[563620:563658](+),[563718:563770](+)}|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Ser|anticodon_CGA|feature_1|seqid_NC_009033.1|location_join__563620_563658______563718_563770_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Ser|anticodon=GGA|feature=2|seqid=NC_009033.1|location=[810961:811050](+)|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Ser|anticodon_GGA|feature_2|seqid_NC_009033.1|location__810961_811050____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Ser|anticodon=GCT|feature=3|seqid=NC_009033.1|location=[864113:864198](+)|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Ser|anticodon_GCT|feature_3|seqid_NC_009033.1|location__864113_864198____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Staphylothermus_marinus|strain=F1|Ser|anticodon=TGA|feature=4|seqid=NC_009033.1|location=[1017185:1017274](+)|strand=+|assembly=GCF_000015945.1|source=NCBI_RefSeq|sequence=mature_CCA -> Staphylothermus_marinus|strain_F1|Ser|anticodon_TGA|feature_4|seqid_NC_009033.1|location__1017185_1017274____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Ser|anticodon=GCT|feature=1|seqid=NC_007181.1|location=[72569:72657](-)|strand=-|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GCT|feature_1|seqid_NC_007181.1|location__72569_72657__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Ser|anticodon=CGA|feature=2|seqid=NC_007181.1|location=join{[512630:512668](+),[512693:512740](+)}|strand=+|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_CGA|feature_2|seqid_NC_007181.1|location_join__512630_512668______512693_512740_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Ser|anticodon=GGA|feature=3|seqid=NC_007181.1|location=[542558:542643](-)|strand=-|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GGA|feature_3|seqid_NC_007181.1|location__542558_542643__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Sulfolobus_acidocaldarius|strain=DSM_639|Ser|anticodon=TGA|feature=4|seqid=NC_007181.1|location=[648768:648852](-)|strand=-|assembly=GCF_000012285.1|source=NCBI_RefSeq|sequence=mature_CCA -> Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_TGA|feature_4|seqid_NC_007181.1|location__648768_648852__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Ser|anticodon=GCT|feature=1|seqid=NC_002578.1|location=[996289:996371](-)|strand=-|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GCT|feature_1|seqid_NC_002578.1|location__996289_996371__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Ser|anticodon=GGA|feature=2|seqid=NC_002578.1|location=[1185298:1185383](+)|strand=+|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GGA|feature_2|seqid_NC_002578.1|location__1185298_1185383____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Ser|anticodon=TGA|feature=3|seqid=NC_002578.1|location=[1340142:1340223](+)|strand=+|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_TGA|feature_3|seqid_NC_002578.1|location__1340142_1340223____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+Thermoplasma_acidophilum|strain=DSM_1728|Ser|anticodon=CGA|feature=4|seqid=NC_002578.1|location=[1477252:1477335](-)|strand=-|assembly=GCF_000195915.1|source=NCBI_RefSeq|sequence=mature_CCA -> Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_CGA|feature_4|seqid_NC_002578.1|location__1477252_1477335__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA
+
+                                                                                                                                                                                                                      Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00048399 secs using 607% CPU
+   1  Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAA|feature_1|seqid_NC_003551.1|location__563670_563760____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA                                    5.43%    passed     83.67%
+   2  Methanopyrus_kandleri|strain_AV19|Leu|anticodon_GAG|feature_2|seqid_NC_003551.1|location__589640_589730____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA                                    5.43%    passed     76.03%
+   3  Methanopyrus_kandleri|strain_AV19|Leu|anticodon_TAG|feature_3|seqid_NC_003551.1|location__674555_674645__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA                                    5.43%    passed     83.67%
+   4  Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_GAG|feature_1|seqid_NC_000909.1|location__97628_97716____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA                          7.61%    passed     97.94%
+   5  Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAA|feature_2|seqid_NC_000909.1|location__215209_215297____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA                        7.61%    passed     88.66%
+   6  Methanocaldococcus_jannaschii|strain_DSM_2661|Leu|anticodon_TAG|feature_3|seqid_NC_000909.1|location__637981_638069____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA                        7.61%    passed     88.58%
+   7  Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAA|feature_1|seqid_NC_009635.1|location__971237_971322____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA                               7.61%    passed     22.08%
+   8  Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_TAG|feature_2|seqid_NC_009635.1|location__1293937_1294022____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA                             7.61%    passed      8.86%
+   9  Methanococcus_aeolicus|strain_Nankai-3|Leu|anticodon_GAG|feature_3|seqid_NC_009635.1|location__1325633_1325718__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA                             7.61%    passed     56.63%
+  10  Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAG|feature_1|seqid_NC_003901.1|location__181283_181368____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                      7.61%    passed     32.52%
+  11  Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAG|feature_2|seqid_NC_003901.1|location__945436_945521____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                      7.61%    passed     23.55%
+  12  Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_3|seqid_NC_003901.1|location__2560526_2560614____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     23.99%
+  13  Methanosarcina_mazei|strain_Go1|Leu|anticodon_GAG|feature_4|seqid_NC_003901.1|location__2560705_2560790____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     19.39%
+  14  Methanosarcina_mazei|strain_Go1|Leu|anticodon_TAA|feature_5|seqid_NC_003901.1|location__3542955_3543040__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     20.38%
+  15  Methanosarcina_mazei|strain_Go1|Leu|anticodon_CAA|feature_6|seqid_NC_003901.1|location__3637590_3637673____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                    9.78%    passed     17.78%
+  16  Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAA|feature_1|seqid_NC_007796.1|location__412577_412662____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                                7.61%    failed      2.94%
+  17  Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAG|feature_2|seqid_NC_007796.1|location__677253_677338__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                                7.61%    passed     61.76%
+  18  Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_TAG|feature_3|seqid_NC_007796.1|location__2548308_2548393____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                              7.61%    passed     60.94%
+  19  Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_CAA|feature_4|seqid_NC_007796.1|location__2694654_2694737__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                              9.78%    passed     27.31%
+  20  Methanospirillum_hungatei|strain_JF-1|Leu|anticodon_GAG|feature_5|seqid_NC_007796.1|location__3068247_3068332__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                              7.61%    passed     30.98%
+  21  Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAA|feature_1|seqid_NC_003364.1|location__883334_883422__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     79.92%
+  22  Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_CAG|feature_2|seqid_NC_003364.1|location__1217577_1217665____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                  7.61%    passed     99.85%
+  23  Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_GAG|feature_3|seqid_NC_003364.1|location__1420271_1420359____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                  7.61%    passed     98.09%
+  24  Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAA|feature_4|seqid_NC_003364.1|location__1959974_1960062____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                  7.61%    passed     95.88%
+  25  Pyrobaculum_aerophilum|strain_IM2|Leu|anticodon_TAG|feature_5|seqid_NC_003364.1|location__2020793_2020881____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                  7.61%    passed     98.17%
+  26  Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAG|feature_1|seqid_NC_000868.1|location__506289_506377____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                         7.61%    passed     91.88%
+  27  Pyrococcus_abyssi|strain_GE5|Leu|anticodon_TAA|feature_2|seqid_NC_000868.1|location__601869_601956____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                         8.70%    passed     90.99%
+  28  Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAG|feature_3|seqid_NC_000868.1|location__823196_823284____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                         7.61%    passed     91.88%
+  29  Pyrococcus_abyssi|strain_GE5|Leu|anticodon_GAG|feature_4|seqid_NC_000868.1|location__955111_955199__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                         7.61%    passed     90.20%
+  30  Pyrococcus_abyssi|strain_GE5|Leu|anticodon_CAA|feature_5|seqid_NC_000868.1|location__1413208_1413296__-_|strand_-|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                       7.61%    passed     98.58%
+  31  Staphylothermus_marinus|strain_F1|Leu|anticodon_CAG|feature_1|seqid_NC_009033.1|location__558426_558514____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     98.65%
+  32  Staphylothermus_marinus|strain_F1|Leu|anticodon_TAG|feature_2|seqid_NC_009033.1|location__633250_633338__-_|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     99.85%
+  33  Staphylothermus_marinus|strain_F1|Leu|anticodon_CAA|feature_3|seqid_NC_009033.1|location_join__643024_643064__-___642941_642989__-__|strand_-|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA           7.61%    passed     95.88%
+  34  Staphylothermus_marinus|strain_F1|Leu|anticodon_GAG|feature_4|seqid_NC_009033.1|location__767377_767465____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     92.88%
+  35  Staphylothermus_marinus|strain_F1|Leu|anticodon_TAA|feature_5|seqid_NC_009033.1|location_join__841468_841508______841542_841590_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA           7.61%    passed     99.74%
+  36  Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAA|feature_1|seqid_NC_007181.1|location__499437_499521____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA                             8.70%    passed     94.70%
+  37  Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAG|feature_2|seqid_NC_007181.1|location_join__512778_512818______512833_512878_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA    7.61%    passed     98.65%
+  38  Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_TAG|feature_3|seqid_NC_007181.1|location_join__716510_716550__-___716447_716492__-__|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA    7.61%    passed     98.80%
+  39  Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_GAG|feature_4|seqid_NC_007181.1|location__799284_799369____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA                             7.61%    passed     93.97%
+  40  Sulfolobus_acidocaldarius|strain_DSM_639|Leu|anticodon_CAA|feature_5|seqid_NC_007181.1|location__1111006_1111090____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA                           8.70%    passed     91.14%
+  41  Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_GAG|feature_1|seqid_NC_002578.1|location__15027_15112__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                               7.61%    passed     25.97%
+  42  Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAG|feature_2|seqid_NC_002578.1|location__656333_656418__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                             7.61%    passed     22.57%
+  43  Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAG|feature_3|seqid_NC_002578.1|location__669963_670048____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                             7.61%    passed     34.69%
+  44  Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_TAA|feature_4|seqid_NC_002578.1|location__986243_986328__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                             7.61%    passed     18.87%
+  45  Thermoplasma_acidophilum|strain_DSM_1728|Leu|anticodon_CAA|feature_5|seqid_NC_002578.1|location__1008252_1008337____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                           7.61%    passed     47.35%
+  46  Methanopyrus_kandleri|strain_AV19|Ser|anticodon_TGA|feature_1|seqid_NC_003551.1|location__566034_566125____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA                                    4.35%    passed     40.93%
+  47  Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GGA|feature_2|seqid_NC_003551.1|location__1552829_1552920__-_|strand_-|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA                                  4.35%    passed     42.46%
+  48  Methanopyrus_kandleri|strain_AV19|Ser|anticodon_GCT|feature_3|seqid_NC_003551.1|location__1670464_1670555____|strand__|assembly_GCF_000007185.1|source_NCBI_RefSeq|sequence_mature_CCA                                  4.35%    passed     37.44%
+  49  Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GGA|feature_1|seqid_NC_000909.1|location__186977_187066____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA                        6.52%    passed     94.98%
+  50  Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_TGA|feature_2|seqid_NC_000909.1|location__303991_304081____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA                        5.43%    passed     88.90%
+  51  Methanocaldococcus_jannaschii|strain_DSM_2661|Ser|anticodon_GCT|feature_3|seqid_NC_000909.1|location__1313164_1313249____|strand__|assembly_GCF_000091665.1|source_NCBI_RefSeq|sequence_mature_CCA                      7.61%    passed     81.54%
+  52  Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GCT|feature_1|seqid_NC_009635.1|location__281816_281901____|strand__|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA                               7.61%    passed     47.53%
+  53  Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_GGA|feature_2|seqid_NC_009635.1|location__1145956_1146041__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA                             7.61%    passed     25.89%
+  54  Methanococcus_aeolicus|strain_Nankai-3|Ser|anticodon_TGA|feature_3|seqid_NC_009635.1|location__1173041_1173128__-_|strand_-|assembly_GCF_000017185.1|source_NCBI_RefSeq|sequence_mature_CCA                             5.43%    passed     11.25%
+  55  Methanosarcina_mazei|strain_Go1|Ser|anticodon_GCT|feature_1|seqid_NC_003901.1|location__1111247_1111332__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     61.14%
+  56  Methanosarcina_mazei|strain_Go1|Ser|anticodon_CGA|feature_2|seqid_NC_003901.1|location__2154730_2154810__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                   13.04%    passed     51.55%
+  57  Methanosarcina_mazei|strain_Go1|Ser|anticodon_GGA|feature_3|seqid_NC_003901.1|location__2557488_2557571____|strand__|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                    9.78%    passed     57.40%
+  58  Methanosarcina_mazei|strain_Go1|Ser|anticodon_TGA|feature_4|seqid_NC_003901.1|location__3174092_3174177__-_|strand_-|assembly_GCF_000007065.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     63.89%
+  59  Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_TGA|feature_1|seqid_NC_007796.1|location__960737_960821____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                                8.70%    passed      7.60%
+  60  Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_CGA|feature_2|seqid_NC_007796.1|location__1088812_1088896__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                              8.70%    passed     31.10%
+  61  Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GGA|feature_3|seqid_NC_007796.1|location__2532856_2532940____|strand__|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                              8.70%    failed      2.06%
+  62  Methanospirillum_hungatei|strain_JF-1|Ser|anticodon_GCT|feature_4|seqid_NC_007796.1|location__3180435_3180519__-_|strand_-|assembly_GCF_000013445.1|source_NCBI_RefSeq|sequence_mature_CCA                              8.70%    passed     22.89%
+  63  Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_CGA|feature_1|seqid_NC_003364.1|location__380199_380284__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     47.64%
+  64  Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_TGA|feature_2|seqid_NC_003364.1|location__1025346_1025434__-_|strand_-|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                  7.61%    passed     64.65%
+  65  Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GGA|feature_3|seqid_NC_003364.1|location__2007524_2007609____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                  7.61%    passed     39.63%
+  66  Pyrobaculum_aerophilum|strain_IM2|Ser|anticodon_GCT|feature_4|seqid_NC_003364.1|location__2007729_2007814____|strand__|assembly_GCF_000007225.1|source_NCBI_RefSeq|sequence_mature_CCA                                  7.61%    passed     86.52%
+  67  Pyrococcus_abyssi|strain_GE5|Ser|anticodon_TGA|feature_1|seqid_NC_000868.1|location__503939_504026____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                         8.70%    passed     66.41%
+  68  Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GGA|feature_2|seqid_NC_000868.1|location__638588_638675____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                         8.70%    passed     54.57%
+  69  Pyrococcus_abyssi|strain_GE5|Ser|anticodon_GCT|feature_3|seqid_NC_000868.1|location__894808_894895____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                         8.70%    passed     44.18%
+  70  Pyrococcus_abyssi|strain_GE5|Ser|anticodon_CGA|feature_4|seqid_NC_000868.1|location__1376124_1376211____|strand__|assembly_GCF_000195935.2|source_NCBI_RefSeq|sequence_mature_CCA                                       8.70%    passed     78.08%
+  71  Staphylothermus_marinus|strain_F1|Ser|anticodon_CGA|feature_1|seqid_NC_009033.1|location_join__563620_563658______563718_563770_____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA           5.43%    passed     42.03%
+  72  Staphylothermus_marinus|strain_F1|Ser|anticodon_GGA|feature_2|seqid_NC_009033.1|location__810961_811050____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA                                    6.52%    passed     46.54%
+  73  Staphylothermus_marinus|strain_F1|Ser|anticodon_GCT|feature_3|seqid_NC_009033.1|location__864113_864198____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA                                    7.61%    passed     29.73%
+  74  Staphylothermus_marinus|strain_F1|Ser|anticodon_TGA|feature_4|seqid_NC_009033.1|location__1017185_1017274____|strand__|assembly_GCF_000015945.1|source_NCBI_RefSeq|sequence_mature_CCA                                  6.52%    passed     45.40%
+  75  Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GCT|feature_1|seqid_NC_007181.1|location__72569_72657__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA                               7.61%    passed     45.76%
+  76  Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_CGA|feature_2|seqid_NC_007181.1|location_join__512630_512668______512693_512740_____|strand__|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA    7.61%    passed     75.99%
+  77  Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_GGA|feature_3|seqid_NC_007181.1|location__542558_542643__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA                             7.61%    passed     97.24%
+  78  Sulfolobus_acidocaldarius|strain_DSM_639|Ser|anticodon_TGA|feature_4|seqid_NC_007181.1|location__648768_648852__-_|strand_-|assembly_GCF_000012285.1|source_NCBI_RefSeq|sequence_mature_CCA                             8.70%    passed     97.75%
+  79  Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GCT|feature_1|seqid_NC_002578.1|location__996289_996371__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                            10.87%    passed     51.52%
+  80  Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_GGA|feature_2|seqid_NC_002578.1|location__1185298_1185383____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                           7.61%    passed     24.11%
+  81  Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_TGA|feature_3|seqid_NC_002578.1|location__1340142_1340223____|strand__|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                          11.96%    passed     65.11%
+  82  Thermoplasma_acidophilum|strain_DSM_1728|Ser|anticodon_CGA|feature_4|seqid_NC_002578.1|location__1477252_1477335__-_|strand_-|assembly_GCF_000195915.1|source_NCBI_RefSeq|sequence_mature_CCA                           9.78%    passed     42.65%
+  83  Prim_tRNA_I|ancestral_reference|noCCA                                                                                                                                                                                  20.65%    passed     36.14%
+  84  Prim_tRNA_II|ancestral_reference|noCCA                                                                                                                                                                                 10.87%    passed     21.03%
+  85  Caldivirga_maquilingensis|Ser|GCT|tRNA6                                                                                                                                                                                 6.52%    passed     85.12%
+  86  Caldivirga_maquilingensis|Ser|GGA|tRNA13                                                                                                                                                                                6.52%    passed     73.38%
+  87  Caldivirga_maquilingensis|Ser|TGA|tRNA15                                                                                                                                                                                6.52%    passed     62.19%
+  88  Caldivirga_maquilingensis|Leu|CAG|tRNA16                                                                                                                                                                                7.61%    passed     94.57%
+  89  Caldivirga_maquilingensis|Ser|CGA|tRNA29                                                                                                                                                                                5.43%    passed     51.89%
+  90  Caldivirga_maquilingensis|Leu|TAG|tRNA30                                                                                                                                                                                7.61%    passed     86.32%
+  91  Caldivirga_maquilingensis|Leu|GAG|tRNA31                                                                                                                                                                                7.61%    passed     76.35%
+  92  Caldivirga_maquilingensis|Leu|TAA|tRNA37                                                                                                                                                                                7.61%    passed     97.94%
+  93  Caldivirga_maquilingensis|Leu|CAA|tRNA41                                                                                                                                                                                7.61%    passed     99.74%
+  94  Ignisphaera_aggregans|Leu|GAG|tRNA5                                                                                                                                                                                     7.61%    passed     79.60%
+  95  Ignisphaera_aggregans|Ser|TGA|tRNA8                                                                                                                                                                                     7.61%    passed     86.63%
+  96  Ignisphaera_aggregans|Leu|CAA|tRNA10                                                                                                                                                                                    7.61%    passed     66.74%
+  97  Ignisphaera_aggregans|Ser|CGA|tRNA14                                                                                                                                                                                    7.61%    passed     65.68%
+  98  Ignisphaera_aggregans|Ser|GCT|tRNA31                                                                                                                                                                                    7.61%    passed     49.85%
+  99  Ignisphaera_aggregans|Leu|TAA|tRNA33                                                                                                                                                                                    7.61%    passed     90.66%
+ 100  Ignisphaera_aggregans|Ser|GGA|tRNA36                                                                                                                                                                                    7.61%    passed     76.02%
+ 101  Ignisphaera_aggregans|Leu|TAG|tRNA41                                                                                                                                                                                    7.61%    passed     98.65%
+ 102  Ignisphaera_aggregans|Leu|CAG|tRNA42                                                                                                                                                                                    7.61%    passed     94.45%
+ 103  Pyrobaculum_islandicum|Leu|TAA|tRNA4                                                                                                                                                                                    7.61%    passed     95.88%
+ 104  Pyrobaculum_islandicum|Ser|GGA|tRNA5                                                                                                                                                                                    7.61%    passed     39.63%
+ 105  Pyrobaculum_islandicum|Ser|GCT|tRNA6                                                                                                                                                                                    7.61%    passed     63.11%
+ 106  Pyrobaculum_islandicum|Leu|GAG|tRNA7                                                                                                                                                                                    7.61%    passed     98.09%
+ 107  Pyrobaculum_islandicum|Ser|CGA|tRNA9                                                                                                                                                                                    7.61%    passed     78.99%
+ 108  Pyrobaculum_islandicum|Leu|CAG|tRNA17                                                                                                                                                                                   7.61%    passed     99.85%
+ 109  Pyrobaculum_islandicum|Leu|TAG|tRNA23                                                                                                                                                                                   7.61%    passed     98.17%
+ 110  Pyrobaculum_islandicum|Ser|TGA|tRNA27                                                                                                                                                                                   7.61%    passed     78.99%
+ 111  Pyrobaculum_islandicum|Leu|CAA|tRNA28                                                                                                                                                                                   7.61%    passed     79.92%
+ 112  Saccharolobus_islandicus|Ser|CGA|tRNA7                                                                                                                                                                                  8.70%    passed     98.80%
+ 113  Saccharolobus_islandicus|Ser|TGA|tRNA14                                                                                                                                                                                 7.61%    passed     98.09%
+ 114  Saccharolobus_islandicus|Ser|GGA|tRNA19                                                                                                                                                                                 8.70%    passed     86.82%
+ 115  Saccharolobus_islandicus|Ser|GCT|tRNA27                                                                                                                                                                                 7.61%    passed     82.29%
+ 116  Saccharolobus_islandicus|Leu|TAA|tRNA39                                                                                                                                                                                 7.61%    passed     98.65%
+ 117  Saccharolobus_islandicus|Leu|CAG|tRNA40                                                                                                                                                                                 7.61%    passed     99.85%
+ 118  Saccharolobus_islandicus|Leu|TAG|tRNA44                                                                                                                                                                                 7.61%    passed     98.65%
+ 119  Saccharolobus_islandicus|Leu|CAA|tRNA46                                                                                                                                                                                 8.70%    passed     99.00%
+ 120  Saccharolobus_islandicus|Leu|GAG|tRNA48                                                                                                                                                                                 7.61%    passed     76.22%
+ 121  Thermoproteus_tenax|Ser|GCT|tRNA3                                                                                                                                                                                       7.61%    passed     78.99%
+ 122  Thermoproteus_tenax|Ser|TGA|tRNA8                                                                                                                                                                                       8.70%    passed     54.57%
+ 123  Thermoproteus_tenax|Ser|GGA|tRNA13                                                                                                                                                                                      8.70%    passed     38.50%
+ 124  Thermoproteus_tenax|Ser|CGA|tRNA14                                                                                                                                                                                      8.70%    passed     38.26%
+ 125  Thermoproteus_tenax|Leu|TAG|tRNA17                                                                                                                                                                                      7.61%    passed     98.17%
+ 126  Thermoproteus_tenax|Leu|CAG|tRNA28                                                                                                                                                                                      7.61%    passed     99.85%
+ 127  Thermoproteus_tenax|Leu|GAG|tRNA29                                                                                                                                                                                      7.61%    passed     98.09%
+ 128  Thermoproteus_tenax|Leu|CAA|tRNA30                                                                                                                                                                                      7.61%    passed     94.45%
+ 129  Thermoproteus_tenax|Leu|TAA|tRNA42                                                                                                                                                                                      7.61%    passed     98.65%
+ 130  Vulcanisaeta_moutnovskia|Ser|TGA|tRNA4                                                                                                                                                                                  6.52%    passed     80.83%
+ 131  Vulcanisaeta_moutnovskia|Ser|CGA|tRNA6                                                                                                                                                                                  6.52%    passed     62.05%
+ 132  Vulcanisaeta_moutnovskia|Leu|CAA|tRNA8                                                                                                                                                                                  7.61%    passed     94.45%
+ 133  Vulcanisaeta_moutnovskia|Leu|TAA|tRNA17                                                                                                                                                                                 7.61%    passed     98.65%
+ 134  Vulcanisaeta_moutnovskia|Ser|GGA|tRNA29                                                                                                                                                                                 6.52%    passed     56.83%
+ 135  Vulcanisaeta_moutnovskia|Leu|TAG|tRNA32                                                                                                                                                                                 7.61%    passed     98.80%
+ 136  Vulcanisaeta_moutnovskia|Ser|GCT|tRNA36                                                                                                                                                                                 7.61%    passed     60.47%
+ 137  Vulcanisaeta_moutnovskia|Leu|GAG|tRNA43                                                                                                                                                                                 7.61%    passed     96.20%
+ 138  Vulcanisaeta_moutnovskia|Leu|CAG|tRNA47                                                                                                                                                                                 7.61%    passed     94.45%
+****  TOTAL                                                                                                                                                                                                                   7.77%  2 sequences failed composition chi2 test (p-value<5%; df=3)
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.017 seconds
+Measuring multi-threading efficiency up to 8 CPU cores
+Increase to 10 rounds for branch lengths
+167 trees examined
+Threads: 1 / Time: 8.009 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -6592
+Threads: 2 / Time: 7.481 sec / Speedup: 1.071 / Efficiency: 54% / LogL: -6592
+Threads: 3 / Time: 6.815 sec / Speedup: 1.175 / Efficiency: 39% / LogL: -6592
+Determining AUTO threadcount: done in 22.3052 secs using 200.2% CPU
+BEST NUMBER OF THREADS: 2
+
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -3713.641
+Optimal log-likelihood: -3713.280
+Rate parameters:  A-C: 0.75420  A-G: 2.97482  A-T: 3.54906  C-G: 0.80702  C-T: 4.35819  G-T: 1.00000
+Base frequencies:  A: 0.156  C: 0.323  G: 0.368  T: 0.153
+Proportion of invariable sites: 0.146
+Gamma shape alpha: 0.936
+Parameters optimization took 1 rounds (0.024 sec)
+Time for fast ML tree search: 0.315 seconds
+
+NOTE: ModelFinder requires 4 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 92 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Akaike Information Criterion:           GTR+F+I+R5
+Corrected Akaike Information Criterion: JC
+Bayesian Information Criterion:         TIM+I+R4
+Best-fit model: TIM+I+R4 chosen according to BIC
+
+All model information printed to 04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.model.gz
+CPU time for ModelFinder: 76.595 seconds (0h:1m:16s)
+Wall-clock time for ModelFinder: 38.282 seconds (0h:0m:38s)
+Generating 2000 samples for ultrafast bootstrap (seed: 465322)...
+
+NOTE: 2 MB RAM (0 GB) is required!
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -3739.345
+2. Current log-likelihood: -3717.177
+3. Current log-likelihood: -3715.964
+Optimal log-likelihood: -3715.870
+Rate parameters:  A-C: 1.00000  A-G: 3.51833  A-T: 1.52112  C-G: 1.52112  C-T: 5.03192  G-T: 1.00000
+Base frequencies:  A: 0.156  C: 0.323  G: 0.368  T: 0.153
+Proportion of invariable sites: 0.160
+Site proportion and rates:  (0.285,0.223) (0.368,0.871) (0.166,1.876) (0.022,13.940)
+Parameters optimization took 3 rounds (0.148 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.035264 secs using 200% CPU
+Computing ML distances took 0.035378 sec (of wall-clock time) 0.070736 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000282049 secs using 198.2% CPU
+Constructing RapidNJ tree: done in 0.001724 secs using 278% CPU
+Computing RapidNJ tree took 0.002074 sec (of wall-clock time) 0.005576 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -3810.291
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.897 second
+Computing log-likelihood of 98 initial trees ... 0.617 seconds
+Current best score: -3715.870
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -3715.269
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -3685.940
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -3684.007
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 6: -3679.812
+Iteration 10 / LogL: -3689.325 / Time: 0h:0m:43s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 15: -3676.917
+Iteration 20 / LogL: -3719.381 / Time: 0h:0m:47s
+Finish initializing candidate tree set (20)
+Current best tree score: -3676.917 / CPU time: 8.627
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -3685.532 / Time: 0h:0m:50s (0h:0m:35s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 38: -3675.127
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 39: -3673.228
+Iteration 40 / LogL: -3677.739 / Time: 0h:0m:53s (0h:0m:39s left)
+Iteration 50 / LogL: -3683.296 / Time: 0h:0m:56s (0h:0m:33s left)
+Log-likelihood cutoff on original alignment: -3758.924
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 53: -3672.696
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 57: -3666.952
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 58: -3666.418
+Iteration 60 / LogL: -3680.592 / Time: 0h:1m:0s (0h:0m:37s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 67: -3666.289
+Iteration 70 / LogL: -3670.100 / Time: 0h:1m:3s (0h:0m:35s left)
+Iteration 80 / LogL: -3681.456 / Time: 0h:1m:6s (0h:0m:31s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 85: -3666.125
+Iteration 90 / LogL: -3669.030 / Time: 0h:1m:9s (0h:0m:33s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 97: -3665.809
+Iteration 100 / LogL: -3675.649 / Time: 0h:1m:12s (0h:0m:33s left)
+Log-likelihood cutoff on original alignment: -3732.881
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.976
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 110 / LogL: -3666.814 / Time: 0h:1m:16s (0h:0m:31s left)
+UPDATE BEST LOG-LIKELIHOOD: -3665.809
+Iteration 120 / LogL: -3674.538 / Time: 0h:1m:19s (0h:0m:27s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 129: -3664.451
+Iteration 130 / LogL: -3665.126 / Time: 0h:1m:22s (0h:0m:34s left)
+Iteration 140 / LogL: -3680.709 / Time: 0h:1m:25s (0h:0m:30s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 144: -3664.114
+Iteration 150 / LogL: -3692.082 / Time: 0h:1m:28s (0h:0m:31s left)
+Log-likelihood cutoff on original alignment: -3732.881
+Iteration 160 / LogL: -3676.214 / Time: 0h:1m:32s (0h:0m:28s left)
+Iteration 170 / LogL: -3666.111 / Time: 0h:1m:35s (0h:0m:25s left)
+Iteration 180 / LogL: -3664.481 / Time: 0h:1m:38s (0h:0m:21s left)
+BETTER TREE FOUND at iteration 184: -3664.113
+Iteration 190 / LogL: -3670.441 / Time: 0h:1m:41s (0h:0m:31s left)
+Iteration 200 / LogL: -3679.607 / Time: 0h:1m:45s (0h:0m:28s left)
+Log-likelihood cutoff on original alignment: -3732.881
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.991
+Iteration 210 / LogL: -3682.548 / Time: 0h:1m:49s (0h:0m:30s left)
+Iteration 220 / LogL: -3664.329 / Time: 0h:1m:52s (0h:0m:27s left)
+UPDATE BEST LOG-LIKELIHOOD: -3664.112
+UPDATE BEST LOG-LIKELIHOOD: -3664.112
+Iteration 230 / LogL: -3676.045 / Time: 0h:1m:55s (0h:0m:23s left)
+BETTER TREE FOUND at iteration 231: -3664.112
+Iteration 240 / LogL: -3676.556 / Time: 0h:1m:58s (0h:0m:30s left)
+Iteration 250 / LogL: -3676.991 / Time: 0h:2m:1s (0h:0m:27s left)
+Log-likelihood cutoff on original alignment: -3731.538
+Iteration 260 / LogL: -3664.112 / Time: 0h:2m:5s (0h:0m:23s left)
+Iteration 270 / LogL: -3665.399 / Time: 0h:2m:9s (0h:0m:20s left)
+Iteration 280 / LogL: -3665.913 / Time: 0h:2m:12s (0h:0m:17s left)
+Iteration 290 / LogL: -3664.112 / Time: 0h:2m:15s (0h:0m:13s left)
+Iteration 300 / LogL: -3665.913 / Time: 0h:2m:18s (0h:0m:10s left)
+Log-likelihood cutoff on original alignment: -3731.538
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.992
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 310: -3663.956
+Iteration 310 / LogL: -3663.956 / Time: 0h:2m:22s (0h:0m:33s left)
+Iteration 320 / LogL: -3677.459 / Time: 0h:2m:26s (0h:0m:30s left)
+Iteration 330 / LogL: -3674.911 / Time: 0h:2m:29s (0h:0m:27s left)
+Iteration 340 / LogL: -3676.576 / Time: 0h:2m:32s (0h:0m:23s left)
+Iteration 350 / LogL: -3664.466 / Time: 0h:2m:36s (0h:0m:20s left)
+Log-likelihood cutoff on original alignment: -3731.538
+Iteration 360 / LogL: -3689.539 / Time: 0h:2m:40s (0h:0m:16s left)
+Iteration 370 / LogL: -3672.821 / Time: 0h:2m:43s (0h:0m:13s left)
+Iteration 380 / LogL: -3674.604 / Time: 0h:2m:47s (0h:0m:10s left)
+Iteration 390 / LogL: -3686.937 / Time: 0h:2m:50s (0h:0m:6s left)
+Iteration 400 / LogL: -3669.445 / Time: 0h:2m:53s (0h:0m:3s left)
+Log-likelihood cutoff on original alignment: -3731.538
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.996
+Iteration 410 / LogL: -3683.755 / Time: 0h:2m:58s (0h:0m:30s left)
+TREE SEARCH COMPLETED AFTER 411 ITERATIONS / Time: 0h:2m:58s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -3663.956
+Optimal log-likelihood: -3663.956
+Rate parameters:  A-C: 1.00000  A-G: 4.24673  A-T: 1.79588  C-G: 1.79588  C-T: 5.36169  G-T: 1.00000
+Base frequencies:  A: 0.156  C: 0.323  G: 0.368  T: 0.153
+Proportion of invariable sites: 0.156
+Site proportion and rates:  (0.254,0.189) (0.406,0.854) (0.162,2.149) (0.022,11.793)
+Parameters optimization took 1 rounds (0.028 sec)
+BEST SCORE FOUND : -3663.956
+Ancestral state probabilities printed to 04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.state
+
+Testing tree branches by SH-like aLRT with 2000 replicates...
+0.302 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file 04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.splits.nex
+Total tree length: 17.333
+
+Total number of iterations: 411
+CPU time used for tree search: 270.155 sec (0h:4m:30s)
+Wall-clock time used for tree search: 139.870 sec (0h:2m:19s)
+Total CPU time used: 349.129 sec (0h:5m:49s)
+Total wall-clock time used: 179.590 sec (0h:2m:59s)
+
+Computing bootstrap consensus tree...
+Reading input file 04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.splits.nex...
+138 taxa and 1997 splits.
+Consensus tree written to 04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.contree
+Reading input trees file 04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.contree
+Log-likelihood of consensus tree: -3667.290
+
+Analysis results written to: 
+  IQ-TREE report:                04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.iqtree
+  Maximum-likelihood tree:       04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.treefile
+  Likelihood distances:          04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.mldist
+  Ancestral state:               04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.state
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.splits.nex
+  Consensus tree:                04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.contree
+  Screen log file:               04_phylogeny/sensitivity_92sites/Leu_Ser_Prim_expanded_92sites.log
+
+Date and Time: Mon Sep 21 16:05:58 2026
